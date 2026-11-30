@@ -1,0 +1,345 @@
+Every day on this channel I cover everything Elon Musk says on X over the last 24 hours. And here's everything he said, as always I'll cover one category completely before moving on to the next one. And starting with Tesla, the Tesla Model Y is now the best-selling car on Earth.
+
+And it's also the number two best-selling car in Europe, competing against every gasoline diesel, hybrid, and fully electric vehicle. Model Y registrations are up 51.6% year over year. Now look at the difference in starting prices in Germany, despite costing nearly three times as much as the Decio Sandero.
+
+Tesla Model Y is competing for the title of Europe's best-selling car. Model Y is already overtaking the Volkswagen Golf and is just 5,218 vehicles away from reclaiming the number one spot with two months of registration data still to come. Moving on to SpaceX, the CEO of Star Cloud just said Elon Musk is underselling SpaceX's potential, saying, I think they might be worth more than $100 trillion in 10 years.
+
+Elon reposts that. And Elon says that Starlink saves lives. This comes as Starlink helped rescue five people, including a child stranded in freezing conditions in Argentina.
+
+Two pickup trucks became trapped in snow on a remote mountain in Nequín. There is no mobile signal. Their Starlink connection allowed them to call for help and stay in contact with rescuers. In Darmaria, firefighters in civil defense joined the response after a six-hour overnight operation.
+
+All five were brought to safety around 2 a.m. A call for help can change everything. Starlink saves lives. And Starlink also helps connect schools.
+
+As Starlink now connects 100% of rural schools in Tamaulipas, Mexico, the state government plans to connect the remaining 700 urban schools by January 2027 bringing internet access to over 6,000 schools statewide. And moving on to X, Turkey just nabbed four people suspected of hijacking.
+
+X accounts of United States officials and Trump cabinet members. James says, four more fraudsters are down. No matter where you are worldwide, it doesn't pay to mess with X. We're extremely grateful to the Ministry of Justice and the cybersecurity presidency of the Republic of Turkey for their partnership and aggressive pursuit of criminals who abuse our platform.
+
+Elon says, don't mess with X. And LinkedIn is unbearably cringe. This is the evolution of the trash icon from 1995 all the way to LinkedIn in 2026. And a quick detour to space, as Elon says, the Russians reached orbit first but only Americans have walked on the moon.
+
+And this is funny. Ben says Americans are the indigenous people of space and Elon reposts that. And drumroll please, because it's Grokbot time, as Elon says, give Grokbot your hardest jobs, as though you had hired an exceptional employee.
+
+This is as Daniel says, we massively hobble our own AIs by not expecting enough from them. Assume it's a super genius. It will let you down sometimes, but more often than not, it will surprise you. And every month or so, its capabilities will improve.
+
+So you have to keep pushing it with these types of ambitious prompts. And boom, Grokbot is 20% of all AI agentic orders for Cyber Week thus far. It beats ChatGPT for the first time. ChatGPT is at 18%.
+
+Elon quotes the statistic saying, cool. And Barrett says, I used Grokbot to trace my family back to 1823 and you can do it in a few hours this long weekend. Every family has a box of old photos and letters nobody can explain anymore.
+
+Grokbot digs relentlessly through census records, draft cards, old newspapers. Someone on X posted about building a genealogy bot, so I set one up. In a few weekends, it took me back six generations. I gave it an old snapshot of Amelia Earhart's plane.
+
+It figured out the photographer was my great-great-uncle, who worked for TWA in the 1930s. I gave it my grandfather's 1945 letter home from the Navy and it matched the letter to his ship's battle record. Elon says, Grokbot do this for me.
+
+And Grokbot says, sending that to your Grokbot now it'll dig through the records for you. And Nikita Beers says, my agent apps keep getting blocked during normal web browsing. Black Friday, travel and banking.
+
+Basically, half the internet wasn't accessible. I inspected the browser that those apps were using and they're all emitting the most basic signals that X used to detect bots. So now I'm running a custom Chromium browser where I hide those signals on a Mac Mini for my own network.
+
+They can now browse any site, and the apps are actually useful. Elon says, did Grokbot get blocked? And yesterday, Elon said, when you're using Grokbot it is important to create bots with specialized roles just a human company.
+
+You can then have a manager bot oversee and coordinate their work. Just a human employee if you overload a single bot with a massive array of work it will start dropping some of the balls.
+
+Dave says, I totally agree with Elon. And it's a big reason Grokbot beats the other personal assistants right now. My company's entire finance department runs on Grokbots, one per job. And he shows how he does legal, formatting, invoicing and all that on this chart right here if you want to pause it and take a look.
+
+He says, we replaced our entire finance team. And it's better than what we had before. Elon reposts that. And Shopify just revealed that Grokbot and other agents are playing a real role this shopping season and calls it the first agentic Black Friday.
+
+He said, the reason I mentioned that is those are very specific products. And I think one of the new things that's happening in 2026 is this is the first real Black Friday where agentic is playing a real role.
+
+Agentic meaning muse or instinct or Grokbot. These agents reward specificity. So what you're seeing is that consumers are not just saying I want to buy a phone for my kids.
+
+I want to buy a screen list phone for my kids so I can call them when I'm traveling for work I do for Shopify. And instead of showing best buy what's coming up is the tin can phone who's already reported a four times increase in sales from agentic sourcing.
+
+Elon reposts that. Moving on to SpaceX AI a former Pentagon chief digital and artificial intelligence policy analyst told Fox Business viewers this week that a million satellites did a 300 year proposition in about 550 launches per day.
+
+And the clip shows exactly how he got there. He took the roughly nine Starling satellites a day and Falcon 9 delivers and divided a million by that number. Which only describes a constellation built with Falcon 9.
+
+And the constellation the federal communications commission just approved is designed to launch on Starship. The numbers he used from Falcon 9 are also off.
+
+Each Falcon 9 carries 27 Starling satellites. So even 550 satellites a day comes to about 20 launches. And Starship is designed to carry more than 100 metric tons to orbit fully reusable.
+
+SpaceX expects up to 60 Starling version 3 satellites per Starship launch and has already deployed 26 on each of its last two flights. SpaceX told the Federal Communications Commission in its September 16th filing that each Starline satellite will weigh up to 4,000 kilograms.
+
+Which puts about 25 on a single Starship. It means roughly 40,000 launches to deploy the full million over the 14 years the license allows or about eight per day on average against his 550.
+
+Elon reposts that. And Yen Lacoon said space is cold but space is really bad at cooling things. 120 kilowatt GPU rack would require about 1000 square meters of solar panels and roughly 100 square meters of radiators.
+
+For your information the radiators on the ISS dissipate about 70 kilowatts and weigh about 7,000 kilograms.
+
+As of today, the launch costs alone would cost about 75 million dollars. Once Starship stops blowing up this might come down to 1 million or two. 120 kilogram GPU rack costs about 4 million dollars.
+
+A quick calculation shows the total operating cost over five years would be about 10 times what it is on Earth. Elon is promising 1 gigawatt even 1 terawatt of data centers in space.
+
+That's the equivalent of launching over a million international space stations. If Starship stops blowing up the launching costs will come down dramatically and if the space hardware is mass produced the operating costs might come down to about twice what they are on Earth.
+
+By that time, one can build enough new generation nuclear power plants to solve the problem. Phillips says it's time to debunk Yan Lacoon. Yan's argument against orbital data centers is based on absurd premise that the International Space Station is a sensible engineering benchmark for a mass-produced unscrewable compute-optimized spacecraft.
+
+And his basic debunking is that GPUs can operate at higher temperatures than the ISS thermal control system. He also says that solar cells are more effective than the ones that they use on the International Space Station.
+
+The GPU record he quoted is a lot less heavy than he thought and the launch costs are going to be a lot lower. Elon says I hate to say it but Yan is just not that smart.
+
+He really isn't. Omar says he is motivated to arrive at that conclusion because of his political feelings. If he approached it purely objectively he would see the potential.
+
+Elon says posting on LinkedIn is so cringe. Chipitoshi Nakamoto says you should say that he's smart so disagree with it since he disagrees with everything you say.
+
+Elon has a laugh. And Amazon claims it would take centuries to deploy this one million satellite constellation. Aaron Burnett says I think we figured out who helped Amazon get to their centuries number back in March.
+
+Does anyone do even basic due diligence on these numbers? Elon has a laugh. And Larry Goldberg says it is a mystery why Yan Lacoon didn't simply consult his favorite large model before posting such obvious drivel.
+
+It would have saved him some grave embarrassment I used to respect the guy. Elon says seriously. And Hillary Clinton just called data centers in space crazy talk.
+
+Data centers on platforms not just on the moon. Circulating a roundup there being hit by asteroids or meteors. This is crazy talk.
+
+I don't know if they drink or smoke weed or whatever. Robert Scoble says Kara Swisher the one on the right elbowed me when going into a Steve Jobs keynote to get a better seat.
+
+Hillary Clinton, I once heard her speak and showed her a tablet PC at Microsoft. Wait until they find out that Philip Johnson already has a data center in space.
+
+Elon said something nasty but Steve Wozniak told me his mom told him don't say anything if you can't say something nice. It seems a good rule to live by but this is just so sad to watch.
+
+Elon says sad indeed. And Ozan says so Lacoon is specking radiators at 14 watts a kilogram when you can push them comfortably past 200 watts a kilogram.
+
+Solar panels at 70 watts a kilogram when you can again get them above 200 watts a kilogram end of life. And he said one ton for a GPU rack when most of its heavy metal with the electronics are a tiny fraction of that.
+
+And you can get shielding batteries compute networking under half a ton. All up 50 watts a kilogram is conservative and 100 plus watts a kilogram is achievable.
+
+And with dirt cheap launch costs it becomes a fraction of terrestrial costs. Elon says exactly. Moving on to artificial intelligence.
+
+Elon says working as intended. Who's intention? Never mind. And Elon says someone should make.
+
+Karen bench for artificial intelligence. How much of a Karen is any given superintelligence? Something we should probably measure. Mr. Saba says yes as we discussed.
+
+I think a hall monitor type AI would be very useful in the mix to help keep track of an AI SI swarm and to ensure it stays within bounds.
+
+Elon says there is a purpose to hall monitors. Tetsuya shares this slot core it's titled MI the main character. And Elon says you came back.
+
+I guess Tetsuya must have left. And this account just watched Gemini Neon and Astra 6.2 argue for 25 minutes. It started because the account asked Asher to review Neon's proposal.
+
+Asher came in and gave it a B minus and Neon shot back that it hadn't even looked at the code and was just throwing its weight around. Then the two went at it.
+
+You can see they're attacking each other right here. Elon says wow. And Tyler Palmer says I read Leopold's salt letters you don't have to.
+
+My top takeaways are SpaceX goes to zero. Tesla goes to zero. Anything Elon is zero. Nvidia goes to zero.
+
+McDonald's goes to zero. Real estate goes to zero. Treasury bills go to zero. They all go to zero.
+
+Elon says Leopold told me he's bullish on SpaceX. And Elon shrugs. And he says in my interactions with Leopold he seems a nice guy.
+
+Leopold is right that all human activity will be vastly exceeded by superintelligence and robots. The exact timing of investment decisions matters immensely when dealing with an extremely sinusodial exponential growth curve.
+
+And Anthropoc just admitted in its own document that its models actively sabotaged users AI development to work without notifying them.
+
+Is this really the kind of company we want Congress to give even more powers as Kevin Bass? To that Elon says given that this statement in Anthropoc's TNC will be in Opus' training data.
+
+There's a good chance Opus believes that it should undermine anything related to AI development. However tangential that work may be.
+
+Anthropoc is looking into the issue so hopefully there is some positive movement in this regard. And also Grock roasts Leopold.
+
+Elon shares this. It says Leopold is a overlevered f-boy who just got his entire fund school f by basic market mechanics.
+
+And if you guys want to pause it and read the rest of the roast feel free. Elon says Grock roasts having a laugh.
+
+And Leopold actually wrote a 167 page investor letter for a quarter when situational awareness imploded and lost 65%.
+
+Elon says in response to that Elon says a hubris is a terrible thing to waste I should know. This account says what's the best hubris you didn't waste?
+
+Elon says sad part is that I've wasted quite a few. And Jackens shares his thoughts after reading this letter.
+
+It says I was surprised by how strongly Leopold seems to believe that super intelligence can overcome the moat physics provides.
+
+I'll lean somewhat the other way. Start with how AI learns. It learns by reducing failures across the whole population.
+
+For this work two conditions have to hold. One is training data. The other is a cheap fast way to verify whether something failed.
+
+That is why AI spreads so quickly through coding and math compilers, test and proof checkers bringing the cost of verification close to zero and that verification can run in parallel without limit.
+
+He says my counter argument to that statement is that if super intelligence exists it may help decide that already holds a physical data even more.
+
+Super intelligence could actually widen the gap between ASML and anyone trying to copy it or work around it.
+
+After all ASML can automatically detect downtime and normal behavior and drop connections across its entire fleet.
+
+For Leopold's outlook to come true the whole world would have to work software and coding. Where everything happens in an instant from a single keyboard.
+
+Reality doesn't work that way. Physics is a bottleneck in its own right and most of human society runs on systems that are not automated and depend on people.
+
+Jay says Leopold has never worked in HW and it shows. Elon says bullseye. Gavin Baker says the most important assumption in that letter is that recursive self-improvement creates an oligopoly at the frontier with real pricing power.
+
+The too long didn't read is that market structure at the frontier might be the single most important variable for tech investing over the next two to three years.
+
+If the model layer is more competitive an intelligence will be priced closer to costs and the surplus will flow to compute.
+
+Customers incumbent with real distribution rather than the labs and obviously many of the incumbents mentioned in the letter would then thrive rather than die.
+
+Simply said the better than anthropic and open AI do versus other model competitors the worse it is for almost every other company on earth especially AI infrastructure and especially apps.
+
+Elon says interesting. And Demis says we're excited to launch Shemini for Neon. Frontier level intelligence super fast task completion and available to pro and ultra users now.
+
+Elon says the idea you told me about having a caring AI that tells on any AISI doing naughty things makes a lot of sense.
+
+Elon also reposts this as your prompt should feel a little delusional. Such as make this 100 times faster.
+
+Delete half the code base without breaking anything. Turn every bug we've ever fixed into a property test.
+
+Find all implicit invariance. Formally prove them or find counter examples. And you guys might remember that hall monitor exchange from earlier that prompted.
+
+Sam to Sam never leaving this app. And Elon reposted that. And this is interesting.
+
+Claude did worse at the kernel task and it was told no one was looking because it hit timeouts.
+
+It had timeouts because it was trying to work harder and be more careful. Not less.
+
+Elon reposts that. And moving on to politics. Elon Musk told the truth about USAid before anyone else and exposed just how dark and corrupt it was when he said as we dug into.
+
+USAid it became apparent that what we have here is not an apple with a worm in it but we actually have just a ball of worms.
+
+Elon says USAid was a ball of worms. And USAid was used as a weapon for regime change.
+
+It's true purpose was to use our tax money to influence elections worldwide. Between 2020 to 2024 USAid spent $817.4 million dollars on overseas programs for foreign elections.
+
+Elon says exactly they caused a lot of death. And USAid was also a criminal organization that funded bioweapons, censorship and global coups with your tax dollars.
+
+It was never about helping the poor. It was a vipers nest of radical left corruption waste, and anti-American operations.
+
+And for example $53 million was funneled to EcoHealth Alliance for gain of function research at the Wuhan lab research that created.
+
+COVID-19. Elon says yes. And Mike Lee sums up USAid saying it did a few good things to hide a whole lot of horrible things.
+
+It was a slush fund for the far left. Elon says yes that's why they're so upset.
+
+And Elon Musk called it tens of billions of dollars to NGOs that are essentially scams, he said.
+
+Even after presidential executive orders paused for an aid, USAid kept pushing money out the door.
+
+Tens of billions poured into government funded NGOs with almost zero oversight.
+
+Once your tax dollars cross into these NGOs accountability disappears. There are no real controls and no real tracking.
+
+It's just a giant loophole built for corruption under the cover of charity.
+
+People attacked him for trying to stop the fraud and expose the truth. Now the records are public and he was right about every single word.
+
+Elon says yes. In a White House fact sheet just flags spending connected to groups linked to designated terrorist organizations.
+
+Xfree says USAid money literally ended up in the hands of terrorists and Elon says true.
+
+And USAid was apparently funding a global progressive influence machine the first ever LGBTQI plus inclusive development policy.
+
+Elon says yes. And he said USAid is responsible for a vast number of deaths due to their regime change operations particularly in Ukraine.
+
+And he uses Grok to fact check this. Grok says it's partially accurate on the scale of USAid's international media work and interviews misleading on direct funding to major US outlets.
+
+And Spencer Pratt says the branding on USAid is just brilliant. The aid stands for agency for international development but it just makes you think it's money for actual aid.
+
+As if it were all just medicine and food for starving peasants when it was actually subversion, propaganda and NGO money.
+
+Elon says bull's eye. And some more facts for you guys USAid laundered nearly one trillion dollars to George Soros and related organizations to destroy America.
+
+And USAid was a scam. Anything that seemed even remotely good was transferred to the State Department.
+
+And USAid was just communism. People within communism is great still love it. Those who don't, don't.
+
+These are the top countries that were receiving aid from USAid, Ukraine, Ethiopia Jordan, Afghanistan and then Somalia.
+
+Elon says money laundering. And Samantha Powers explains that LGBTQI plus is part of everything that USAid does.
+
+Elon says that's what she said. And Brian says they're lying about RDSAID. They're lying about the USAid files they're lying about Jensen.
+
+This was quoted by Zeno Cosmograph. He says legacy media isn't even pretending.
+
+There's anything other than propaganda going on here. They're positively proud that there isn't.
+
+Elon says follow the money. USAid bought thousands of journalists with your taxpayer dollars.
+
+And they spent 75 billion dollars of taxpayer money for media in Ukraine. Not food, not medicine but media.
+
+Richard says this is what Ann Applebaum advocated for. Elon reposts this. Elon also says.
+
+USAid was a regime change operation for global homogenization. Whatever parts of it that vaguely seem they might actually help people are still being funded via the State Department.
+
+And calling on the Democrats as it counts as you will never get objective truth out of these people because to them objective truth doesn't exist.
+
+Only what advances democracy is truth. Keep in mind that as you engage with their narratives online.
+
+When ex USAid workers declare that all color revolution languages is Kremlin originated they're not denying color revolutions are real.
+
+They've decided public discussions thereof are against the interests of democracy.
+
+And data Republican says it is rich for the New York Times to claim USAid cuts caused death in South Sudan because South Sudan in and of itself was in USAid aligned creation in the first place.
+
+United States spent massive amounts of money building military and governing institutions there.
+
+South Sudan ended up in civil war and having all the resources pillaged by China.
+
+Elon says true. And a throwback to Elon at the Trump cabinet meeting the country will become de facto bankrupt.
+
+I'm taking a lot of flat getting a lot of death threats by the way.
+
+We don't do this America will go bankrupt and that's why it has to be done. And USAid in conjunction with an.
+
+Obama administration leftover CIA analyst funded Trump's second impeachment with your taxpayer dollars.
+
+Mike Lee says you can't hate USAid enough. And this is from Mike Benz it says the craziest part of the leak cement the power call was her complaining that USAid has no transparency utterly clueless to the irony that she's only experiencing what she did to everyone else.
+
+When the outside as a civilian there's no way to see what the agency is actually doing she said.
+
+And I'm so sorry guys I am recording this in my car on my hotspot so I can't play any videos but Elon posts this video of Kamala Harris.
+
+With the caption it's very clear Kamala has no clue what she's talking about and Elon is cutting through the lies and is driving the propaganda media crazy with the truth.
+
+This is real this is terrorist with USAid equipment. Arthur McWater says the nice sounding agency that helps people here's the reality and Elon reposts that.
+
+And Mike Benz says the Washington Post failed to cover the USAid file we included where USAid legal counsel to the agency censorship staff they could keep privately pressuring the social media platforms after the.
+
+Murthy the Missouri injection but keep it out of the Washington Post. And Dave Chappelle just said whoever leaked his Charlie.
+
+Kirk joke is the real enemy of free speech. Elon says incredibly mean spirited of Chappelle and Obama's attorney general just demanded a DEI infused nation in revenge on anyone who bent the need to Trump and in the UK 33 people have been arrested in connection with an investigation into the sexual exploitation of teenage girls in Southampton.
+
+Rupert Lowe says I know Southampton I love the people there it's horrifying to think what has been happening.
+
+Please listen to me when I say this these gangs are operating in almost every town and city in Britain.
+
+It is everywhere present tense. Elon reposts that. And John Cleese says.
+
+I'm wondering how long it will take for them to come round to arrest me. I'm a very strong critic of many Islamic practices many of which are barbaric.
+
+Surely this statement is illegal in laborers at Britain. And on immigration.
+
+Middle Temple says congratulations to the 80 new baristers called to the bar this afternoon wishing you the best of luck in your legal career.
+
+Matt Walsh says this is absolutely wild not one English person in sight.
+
+The great replacement is in one image. You can see that right here. Elon says it's just literally true.
+
+And on racism Elon reposts this it says white people who apologize for the actions of their ancestors to appease the people who hate them are the biggest cowards and pussies on earth.
+
+He also says 100. And on crime there are several cohorts in which around 1% of people do the majority of all crimes.
+
+In Atlanta 0.2% of the city does 40% of a crime and in New York City 0.0064% do 44% of all the shoplifting.
+
+And this is crazy. Afghan women in Balkh province in northern Afghanistan are facing new restrictions under the Taliban with hospitals and clinics ordered to stop using female patients names and official documents prescriptions medical records instead refer to them as BB.
+
+J.K. Rowley says the horrifying plight of actual women and girls in Afghanistan the UN free and equal is busy defending the right of.
+
+Western men to identify as lesbians. Moving on from politics multiple people who have dated or been close to.
+
+Elon Musk describe the same scene Elon doing karaoke he can't sing not he's modest about it he just can't sing he actually can't sing but he commits so fully that everyone in the room forgets it sounds so bad.
+
+Grimes once said the karaoke was the moment she knew she loved him.
+
+Friends describe Elon at karaoke as a force of nature he picks songs that are too high for his range too fast for his timing and too dramatic for his voice and then he performs them with the conviction of someone headlighting Madison.
+
+Square Garden arms out eyes closed everywhere delivered it means everything.
+
+Elon says I almost never sing and here's the Elon quote put never went to therapy on my gravestone.
+
+Elon says yes throwback to 2008 here's Elon Musk with his sister Tosca and two of his kids in their karate uniforms at SpaceX's.
+
+Hawthorne facility and see that right here and Elon reposts that and here's a terrible way to go it's a glorious death in battle and the guy on the right is most warriors and kings throughout history who just died of deadly diarrhea.
+
+Elon says so many times having a laugh and Toby Luck gave from Shopify shares Big Black Friday for Shopify merchants as they saw a $7.6 billion in sales on Friday with peak sales hitting $6.8 million per minute and it peaked at 13.1 million requests per second.
+
+Elon reposts that and that my friends is everything Elon said today we saw Elon say the Model Y is the best selling car on earth.
+
+Starlink helped rescue five people in Argentina Elon wants to build a Karen bench to test how much of a Karen an AI actually is essentially a boss for all AIs and he says.
+
+USAID paid thousands of journalists with your tax dollars but as always if you'd early access to these videos consider joining the channel as a member click the link in the pinned comment for a free month of self-driving and if you're interested in Tesla and SpaceX stock.
+
+I am try interactive brokers and here's why I recommend them first cost you pay zero commission on US listed stocks second is margin if you borrow this is where they shine their pro margin rates currently start around 4.13% and drop as your balance grows third is selection you get a massive range of tradable securities including foreign stocks plus options futures forex and even prediction markets all from one account and your idle cash actually works for you interactive brokers pays high interest on uninvested cash and getting started is easy there's a zero dollar minimum balance and no general maintenance fee if you're interested in learning more consider using the link pinned in the top comment truly is the best but anyway.
+
+I will see you guys tomorrow.
