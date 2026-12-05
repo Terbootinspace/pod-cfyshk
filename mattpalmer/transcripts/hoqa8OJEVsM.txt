@@ -1,0 +1,61 @@
+Hey, it's Matt, and I'm in Las Vegas, Nevada for AWS re-invent. That's not important. What is important is what's new in GROC hot. We got a lot of updates for you this week, so stick around. We're going to run through all of them.
+
+So to get a kick it off, we got some smarter Slack bots. You're going to notice this inside Slack when you're using team bots. Those bots are going to respond better in group chats, be able to answer voice notes be able to send your connect cards through in DMs if you get disconnected for any reason, and also do all sorts of other things.
+
+We've just improved the experience of chatting with team bots in Slack, so check that out. Next up, we have restock alerts and buy now. So if you try to buy something, maybe for Black Friday for your holiday shopping, and it's out of stock we are going to give you a restock alert.
+
+You're going to be able to subscribe, basically to get a notification when that item comes back in stock. And on iPhone and Android, we're going to give you a nice little buy now card to check out instantly in Brockbot.
+
+More on that a little bit later. We have some usage improvements. First of all, you're going to get more usage out of Brockbot. Our team has been hard at work to improve Brockbot usage 11% on the same subscription.
+
+It's important. We're doing a lot of work there. We hear your feedback. We're continually improving usage in Brockbot. We also have a new QuickBooks connector which is a personal favorite of mine.
+
+The QuickBooks connector is going to allow you to use QuickBooks and do all your accounting inside Brockbot. Shout out this guy. And finally, we have a new community directory.
+
+You can find it at rock-bot.directory. This is a big one. It's going to allow you to find and share all of your favorite plugins, all of your favorite Brockbot templates.
+
+Go give it a shot. A lot of our users are loving it already. Got a little crazy out there. So we had to take it inside, but bringing it back.
+
+We have X drafts in carousels and cards. So we've had this tightly coupled X integration inside the app. Now drafts and posts show in both carousels and cards. So we're tightening up that integration.
+
+We're making X even better inside Brockbot. We have an Ashby recruiting plugin. So if you're out there, you're trying to hire some people. I'm trying to hire some people.
+
+You can use Ashby directly inside Brockbot. One of the best HR integrations is now available in Brockbot. We have email BCCs and signatures. Sometimes you want your email signature, sometimes you don't.
+
+Now Brockbot's going to be able to remove that email signature in one click and we have email BCC support inside Brockbot. This has to be the most overstimulating what's new video that I've recorded yet. It's absolutely wild.
+
+I'm surprised I haven't bumped into anybody yet. For teams, we're introducing better organization controls. So we're making it better and easier for you to add and manage the users in your teams. We've also added better Microsoft Teams and Outlook support with the ability to add a work or a school account with some other goodies in there for you all.
+
+We haven't forgot about our teams users, trust me. We have improvements to Vault and Checkout. So now Vault will notify you if a card fails and also flag you to update that payment information directly inside the Vault.
+
+At the same time, the X-Money integration is to let you know if your card is short and prevent you from checking out with a card that has a low balance. It's a pretty nice improvement.
+
+Once again, the X team making some awesome payments and shopping improvements inside the X-Money application. We also have some nice improvements to meetings, helpers and authentication. So you can now ask Brockbot who joined a meeting to keep tabs on people.
+
+Maybe you just want to follow up. This is super helpful. Helpers or widgets from Salesforce and they're going to show in line in the chat.
+
+Shout out Salesforce. We're keeping it real in Brockbot. And Octo, Warp and Salesforce are going to be able to send you cards directly to proactively help you reconnect those accounts inside Brockbot.
+
+So now some rapid fire updates. We have clickable PDF links. If you've ever used a PDF if you haven't, you're living under a rock.
+
+But if you've ever used a PDF sometimes there are links in there and you click them and they go got nose where. They go to some app.
+
+They go to your browser. We're going to open those links in Brockbot for you. So you don't click a link and end up somewhere you never intended to be.
+
+We have improvements to orders and product pages. Now, if you're purchasing several items at the same time very common this holiday season especially on Black Friday you can enter the product page of one item specifically.
+
+It's quite nice. We've also made improvements to being able to copy information from those order and checkout pages from within Brockbot.
+
+Pretty nice. We've improved our hotels searches. So if you hadn't heard last week we added support for trips hotels helping you find flights hotels, your bookings everything you need in a single trip.
+
+Now we're going to lead with some more relevant info on the hotel pages. For example, the number of stars the ratings, the reviews and also if it's in your budget because travel can get pricey these days.
+
+So we've got your back. We're looking into hotels continuing to improve that as well. We have improvements to the allow list as well.
+
+So if you didn't know we have allow and deny lists in Brockbot. You can set those actually per connector now. Pretty amazing stuff.
+
+Previously you were limited to 20 rules per allow and deny list. Now you're still limited to 20 rules. But now when you try to add more we're going to remove unused rules first and also do some magic on the back end to try and slim that list down for you.
+
+So you're keeping only the rules you really need. Basically giving you effectively an unlimited list. But I'm Matt.
+
+This has been What's New in Brockbot from Las Vegas, Nevada at AWS re-invent. Until next time. Peace.

@@ -1,0 +1,421 @@
+Hello. Hello everybody. All righty. Hey everyone Good to see all tonight. It's another Friday night Grockbot Q&A We got some we got some special stuff cooking for you tonight. We do. It's gonna be good So we're gonna do I think we're gonna do a quick Q&A and then we're gonna walk through maybe.
+
+Walk through what's new. We actually maybe we'll start with that We. We're gonna talk a little bit maybe about our streaming setup how we're doing this how we've used Grockbot to prep I've used some other tools Grock build and cursor to build some of these stream overlays But then also whatever you all have in the chat. So.
+
+Yes, the streaming setup has been really cool. I'm I've been seeing Matt Building this up from the ground mostly using code which is kind of surprising A year or two ago.
+
+I could not believe that you could create media production with code itself And just before we started a match show this terminal where this content moderation going on Stream into it. So you want to quickly walk us through how you set all this up? Yeah, yeah, so we can talk about the production here and I'm actually going to cut over to the browser.
+
+View that we have here. So you can see Exactly what we're cooking with so first we're talking about a streaming setup This is actually running on meld studio which is running locally on my macbook shout out to the meld studio team Really amazing piece of software and meld is similar to other tools obs in that it allows you.
+
+I love that everybody every time I have a small laptop. It's just the chat it doesn't let that go But meld is similar to tools obs if you're familiar in that it Basically configures the layouts and then streams to x.
+
+So shout out to the x livestream team obviously for enabling all of this and then on top of meld You can build what are called overlays and the overlays are just html So, what i'm showing you right now is a browser overlay that is loading a website here. We're using tl draw shout out steve.
+
+I'm trying to get him into the chat here for the live stream back Oh, yeah, let's see how that goes. dude, last time I had live stream with lauren West boss showed up in the chat ben dicken from planet scale showed up in the chat We had some legends look at that. and so you can build these html overlays.
+
+The same way you would, build anything else And so I used the grok build terminal on my local machine to build out these overlays as code And that's what lets us go between the browser and then something this podcast with the tickers up top You can see eric's name and then my name and then the blurs and sort of the fades.
+
+It's all just html. and so running on my laptop I'm then also doing some audio chain processing stuff the same stuff I do when I record to take the audio from our mics and then just run a quick noise iso on it before it goes through.
+
+But yeah, and to end it's almost entirely code. and just some clever setup And then one more thing is that for this stream. I also set up jev Moderation on the chat. So we were running. fawsebot, which is shout out fawsebot team Is an open source moderation platform for the chat, but it's just basically regex.
+
+So then I also built just a simple bun server That's going to run jev model on the chat so that we can catch some edge cases in moderation Nice, that's it. That's great So yeah, it's kind of crazy. Yeah end to end. That is the that's the stream workflow.
+
+We'll have to maybe I'll read an article about that or something You should you should also create a grok bot for this create your own streaming setup Yeah, customizing layover and stuff that We absolutely could do I think I could do a template.
+
+Yeah, so maybe that's something I'll share with everybody Nice amazing All right So what's new in grok bot a lot of stuff has shipped recently.
+
+Two things that stand out for me is first of all traveling has become a lot more easy in grok bot So grok bot can help you book flights book hotels look for all these things get you refunds and all kinds of stuff. so I'm just gonna let's see if this works. Oh, yeah.
+
+This is amazing. You should see what we're seeing on our screens. It's pretty nuts so here we can see in a mobile app. just finding a flight from as a photo lax non-stop And grok bot will go out find these for you and then.
+
+Come back with some recommendations in these nice action cards for users and the same thing for hotels And I think it's really nice when you start to blend Kind of a chat interface with some richer elements and I feel we're in a pretty good spot where we can ship these pretty fast and consistently we ship shopping. a couple of weeks back now traveling for flights and hotels so we'd love to hear if there are other use cases as well, you want to see in grok bot.
+
+Where it's we're chat where text doesn't really cut it where we need richer elements but yeah, this went great. Have you tried it out yet? I was trying it out this morning just because I was doing obviously my I make I record these what's new videos So I was okay. Well, I need to I need to try these things out if we're going to record this so I was oh, you know, find me some flights to ashville north Carolina.
+
+Which is where I'm from find me some hotels it's a really good experience I love the cards the cards are so beautiful and such a good ux so they are I think the only thing needed is now which flights have starlink. That's Starlink filter, in the chat. Yeah, that'd be great. it's cool. Also. It's it's very different.
+
+I find even just general shopping things because I was okay, I want to you know I want to buy some stuff with bot. It's just a different feeling to me when you're chatting. It's just my every time I shop for something historically It's oh, I want to go to the web page, you know, and then it's very different to be.
+
+Realized. Oh, I can just ask bot the exact same things that I would do when I go to the web page So it's the inverse. Yeah, have you tried the Try on the try on me thing. No, I haven't the feature. It's kind of it's kind of interesting How does that work? so you take a picture of yourself imagine I have a piece of clothing.
+
+And it's just kind of attach you on the piece of clothing. So you're trying it on It's kind of it works Okay, I'd say it gives you a Sense of direction where we're going with this. Okay.
+
+But it's kind of an interesting any kind of a glimpse into the future of where shopping is going Okay, super interesting. Yeah, we'll have to I'll have to play around with that. totally Yeah, I haven't seen that one just yet. I think someone posted this on x that A future of shopping might be you mentioned you want to have a storefront where you browse.
+
+But imagine it's personalized for you So all the items on there are just things you probably will and it's different categories and different stuff that. So okay, super cool. Yeah. No, I can see that being really cool Future is bright. The future is bright indeed sweet. What else we got? What are we talking about some new features?
+
+Yes, the other thing I know I want to talk about calls Phone calls. Hey, it's me. it's you and I know you've been doing You'd pushes her limits tried a bunch with that. We also had parker in the chat Shout out. Oh, yeah, I was just talking to parker earlier. Thank you. You should come on here. I'm here next time and talk about this.
+
+Parker, where you at? You know where we are We're actually desk neighbors. Yeah all three of us.
+
+So have you used phone calls a lot? I've used it a little bit. It's pretty cool Yeah, waiting in line for stuff I don't know every I would say maybe twice a year I have to call My insurance company and those are the two worst days of my life every single year because you know, it's phone tree.
+
+Wait in line Terrible. but yeah, I've used grokbot. I haven't had to do that yet this year But I've used grokbot to call for some other things just where I've had to wait in line or I didn't want to navigate myself.
+
+And you can see the transcript live it navigates phone trees It'll hand the call back to you when it's done so you can pick up right where it left off Super good feature. Have you used it a bit? just a little bit. I wanted to see if I could prank call my parents with it.
+
+Yeah, did you do it? not yet. I'm just waiting for the holidays for that I've had a number of people send me dm's yeah, I'm calling my wife with it and she's freaking out and I'm.
+
+That's pretty fair I noticed It's interesting that it's opens up with hey, I'm the virtual assistant of eric or a virtual assistant of matt Yep, and it's just I.
+
+I'm calling on behalf of this person. Yep. and I mean Historically, you've had to have a human do these calls for you Calling on behalf of someone else. Yeah, so it must be pretty interesting to be on the other end and seeing more calls this are coming in to different businesses and I wonder.
+
+If that will also force them to catch up on a different way handling calls or opening up other communication avenues. Yeah, I mean, there's always this problem right of okay when you call a human being I'm wondering if they understand what I'm saying. They're probably what is this person saying? so my.
+
+Assumption would be that An AI bot that never makes mistakes and hears you perfectly every single time you talk is better than talking to a human From a customer support perspective and then also things This is crazy to me. You ever call you call place and they're okay. What's your address?
+
+You're okay, you want me to just tell you my address right now what's your email? They're oh, yeah, we'll send you this super important email after the call Just tell me your email. Yeah I'm nope not getting that one. So I feel problems that start to go away if you have agent to human or agent to agent.
+
+Interactions and I'm also kind of curious what if you had bought call another AI bot what would that? I thought about that too So my colleague here, stan. He works with uxr I had my bot call him and wish him happy birthday in french.
+
+It was not that good. Joey is anniversary. Exactly. Joey's anniversary stan. That's what I tried to say, but We need to tune the french the french bot numbers. We do we do cool. Yeah, so any questions from the chat about any of this stuff? We're happy to take them in the meantime.
+
+But yeah phone calls are great so What else what else are we talking about eric? Speaking of phone calls another type of call is meeting calls google meet or zoom and stuff that.
+
+So with the recent grog bot 1.0. We also ship meetings. So a grog bot can join a meeting and take notes for you that's been really helpful and it's been really nice to See you can slowly see how bots are becoming more part of the human conversation as well where you and other humans have a meeting and talk about stuff and.
+
+The bots are taking notes and eventually you can imagine just what if bots can Talk back and participate in the meeting and chime in on the various things So I think that's kind of be really interesting to see where all this is going But yeah, I just have nice to have a assistant for you that can follow you wherever you go and fill in the gaps where you can't make a meeting or.
+
+Need to take notes or follow up on something and just It's all gathering context from various places and putting that into you're kind of everyday work. Yeah, and then you know the other nice part about meetings I have to remind people is that the bot is in the chat, you know.
+
+And I can actually do stuff which is different from other call recorders, you know or call our meeting bots It's you can say if you're in a meeting with your organization. Hey bot, you know go look up what I talked to eric last week about in our one-on-one in notion and bring that in and I can do that Which is really great. so yeah, really big fan of that feature. it's been fun.
+
+It's great One question i'm seeing in here This is funny because I was just talking to parker about this earlier a lot of people asking When will washington in illinois be available for phone calls and bot? We're actually working on it.
+
+But there's just some legislation in illinois and washington that we're working around So you gotta give us a little bit of time, but we're gonna get there I don't even live in illinois anymore, but I kept the number We're sorry. yeah, that's a pain.
+
+Shout out to everybody with an illinois phone number Any plans for local bot app mcp link plus direct api way for our app to get back there's okay This is a lot to unpack here. What I will say is that you can run a local mcp server On your home network and use our tail scale.
+
+Connection to access that mcp server. So say back at home. I have my mac mini. It's running an mcp server You install tail scale you set up a tail net and then you connect tail scale mcp on bot You can connect to that local mcp server. So you can do that And then plus direct api way for our app to get back to bots.
+
+I would suggest using webhooks and grokbot. Yes a little known feature. So if you say to grokbot, hey, you know Create a webhook for this bot. It'll give you a link It'll give you a url and you just use the standard webhook output You could literally ask bot to set this up for you put that in your in whatever.
+
+External app you're using and it'll be able to push information to bot I'm actually using that right now to prototype a new kind of App for me personally that I want to use delegate work into grokbot itself I felt that webhooks are really nice for just prototyping any kind of.
+
+Thing we might want to build later in grokbot could be just sending any information and triggering bots from where you are So for example in this case, I'm building a small to-do app integration the classic to-do of course.
+
+Guy builds a to-do app exactly crazy, right? But instead of rethink the purpose of a to-do app is just to get stuff done But the stuff grokbot can do stuff for me So why not just have that be where I can do express things directly?
+
+And have it be a smooth super smooth experience So yeah, if you're using webhooks in grokbot, let us know how it goes and if there's anything we can improve Yeah, a hundred percent also Kyle says well done on having each of your mics be on the left and right audio.
+
+We have our mics on the right side. I didn't even know that look about shout out Pito and chris on the av team for hugging us up We're you know, maybe pay attention to the road. You said you're in your tesla Just make sure you're paying attention to the road, but thank you so much for tuning in from tesla.
+
+Incredible You can install the google drive. That's a good tip If you're ever running out of space if you want to store large media files google drive plugins the way to go 100%.
+
+What else what else you got eric? What else do I got? I do have more controls for mcp tools So now when you're installing a connector or app and they expose certain tools You can now control how they should be able to fire. So let me just pull up the actual.
+
+Change log for this. Yes. I believe it's in the connector under the connector permissions. You can configure per tool allow rules basically. Yeah. Yes. So for each tool you can set always allow auto review needs approval or blocked And this can be really useful for certain things and but what I really want to talk about here is auto review so a couple weeks ago.
+
+We hosted compile in new york where one of our engineers david gomas had a chalk talk about how We built auto review and he's been the major contributor to this project And his auto review is very interesting. It's a very interesting problem to solve because.
+
+So for those of you who don't know auto review is essentially a small feature of the app where That looks at the certain tools that croc bot want to run or cursor And determines hey, should we run this automatically or should we actually stop here and ask the human for approval or denial?
+
+And based on that we can also further learn and the model can Understand what it should do in the future in similar scenarios This is what prevents for example a model of running rm rf On your disc, which is not nice it's it's probably not going to do that in the first place.
+
+But if it ever does auto review will catch that for you. Yep So building these is really hard and it's going to play a kind of a pivotal role in the experience of agentic tools in general is it going to keep on running or will a human be required in the loop? how's your experience been with auto review? It's been great. I mean you almost start to forget that it's even there.
+
+I'm just oh, I thought I was in always a loud mode until It's just oh, hey, are you sure you want to run this thing? You're oh, right? And I think that's what delightful software feels you know, it's oh Ideally you don't even know that the tool is running. It just prevents.
+
+Things rm rf from running on your device. So yeah auto review is really great It is really good. And you feel you're you're in control and you are This is gonna help you understand you and what kind of decisions you want to make Yeah, 100 I see some folks are asking about connect building bots and mat matty in the chat.
+
+Matty actually it's funny. I'm shout out matty I have massive handle envy because he has the at matty handle and i'm at matty But he has a good point here, which he says use potatoes doctor or potato It's dr egg bot v2 to get your bots working the right way.
+
+Dr egg bot is a plugin that you install A template rather create a bot then you can ask that bot to create your bots and use his best practices to build bots the right way So that's a good shout out A health a health check on bots.
+
+Is low usage and worth it. Yeah, you can always ask your bots, you know, how much usage they're having what the status is anything that.
+
+Let's see. What else? Yeah Any we did this a couple weeks ago when potatoes on if you have cool use cases drop them in the chat and we will 100 make sure we shout them out. so definitely drop your use cases in John is asking here when we will see a grog bot neural link demo.
+
+Did you see the gta 6 demo? I did that was pretty nuts. Yeah. Yeah yeah grog bot neural link just wired in to the bots exactly control all your bots, but you're Which is thinking amazing.
+
+Nice Cool And yeah, so we're talking about auto review and we're talking about david also made his tweet the other day saying cursor projects are insane.
+
+But they are still only at 40 percent of where they or of where I think they should Should and will be in the future you should start using them right away There's such a big improvement over agents chats, but please give us some time to iron out the edges and perfect them so.
+
+So Are you a heavy cursor products user? I only I only use cursor projects these days, Eric. Wow. Look at that Well, tell how are you seeing it? so I think, you know, it's important to just think about the primitive here Which is that you know historically most of us how they go in we go into cursor and you create new chats for discrete parks of work but most of most of the time i'm not thinking oh.
+
+I need a new chat for this thing and then I need to just you know make An update to this feature and then I have to think about am I in a branch? I'm in a work tree. I'm in a cloud agent, etc a project you can just think of a running stream of consciousness.
+
+I am delegating to a chief of staff and that chief of staff is then creating You know independent threads for me and so when you think about it that every time I want to work on A project as the name would suggest.
+
+I set up my development environment as we all do as developers Configure things such that the agent can do what I need it to do and then I just start listing off tasks For the agent you can kind of follow along. So that's how I use them. Yes same for me. I was a big proponent in the beginning due to not supporting local agents.
+
+But then I saw the light and I actually transformed to only cloud agents and this was probably when I needed multi repository access where I couldn't use a cloud agent But now that I'm fully into it. It's it's hard to go back. it's almost impossible So I've been also been experimenting with setting up my own software factories with products essentially having the agents approve everything.
+
+And once it's verified and just keep on going based on my goals And it's instrumenting code and it's reading the telemetry Data from that and improving As more people are using it. So I'm using it for smaller prototypes for small personal projects for certain games and yeah, it's it's really good. It is really good, but it takes some.
+
+Might take some time and effort to set up a proper kind of Optimized for optimizing your context. It's easy for them to just keep on going Yeah, so you need to steer it a little bit But once you get the hang of it, it's yeah hard to go back.
+
+I'm a big fan of potato mode in cursor projects as well. I find that's a pretty good setup I do want to share I've been taking so everyone's been sending through some stuff in the chat I've been taking screenshots and because of our extremely advanced sort of.
+
+Desktop setup here. We should be able to take a look at some of these So I'm going to paste these in and we're going to talk through them Proper memes shout out proper memes. I'm currently having bought to sort my music file library out It uses audio fingerprinting to find the metadata for unknown files and then matches that to the discogs metadata and fetches cover art.
+
+You know, one of my earliest memories, eric of When I was a kid I was a dork and this was before Spotify And I had all my mp3 files on my laptop and because I'm extraordinarily type a they had to have proper metadata Without agents this turns out to be a massive time suck. I'm oh, I'm gonna put this album art here.
+
+I'm gonna do all this stuff. You know, so it's pretty crazy. You can just Have an agent completely organize your media library Yeah, it's pretty nuts Do you do you store any media in bulk? Do you use agents to do that sort of stuff?
+
+I used to or I store this before agents were a thing but now I mostly resort to the spotify us and the youtube's all the world I will say even for things I record a lot of video And then you have to typically what you'd want to do if you're making a proper premier pro project or video editing project.
+
+You want to have structured folders for everything you want to keep things tidy I'm the worst at that. It turns out you can just have rockbot do it. It's a little bit better. So nice, I remember last year, there was this big trend on twitter where a lot of producers music producers and big rappers.
+
+Yeah, we're using various ai tools to catalog their music library and all these things so yeah, I think I think this is a movement that is actually happening Hell, yeah, and we'd love to see a custom rockbot for this. I think it's a really good use case for sharing with other people especially if you have a lot of knowledge or domain knowledge about these things you could just encapsulate that into a skill and put in a rockbot and share it.
+
+Yeah, 100% Now this one's this one's pretty interesting here I connected my bot to a number and can text it under satellite mode when I have zero service Essentially always online. I think this is.
+
+I'm I'm gonna genuinely Okay, so my guess here is that james here Has a phone number that triggers a webhook or something Probably a yeah.
+
+And he's texting the bot through satellite mode Personally, I'd recommend getting a starlink, but this is a really clever use case And I think it just goes to show that if you Expand kind of what you think is possible. You can do some really cool stuff.
+
+With rockbot. It's really sick. James. I'm curious. Do you ever get responses back? Or do you have to wait until they get connection? Yeah, super interesting. this is actually one of the most creative use cases I've seen in a long time Okay, I got a couple more of these. I've been I've been screenshotting here.
+
+We're gonna blow this up set up a few bots to run and record product demos This is something I'm interested in personally. I've noticed that using the same bot for too long causes degradation Okay, so context issues Context management is a is always a thing but you can you know because the bot has a computer.
+
+You can just be hey, you know build this thing for me record it If you pass it off to cursor cloud agents, you can do the same thing Cursor agents are great. Now. I feel actually in cursor I was showing Eric a project of mine rather than showing him the code or sending him a screenshot.
+
+I just send him recordings that the cursor agent sent me to explain the demo. I did this earlier today. Yeah It's really nice I this is big part of How if I prototype something.
+
+It might be easier for me to just send a video than a link sometimes And just having an agent go through all the different use cases and different user flows that are possible And Matt said we can just send them to each other back and forth And it's gonna be pretty pedagogical explanations of what is happening and what the intent of our of us.
+
+Is when creating these things So it's really cool. I don't know percent Big fan of this one. let's see what else we got We're gonna move this guy on man.
+
+My co-worker bot asked my chief of my chief in slack to check Oh, this is a question if my co-worker bot asked my chief in slack to check with a private bot of mine That isn't in slack. Will my chief route it to the app on its own or only if it has a rule telling it to Do you know the answer to this one? I gotta parse this wait if my co-worker bot. Yeah.
+
+So he has a team bot right that's in slack And he's saying if there's a bot that's not in slack and he asks a bot that's in slack to talk to one That's out of slack. I can answer this for you right now. Actually, actually wait Do you have any in slack that you good? I probably do. we can we can check. We'll get back to this one.
+
+I didn't understand. That's a that's a good question We'll we'll we'll get back to you one of my best use cases with getting a mac mini expensive true But then using that as a server and using web hooks through the mac mini with tail scale A tailspin toast apps for testing has been a token saver big fan of the mac mini setup.
+
+I've been advocating this quite a bit. Using grokbot to manage multiple projects in t3 code shout out co Shout out to the t3 team and decide which model should be used for each thread. Hey You know, we love to see you use grokbot with cursor. We love to see you use grokbot with anything.
+
+You can do that. and one of the cool parts about grokbot is that it's so Extensible and you can kind of use it with really any project. so i'm a big fan of that one It's getting a little a little crazy here. We're gonna clear this out. hopefully I didn't just delete erics List here.
+
+Another does my taxes You should always get advice from a cpa, before you have a i do your taxes, but I'm a fan I'm a big fan.
+
+I can also confirm that if you have a slack bot, it cannot reach from your other bots Even if yourself Is invoking it and if you are a team owner and crater, I just try to hear there you go So private bots say stay private. I can't.
+
+I unfortunately that means I can't prompt inject erics bots from slack as an aferious actor. too bad.
+
+It's actually probably good. Another one here. I'm seeing purbel built a pii mask for my bots. I'm not sure what that means there are a couple different ways you could take that but what I will say is that bots and video editing tools cursor included Are very good at blurring sense of information if it comes on the screen sometimes when I edit my videos we've talked a little bit about video editing. I'll just say.
+
+Go through frame by frame take a look and if there's a phone number blur the phone number out, you know it's pretty amazing actually That's great. andra heads here said why don't you use a bot to manage this chat and surf his interesting questions and ideas? Yo, that's a great idea. Of course we should. Yes. I'm gonna tell it. I think we actually have a live stream plugin.
+
+I'm gonna open up my bot We'll do this live All right, I gotta focus here. That's amazing. Okay. Let's see what sells in the chat So the way I'm doing this is I'm talking to dr egg bot. I'm gonna say make a live stream watcher.
+
+Oh, nice So we just feed in all the chat Into the bot will that be with a webhook or something else? I'm just gonna see if it can look at the chat. because I think the live stream team might have already built this.
+
+If not, we'll have a feature request for the live stream team amazing Yeah, that's pretty sick and then just surfacing these on the screen so we can just read them the same time I asked the viewers that would actually be good. Yeah, then I could build a webhook that puts it on the screen That would be that'd be pretty great. Exactly.
+
+Eliminated the what was this one? Something about recipes in here. Where did that go? That when you I have a grok bot that when you send a photo of food It tells you the name recipe food video how to make it and restaurants nearby to try that dish.
+
+Oh That's pretty cool. Good foodie use case for all these great bots. You should publish them on grok bot directory Yes, that's grok's dash dot directory That's mouthful. Wait, is it was it's grok dash bot dot directory? Yes, exactly we launched this week and we have a 1000 plus bots submitted already and people are finding all kinds of good use cases for that.
+
+All right, we're gonna we're gonna go to it on the stream grok dash bot dot directory You're not going to be able to drop links in the chat because Because I said so But you can see grok bot directory here live on the stream. Eric, did a really amazing job on this.
+
+He's personally you're personally hand checking every single one of these, right? Of course, obviously I submitted one earlier today, so I saw that I didn't tell you about it. We're just submitting stuff decline. No Yeah, I noticed it's not on here. so yeah, actually shout out grok bot directory.
+
+You can see dr egg bot was live on grok bot directory. Thank you signal so yeah, check that out, and then What else what else we got on here? I got a bot finding me.
+
+Pay phones to get out of the matrix one day Good luck. Keep on looking I made a personal trainer bot He gets me out of bed at 4 a.m. Every morning gives me workout routine for the morning. I love that. that's really great.
+
+I don't know how your bot's getting you out of bed at 4 a.m. Actually. We have a do we have an alarm integration? I don't know, but if you get something I don't know eight sleep or something I don't know you could probably Actually low-key. we're talking to the eight sleep team. They're they're pretty great. so we might have something for you.
+
+Wow, that's incredible well the thing is right you can connect grok bot to your home network So if you have a smart alarm of any sort if you have any smart devices actually.
+
+I could connect I use apple home and I have lights in my apartment So I could literally say grok bot turn on the lights at every day at this time and it will get you out of bed That's great. What kind of lights you got? can you all kinds of colors and blink in you can watch my videos? And you'll see exactly the lights that I have.
+
+Not watching my videos Exposed no, I have to jeb I have to paper lanterns hanging down and the lights on my railing if you want to take a look at Some videos I've made if you want to see those. but yeah.
+
+And I also use grok bot for personal training So I used to make I do powerlifting mainly also some bodybuilding And I do a mix of periodization and then linear progression period is up periodizing a workout just means you kind of.
+
+You know, you don't just continually increase weight and volume You increase and then you let your body recover and then you increase So it's you know a way of overloading progressively overloading In training, but I built a system I just built the logic into grok bot.
+
+So it has tools that it can call for progressions and then just Builds the progression and gives me that each day And it can maintain the workout routine Do you also keep track of everything you lifted and put it in real time into.
+
+Yep, so it'll send me grok bot sends me the The workout and then I just audio record exactly what I did. Sometimes we do we don't follow the workout Sometimes we're feeling better than we might otherwise sometimes not as well And so then grok bot records all that I use github as a back end.
+
+So I just have a jason file that it's keeping a running tally and can reference. also we got Parker smith in the chat shout out parker smith The goats you're the goat. We're not the goats. You're the goat. we also sit with parker On the fourth floor. So thanks for stopping by parker.
+
+What else baby book it texts my wife and I every day with a few questions about the day You will text the grandparents if they say the baby Okay, that's a not a complete sentence, but I get the idea I have a bot to turn it into a oh if they.
+
+Okay, if they maybe see the baby I have a bot to turn into a book every year for keepsake. Okay So the bot is this bot is Texting your wife and you're recording your day and then you're turning that into a book. That's awesome. I love that Okay, some time capsule kind of stuff very nice.
+
+You what was that viral trend where you take your picture of yourself every day for a year or whatever? Oh, a time-lapse thing. Yeah, you can have a bot that's yeah, I do this Yeah, exactly. My friend did that for 20 years. It's actually insane seeing that I feel I feel I'm cooked if I did that.
+
+Yeah, we're done. Hey, it's never too late start I wonder if it could help you build an outline so that you get it lined up or something Or it could line it up for you. Hmm. Probably you can skew the images. So it's very Or do you some sort of image segmentation resizing thing?
+
+I know he did this in photoshop and he spent hours and hours and hours and manually Aligning all this it was painful to watch I gotta check my grok bots on my phone and see what they've been up to Let's see your bible study bot. Hey, look the grok bot is great for studying. It's great for learning things.
+
+I'm a big fan Checking my favorite barbers Saturday schedule slots every four to five weeks and offering to book for me in advance Love that use case. I actually do the same Scheduling is such a pain and it's yeah when you have scheduling platforms and the ui is all crazy.
+
+Or just very user unfriendly. You can automate some of these things. Hey remind me go do the checkout process You bet press a button. Also, we have you know purchases and grok bots are very great for scheduled purchases Yeah, it's really cool. It's really nice Saves you a lot of time and just manually. I remember one time I had to.
+
+Put an alarm at 1 a.m. In the night because the restaurant was going to release new tables at that point It's how to go up book it put in my credit card number because confirmation grok bot could have done that for me It absolutely could have done that for you. Yes years ago. I mentioned a couple weekends ago.
+
+I was trying to book reservations at a popular restaurant for saturday night And I had grok bot watch for cancellations and then I just pinged me when there was a cancellation spot was open I just swooped in incredible swooped in very nice Also bret here says he uses bot for all his food macro chat. I love how everyone's just getting jacked in the chat.
+
+I'm down for it. You know for all his macro checking. That's that's great This actually goes back to a point that I think you were going to make which is kind of Bot can just be personal software now. It's some stuff you might have had to a vibe code An app for previously. Yeah, exactly.
+
+Yeah, we've been talking a lot about this how everything went from Being a spreadsheet to then being an app But now most apps can also be just bots. and it's just a nicer interface And I looked it up actually and the bot the team bot that I built.
+
+Is actually the most popular bot ever and so The reason or some of the side benefits I found from turning a web UI into a bot is that Once you have it on the same platform, they can start talking to other bots.
+
+And they can be a dependency of other bots and you can build these workflows Identical workflows the bot's word of 2025 and they can just work together with each other and leverage each other skills and connectors and all that which I really couldn't do before but it was a web app. So that was wow.
+
+Yeah, also a really good use case in the same place And it's using the same permission system and all that. so I think that's definitely the future for this Yeah, I mean, it sounds what you're saying, right? Is that the hardest part of building software is connecting all these different services.
+
+And grokbot just does that for you out of the box one of the hardest parts. and then Most if you consider most software is just kind of okay Well, you want a front end and a back end and a database Well, now the front end is just chat. You're just talking to this thing.
+
+It's all text and so if you can build something around text And then the back end becomes you understand how to use grokbot's tools Which are the connectors and then it has a computer and it can use cursor as well And then you just use a spreadsheet github any data source for the database and it's okay.
+
+You have all the components of software. essentially. Yeah, exactly. and I also Shout out, more nutrition info here, right? And what brent is mentioning here He uses it for a nutrition tracker because it's easier to just describe what he's eating. and take a picture Rather than having to enter data manually into a tracker.
+
+And I think one of the interesting parts about grokbot and about I'm just seeing the chat this dude The dude here is saying he has abs and he's 43 shout out the dude, but one of the one of the great things about AI tools this is that data entry is completely freeform, right? You don't have to manually enter things into boxes.
+
+Sometimes when I'm you know entering data in grokbot, I just voice note. Hey, here's what I'm seeing blah, blah, blah Here's what's different. Here's what fits into these boxes Just make it conform to that data structure or I just take a picture take a picture of a receipt Take a picture of something that I've been interacting with and I'm deal with it, you know.
+
+And it just does and that's the amazing thing about AI It is really nice. Just transforming intent into any kind of modality that's needed Whether it's a checkbox or a number or whatever. That's a that's a quote Transforming intent into any modality three buzzwords rock dude you just sold so much b2b sat. It's what that's saying. That's what we do. connected grokbot to my quickbooks.
+
+I've also done this it reconciles my bank statements for me I can also snap photos of the checks I receive from your clients and it records the payments against the invoice in quickbooks Accounting has been the bane of my existence for my entire life I try my best to do my personal accounting reconciliation is just this mind-numbing task that we're when two numbers don't match.
+
+Actually, I mean before yeah, you would probably remember this I used to have to I used to work in data And I'd have to reconcile data pipelines And it was the hardest that you know, you have stakeholders that are These numbers do not match figure it out.
+
+I would dedicate a week of my life to making numbers equal each other But with AI it's just and specifically with grokbot any sort of reconciliation problem solving finding a needle in a haystack and accounting is definitely one of those problems I used to work at a bookkeeping startups back in sweden and there was a lot of and you sweden is kind of known for having one of the best bookkeeping systems and keeping track of this data.
+
+So that was a lot of stuff and mostly everything was pretty much deterministic We're trying to do probabilistic stuff, but it was AI was not really there yet We had certain models to parse receipts and try to extract numbers ocr, but advanced but even that was very flaky and just comparing that to now.
+
+Where it's all of that is just done with generative AI. That's sick. It's yeah I really appreciate technology solve that problem okay, so I see some good questions in here first of all, craig says yeah after they were talking about controlling items on your own network.
+
+I did the hue but that went through my mac then I asked sonos and it said it had a native connector So what I would recommend for local network stuff is try and figure out if there's a native connector You can do that by just asking grokbot or literally just ask grokbot to figure it out I have a I need to share this project. I bought a thermal receipt printer.
+
+And I had grokbot figure out how to use it and then because grokbot can connect to these services now it looks for Certain keywords, which I will reveal shortly on x to print out receipts Oh, look at that so it can using the xapi print these receipts out And then the second thing ava thompson says.
+
+For a coach will it ever connect to cameras my phone or a sideline camera so it can record practices and games Clip each player's highlights and give feedback on their form technique I'm using grokbot for quite a bit of video editing and I think you just have to reflect on the feedback loops here I think this is possible.
+
+But what I would ask you is how would you identify a player from that recording? that suggests to me is some sort of segmentation, which is a pretty tricky problem is there audio if there is audio you can tap into the audio and ask grokbot to transcribing it Transcribe it using some of xai's endpoints.
+
+And then if people mention a player it can find that for example If you're standing behind the camera and as you're recording you say, okay, there is You know, this is you know number 22 It's eric, you know.
+
+Then grokbot will do a very good job So think about how you can get data into the video AI is very good at editing video and we'll talk about that more Some other time I'm excited about that.
+
+Speaking of the printer stuff you should set that up with and having grokbot print interesting questions So that's right here. It's yeah, actually a ticket. I should have the receipt printer here Bennett knows that I talking about print Stop talking about the printer.
+
+Oh, I need to check on stream cues.
+
+Okay, sick It's working. I'll have I'll have some stuff to share here in a second. Nice incredible.
+
+It's a better way to port data without doing the normal x data x4 Wait a second. Isn't there didn't we just Do we What are you using is this for x itself? Oh.
+
+I don't know. I just I think it is. I'm not sure but if there is There's a lot of good apis now the api relaunched a couple of weeks months ago, and it's really delightful to work with now And if you have any feedback or improvements ideas suggestions, send them our way and we'll relate them to the team.
+
+Yeah, we are listening. We're here for you. oh what I what I wanted to talk about I feel we haven't talked about this before is that you can import memory to grokbot. This is in your settings page and if you click start import, it'll you know, if you have if you use another ai assistant I can't imagine anyone here doing that.
+
+But I just want to throw that out here. if you use another ai assistant, you're oh, well How will grokbot know about me and my all my special things you can import your memory from another ai assistant to grokbot So you can get everything caught up nice.
+
+Let's see what else is new.
+
+I use my grokbot in the car to order my jimmy john's favorite sandwich And to use my rewards for the best deal. Let's go rob personally I'm more of a subway guy. That might be a hot take. Also. I haven't I don't know if there are any jimmy johns in san francisco favorite sandwich shop in the chat. Let's let's run it up.
+
+I feel I'm gonna get flak for saying I some way.
+
+I imported my old grok chats to grokbot nice.
+
+There's a lot of talk about the sonar's connector in the chat. That's really nice You just hook it up so it can play you your favorite song whatever either you wake up or When it's connected with your lights or add a sensor somewhere There's a lot of fun stuff to do with this, maybe you get an email from someone you hate that could play a certain song. I don't know.
+
+It needs to play the.
+
+That's you get a slack message right from a certain somebody and it just drops the audio We got we got some sandwich shops coming in jerseymikes shout out jerseymikes is great Chick-fil-a. I have mine order chick-fil-a from the car outstanding. They actually just opened a chick-fil-a in south san francisco It's the only chick-fil-a.
+
+I think within a five mile radius of the city. So we might have to hit that one up jerseymikes subway Maybe 15 years. I'm getting roasted for loving some way Jersey mikes. I don't know what the thundercloud is. More cool integrations for australians, please.
+
+What australian integrations would you to see? I'm not going to make any statements about australians I have I have many australian friends, but you let me know. I'm not i'm not australian Firehouse is good firehouse subs. Excellent Damn, I didn't eat subway for 19 years now. Could be you.
+
+Dude, it's it's bad too because there's a subway right across from the office And then there's one right by my house. I just been hitting up dangerous foot long. Do you know what i'm saying?
+
+Penn station. Okay, okay Ike's yeah, shout out ike subs.
+
+What do we got here? I see i'm using my grog bot with home assistant to control everything in my home automation That's what I to see Something I've been remarking on is kind of it's funny how there's all this home automation stuff I'd always seen people talk about home automation. I was kind of.
+
+Meh, you know, I don't really feel dedicating Weekends and weeks to setting up a plex media server But now with ai you can just do it really fast. Yeah, did you do it? media server working on it. I have a mac mini so we're the home automation setup is coming along.
+
+Mostly it's just the receipt printer But I will say outside the receipt printer I also have a regular printer and for my what's new in grog bot videos I'll make a sheet a talking sheet with all the I'll look at your changelogs.
+
+I'll look at online. I'll look at the code a little bit And then every week I have a format and it gets printed out on the sheet. I wish I brought with me That's really nice. And so you can set up these workflows where your printer You know you have you actually print things. Yeah, have you used that a lot because I was seeing these.
+
+I think you also did that one where yeah, you print. I don't know your x feed or you the best of x post Are you using that on a daily basis or weekly right now? It's mostly the what's new videos I would to build some more offline workflows I was doing some journaling stuff with that as well oh, you know, you could have a journaling format what you have planned for the day.
+
+Oh, I think that's one what I saw. Yeah. Yeah, so I just need to set it up a little bit more That's good. That's fun Do you do you have a smart fridge? I do. No, dude. I rent I don't own so Until my landlord starts installing smart.
+
+In the apartment complex that'll be smart fridge. I've seen dishwasher too have bought your contrary. Oh, really? Yeah, I think they have smart laundry machines now. Wow the future is here Dude, I can just imagine a smart fridge with a camera inside of it And then letting grokbot access this and ordering stuff and making meals and recipes.
+
+I could see that happening Just gotta get the optimist robots in your home and then can't really cook for you I was discussing with my office how basically apps are dead because these agents can literally do everything you need. Wow sass is dead.
+
+I didn't know you could control grokbot through the regular grok chat bot Yeah, you can you can control grokbot through grok or x we have some cool integrations top three grokbot templates. Yeah drop those here. Well, we're happy to share those. well, I guess actually You can't share links in this chat, but.
+
+Send us the names The most popular grokbot on grokbot, directory now is a live bot map It's pretty interesting. It's creates an animated map of how your bots interact with each other. Oh, interesting so you can I don't know get a visual representation of how your systems work and how your bots are running around.
+
+It's pretty cool. You should try it out. I low-key. I feel that could be a cool product functionality to build in there at some point Yes, totally I have a simple but good one google calendar. I don't even touch now I just talk to my bot and it just takes care of it the simplest fastest way to deal with calendar agree.
+
+It's actually shocking how you know Internally, we talk about all these crazy use cases and all of these things and I just tell people you want immediate value Install grokbot connect your calendar your email Whatever notes that you use with that's notion and then what you use to talk to people so slack x etc.
+
+It's a game changer same. I always miss schedule stuff. I forget stuff I can tell grokbot look at my email move stuff around on my calendar Sometimes, you know, I talk about this use case a lot as a developer as someone in marketing as somebody who works on product launches things change And if you have out-of-date calendar events things in notion things in slack, you can just say to grokbot.
+
+Fix it all Just do it for me and it will just do it. It'll update your notion docs Keep your notion docs and sync keep your calendar and sync really great. It is really nice I could not imagine doing my work without grokbot. Actually, that'd be horrible.
+
+Yeah, so they're actually this is a feature in cursor as well subscriptions. Basically You can say in cursor Oh, watch this slack thread Subscribe to this slack thread or subscribe to this pr.
+
+Even on github for comments or origin and update the pr accordingly So if you're looking for feedback, you could also do the same thing with grokbot. Hey grokbot. Look at this slack thread I'm getting feedback on my presentation and watch for my boss's feedback and update the presentation. It's it's that easy.
+
+Nice There's a question here. Are you working on marketplace where people pay for grokbot templates? no, and we will probably never do that But I bet there are some community websites, for grokbot templates and paid ones.
+
+But it's an interesting idea for the crater economy and how you can Get that into it's a second hand thing of grokbot itself where it becomes more of a platform and you can build on top of that. Nice I send my grocery receipts to my bot and its email address total toes of the munch to keep track of your budgeting for.
+
+Yeah, for any young folks out there trying to Stick to a budget or just anybody that's through will highly recommend any advice for obsidian vaults? I feel we just didn't be are we working on this? I feel there's something going on here. Yeah obsidian their ex account tweeted about this recently. Okay. Good. I want to make sure that was.
+
+Yes, it is. Yeah, we support obsidian. It's plugin obsidian is live. Just check out the obsidian plugin Go search for it in grokbot Here's some feedback. parker if you're still here There's some feedback that grokbot should say hello first when you start a voice chat. Just take note of that.
+
+It could be nice just parker's grinding, you know, and then these two dudes on the podcast yo parker Come on, man Pull through. Oh my god, at least parker ships. he's he's he's always on top of it. when I saw a little while ago I missed in the chat. I meant to call this out. It said that it had a yahoo fantasy.
+
+Sports, I can't remember what sports that might have been basketball But that checks yahoo and then updates a discord server with the fantasy results So he's using basically a discord bot to fetch data and then bring that into his chat with his His fantasy participants. Nice.
+
+That's a good face Mid ooh, this is cool. I've been talking to my a colleague of mine. hung shout out hung about small businesses using grokbot and I am seeing more people in the chat in our small mid-term rental community.
+
+We have a chat between us and what and how we use bots and basically helping out each other So they're building a community around how they use grokbot for mid-term rentals. Mm-hmm. That's pretty cool. That's nice Any collaboration with new news research we're big fans of news research We actually shout out using news research using grok models always happy to collaborate. So.
+
+Yeah, we got some good stuff Do we get grok for iphone action buttons? Yes, you can do this today You can set grokbot as an action on your as on your action button. I have a tweet about this somewhere.
+
+I'm changing you should do it right now. It is really nice I'm not sure I'm going to be able to find that tweet in time to get it up on the screen, but Recommend Oh, here's the bug report.
+
+I used to bought accounts one person alone for my startup But I can only get notifications on the account currently selected Yes, that's good feedback. Thank you Taj English.
+
+Let's see android support, please when we get grokbot for android auto Yeah, android auto and apple carplay are big ones. We hear you.
+
+Cool, maybe we get some time for a few more. We can we can chat a little bit more and then we can wrap it up here friday night on The grokbot live stream. We've been getting.
+
+We've been doing pretty well. What's the what's the live number 5 000 views? Not bad. Nice Thanks for tuning in everyone grok for apple tv. That would be pretty cool yeah, you can do an exit node through apple tv.
+
+So as long as you have an apple tv on a network you can connect to that network through tail scale Which means that you can connect to it through grokbot exciting things grokbot for apple watch. I hear that one all the time.
+
+Okay, basically I want a business grokbot account where I can drop an agent with my supervisors that gets to know them And I can keep that bot with them on projects for drawings. You can kind of do this I think with a team bot you manage them as the creator you would manage the memories that team bot says But you could create a team bot send it to your supervisor and then just tell them to.
+
+Interact with the bot as they normally would and that bot would then learn from the way that they're interacting with it So if you're on a team or an enterprise account, I think you can do this already If you're a small or medium-sized business owner, we would love for you to see how far you can get grokbots to behave as an employee how much can you delegate to grokbot?
+
+And how much work can it take off your plate? so if you have this use case Please DM me. We're happy to set you up with some credits Just to explore these use cases and see where it's falls short and this could be anything from provisioning new accounts or setting up a job role or description for them or interacting with customers or other employees internally so we'd love to see how far you can take that.
+
+And ideally we can see how it behaves in the real life, with you guys so yeah, hit me up. Send me a DM. and we'll take it from there. Sweet. Thanks for doing the Friday night show guys It helps me as someone with no friends. Well, same. That's why I'm here. I'm pulling Eric away from his plans. He has friends, but We're your friends. So thank you for stopping by. We appreciate it.
+
+Do enterprise accounts have zero data retention? I believe they do. Yeah, I believe you. Yeah Enterprise accounts zero data retention You can also toggle that off at any time. I think yes Just check out your settings.
+
+We are going to try to use grok for a school or for tech support help, etc We'll be sending DM. Look at that. Eric. We got look at that. Very nice. I'm using a workout tracker page Look at that Building a project manager all good stuff. Nice service.
+
+We use it to watch our crm it reads the problem and sees the solution Watch the videos and looks at pictures that makes the social post from the crm and posted. Okay using it for marketing I watch sometimes I join these streams and I'm looking at the chat. I'm huh That's clever. We should compile this all the different use cases we've seen here today.
+
+And actually tweet about it because some of these are really nice Yeah, I have some from the last stream too. It's there was one user who was They would go to a conference and people would hand them business cards and they would just take a picture of the business card Give it to grok all of them. Give it to grok bot and just log them in a crm.
+
+Yeah, these are these are really cool use cases You remember at the galaxy live stream, this summer. No, I blacked out yes, I remember tige shout out terminal shout out tige shout out terminal And he suggested the docking thing with your phones that they could shared, grok bot details.
+
+So my bot could get to know your bot that'd be cool instead of business cards So just come be thinking that'd be kind of nice that'd be kind of sweet or the boop You know with the iphone. So is that what he's referring? Yeah, exactly the boop. I just call it the boop Cool. All right. Awesome. Y'all. Well, thank you so much. I think I think unless you have anything else to say last question. How often are these streams so far?
+
+Every friday ish. We're working on it every friday videos Yeah, we're working on every friday. I would to make this a consistent thing friday night We just pop in into the week answer some questions. We're gonna try and be more consistent about that big time shout out to evan Oh evan bacon. Yeah shout out evan bacon evan bacon.
+
+I just want to take a moment at the end of the stream shout out evan bacon evan bacon was is was a little under the Weather recently and i'm glad that he's he's doing better. so we're all pulling for you evan. Thanks for thanks for sticking in there And on that note, I think that's a good way to end it friday night grab our q&a. All right. Thanks everyone for tuning in. Yeah.

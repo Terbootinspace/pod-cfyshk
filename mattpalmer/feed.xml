@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel>
+    <title>Matt Palmer (Grok Bot)</title>
+    <link>https://terbootinspace.github.io/pod-cfyshk/mattpalmer</link>
+    <language>en-us</language>
+    <description>A private podcast of Matt Palmer YouTube videos, for personal listening. Not listed in directories.</description>
+    <generator>Brett's YouTube Podcast pipeline</generator>
+    <atom:link href="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Matt Palmer</itunes:author>
+    <itunes:summary>A private podcast of Matt Palmer YouTube videos, for personal listening. Not listed in directories.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:image href="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/cover.jpg" />
+    <itunes:type>episodic</itunes:type>
+    <image>
+      <url>https://terbootinspace.github.io/pod-cfyshk/mattpalmer/cover.jpg</url>
+      <title>Matt Palmer (Grok Bot)</title>
+      <link>https://terbootinspace.github.io/pod-cfyshk/mattpalmer</link>
+    </image>
+    <item>
+      <title>What's new in Grok Bot - Nov 30, 2026</title>
+      <link>https://www.youtube.com/watch?v=hoqa8OJEVsM</link>
+      <pubDate>Wed, 02 Dec 2026 16:44:34 +0000</pubDate>
+      <guid isPermaLink="false">yt:hoqa8OJEVsM</guid>
+      <description>Hey, it's Matt, and I'm in Las Vegas, Nevada for AWS re-invent. That's not important. What is important is what's new in GROC hot.
+
+Chapters:
+0:00 Las Vegas intro
+0:13 Smarter Slack Bots
+0:37 Restock alerts and Buy now
+1:02 More usage (+11% on same plan)
+1:18 QuickBooks connector
+1:30 Community directory (grok-bot.directory)
+1:48 X drafts in carousels and cards
+2:06 Ashby recruiting plugin
+2:18 Email Bcc and signature removal
+2:40 Teams org controls, Microsoft Teams, and Outlook
+3:00 Vault card alerts and X Money checks
+3:25 Meetings, Salesforce widgets, and reconnect cards
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/hoqa8OJEVsM.txt
+
+Original video: "What's new in Grok Bot - Nov 30, 2026" by Matt Palmer.
+https://www.youtube.com/watch?v=hoqa8OJEVsM
+</description>
+      <itunes:summary>Hey, it's Matt, and I'm in Las Vegas, Nevada for AWS re-invent. That's not important. What is important is what's new in GROC hot.
+
+Chapters:
+0:00 Las Vegas intro
+0:13 Smarter Slack Bots
+0:37 Restock alerts and Buy now
+1:02 More usage (+11% on same plan)
+1:18 QuickBooks connector
+1:30 Community directory (grok-bot.directory)
+1:48 X drafts in carousels and cards
+2:06 Ashby recruiting plugin
+2:18 Email Bcc and signature removal
+2:40 Teams org controls, Microsoft Teams, and Outlook
+3:00 Vault card alerts and X Money checks
+3:25 Meetings, Salesforce widgets, and reconnect cards
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/hoqa8OJEVsM.txt
+
+Original video: "What's new in Grok Bot - Nov 30, 2026" by Matt Palmer.
+https://www.youtube.com/watch?v=hoqa8OJEVsM
+</itunes:summary>
+      <itunes:author>Matt Palmer</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>5:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/episodes/hoqa8OJEVsM.mp3" length="2883407" type="audio/mpeg" />
+      <podcast:transcript url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/hoqa8OJEVsM.txt" type="text/plain" />
+    </item>
+    <item>
+      <title>Grok Bot Q&amp;A with Eric Zakariasson: Travel, phone calls and meetings</title>
+      <link>https://www.youtube.com/watch?v=IZRoZ8nfu50</link>
+      <pubDate>Sat, 28 Nov 2026 20:39:37 +0000</pubDate>
+      <guid isPermaLink="false">yt:IZRoZ8nfu50</guid>
+      <description>Hello. Hello everybody. All righty.
+
+Chapters:
+0:00 Intro
+1:00 How the stream is built
+3:37 Booking flights, hotels and shopping
+7:01 Phone calls
+10:29 Meetings in Grok Bot 1.0
+11:58 Phone calls in Illinois and Washington
+12:26 Local MCP servers and webhooks
+14:53 Tool permissions and auto review
+18:46 Cursor projects
+21:34 Viewer setups: music libraries, satellite texting and demos
+28:31 A bot to watch the chat, and the Grok Bot Directory
+31:02 Personal trainer, baby book and booking bots
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/IZRoZ8nfu50.txt
+
+Original video: "Grok Bot Q&amp;A with Eric Zakariasson: Travel, phone calls and meetings" by Matt Palmer.
+https://www.youtube.com/watch?v=IZRoZ8nfu50
+</description>
+      <itunes:summary>Hello. Hello everybody. All righty.
+
+Chapters:
+0:00 Intro
+1:00 How the stream is built
+3:37 Booking flights, hotels and shopping
+7:01 Phone calls
+10:29 Meetings in Grok Bot 1.0
+11:58 Phone calls in Illinois and Washington
+12:26 Local MCP servers and webhooks
+14:53 Tool permissions and auto review
+18:46 Cursor projects
+21:34 Viewer setups: music libraries, satellite texting and demos
+28:31 A bot to watch the chat, and the Grok Bot Directory
+31:02 Personal trainer, baby book and booking bots
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/IZRoZ8nfu50.txt
+
+Original video: "Grok Bot Q&amp;A with Eric Zakariasson: Travel, phone calls and meetings" by Matt Palmer.
+https://www.youtube.com/watch?v=IZRoZ8nfu50
+</itunes:summary>
+      <itunes:author>Matt Palmer</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>58:49</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/episodes/IZRoZ8nfu50.mp3" length="28311184" type="audio/mpeg" />
+      <podcast:transcript url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/IZRoZ8nfu50.txt" type="text/plain" />
+    </item>
+    <item>
+      <title>What's new in Grok Bot - Nov 23, 2026</title>
+      <link>https://www.youtube.com/watch?v=TNPIQ7lCLBY</link>
+      <pubDate>Mon, 23 Nov 2026 08:00:34 +0000</pubDate>
+      <guid isPermaLink="false">yt:TNPIQ7lCLBY</guid>
+      <description>Hey, it's Matt, and I'm on Lombard Street in Russian Hill, San Francisco. It's been a crazy week. Honestly, it's been raining cats and dogs in San Francisco but the sun is out.
+
+Chapters:
+0:00 Introduction
+0:19 Hotel and flight bookings
+1:02 Tailscale: MCP servers on your tailnet
+2:30 Connector tool permissions
+2:55 Image markup
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/TNPIQ7lCLBY.txt
+
+Original video: "What's new in Grok Bot - Nov 23, 2026" by Matt Palmer.
+https://www.youtube.com/watch?v=TNPIQ7lCLBY
+</description>
+      <itunes:summary>Hey, it's Matt, and I'm on Lombard Street in Russian Hill, San Francisco. It's been a crazy week. Honestly, it's been raining cats and dogs in San Francisco but the sun is out.
+
+Chapters:
+0:00 Introduction
+0:19 Hotel and flight bookings
+1:02 Tailscale: MCP servers on your tailnet
+2:30 Connector tool permissions
+2:55 Image markup
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/TNPIQ7lCLBY.txt
+
+Original video: "What's new in Grok Bot - Nov 23, 2026" by Matt Palmer.
+https://www.youtube.com/watch?v=TNPIQ7lCLBY
+</itunes:summary>
+      <itunes:author>Matt Palmer</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>3:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/episodes/TNPIQ7lCLBY.mp3" length="1714370" type="audio/mpeg" />
+      <podcast:transcript url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/TNPIQ7lCLBY.txt" type="text/plain" />
+    </item>
+  </channel>
+</rss>
