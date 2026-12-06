@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel>
+    <title>Elon Musk Interviews</title>
+    <link>https://terbootinspace.github.io/pod-cfyshk/elon</link>
+    <language>en-us</language>
+    <description>Long-form Elon Musk interviews and conversations from YouTube (deduplicated), plus a book-mentions page. Private feed for personal listening. Not listed in directories.</description>
+    <generator>Brett's YouTube Podcast pipeline</generator>
+    <atom:link href="https://terbootinspace.github.io/pod-cfyshk/elon/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Elon Musk Interviews</itunes:author>
+    <itunes:summary>Long-form Elon Musk interviews and conversations from YouTube (deduplicated), plus a book-mentions page. Private feed for personal listening. Not listed in directories.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:image href="https://terbootinspace.github.io/pod-cfyshk/elon/cover.jpg" />
+    <itunes:type>episodic</itunes:type>
+    <image>
+      <url>https://terbootinspace.github.io/pod-cfyshk/elon/cover.jpg</url>
+      <title>Elon Musk Interviews</title>
+      <link>https://terbootinspace.github.io/pod-cfyshk/elon</link>
+    </image>
+    <item>
+      <title>Elon Musk on God, AI and the Future of Humanity</title>
+      <link>https://www.youtube.com/watch?v=-c2zvob2TN0</link>
+      <pubDate>Tue, 01 Dec 2026 13:26:17 +0000</pubDate>
+      <guid isPermaLink="false">yt:-c2zvob2TN0</guid>
+      <description>When people think about science and religion, they imagine these two to be very different. But what if I told you that science and religion were actually just two sides of the same pursuit? I don't need to believe exactly what I believe, but I demand that you be mutually responsible.
+
+Chapters:
+0:00 When people think about science and
+7:23 so it's either going to decline
+14:49 what happens if AI goes wrong
+22:14 You're building technology
+29:38 expanding
+37:01 Newhouse have you ever had an
+44:24 not completely destroyed
+51:48 rate that is
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/elon/transcripts/-c2zvob2TN0.txt
+
+Original video: "Elon Musk on God, AI and the Future of Humanity" by Tablet Magazine.
+https://www.youtube.com/watch?v=-c2zvob2TN0
+</description>
+      <itunes:summary>When people think about science and religion, they imagine these two to be very different. But what if I told you that science and religion were actually just two sides of the same pursuit? I don't need to believe exactly what I believe, but I demand that you be mutually responsible.
+
+Chapters:
+0:00 When people think about science and
+7:23 so it's either going to decline
+14:49 what happens if AI goes wrong
+22:14 You're building technology
+29:38 expanding
+37:01 Newhouse have you ever had an
+44:24 not completely destroyed
+51:48 rate that is
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/elon/transcripts/-c2zvob2TN0.txt
+
+Original video: "Elon Musk on God, AI and the Future of Humanity" by Tablet Magazine.
+https://www.youtube.com/watch?v=-c2zvob2TN0
+</itunes:summary>
+      <itunes:author>Tablet Magazine</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>59:03</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://terbootinspace.github.io/pod-cfyshk/elon/episodes/-c2zvob2TN0.mp3" length="28414299" type="audio/mpeg" />
+      <podcast:transcript url="https://terbootinspace.github.io/pod-cfyshk/elon/transcripts/-c2zvob2TN0.txt" type="text/plain" />
+    </item>
+    <item>
+      <title>Elon Musk  on Innovation and Power</title>
+      <link>https://www.youtube.com/watch?v=s2wObwrtkPs</link>
+      <pubDate>Tue, 24 Nov 2026 11:30:25 +0000</pubDate>
+      <guid isPermaLink="false">yt:s2wObwrtkPs</guid>
+      <description>Golf has come a long way in the past century. Today, the R&amp;A and Accenture are partnering to celebrate its heritage while shaping what's to come. Together, the R&amp;A and Accenture are reinventing the future of golf, using data and technology to enhance your experiences of the game and drive the growth of golf worldwide.
+
+Chapters:
+0:00 Golf has come a long way
+5:47 And it just seems, it doesn't
+11:36 I mean, it really needs to
+17:26 and when Russian invaded they disabled
+23:14 is some of this is getting
+29:01 that don't have it today
+34:49 the problem of reaching people who
+40:38 By the way, I ordered it
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/elon/transcripts/s2wObwrtkPs.txt
+
+Original video: "Elon Musk  on Innovation and Power" by New York Times Podcasts.
+https://www.youtube.com/watch?v=s2wObwrtkPs
+</description>
+      <itunes:summary>Golf has come a long way in the past century. Today, the R&amp;A and Accenture are partnering to celebrate its heritage while shaping what's to come. Together, the R&amp;A and Accenture are reinventing the future of golf, using data and technology to enhance your experiences of the game and drive the growth of golf worldwide.
+
+Chapters:
+0:00 Golf has come a long way
+5:47 And it just seems, it doesn't
+11:36 I mean, it really needs to
+17:26 and when Russian invaded they disabled
+23:14 is some of this is getting
+29:01 that don't have it today
+34:49 the problem of reaching people who
+40:38 By the way, I ordered it
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/elon/transcripts/s2wObwrtkPs.txt
+
+Original video: "Elon Musk  on Innovation and Power" by New York Times Podcasts.
+https://www.youtube.com/watch?v=s2wObwrtkPs
+</itunes:summary>
+      <itunes:author>New York Times Podcasts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>46:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://terbootinspace.github.io/pod-cfyshk/elon/episodes/s2wObwrtkPs.mp3" length="22246884" type="audio/mpeg" />
+      <podcast:transcript url="https://terbootinspace.github.io/pod-cfyshk/elon/transcripts/s2wObwrtkPs.txt" type="text/plain" />
+    </item>
+    <item>
+      <title>Elon Musk on Why the Future Should Make You Glad to Be Alive | TomorrowX Summit</title>
+      <link>https://www.youtube.com/watch?v=DY8clym2-jQ</link>
+      <pubDate>Thu, 19 Nov 2026 02:09:13 +0000</pubDate>
+      <guid isPermaLink="false">yt:DY8clym2-jQ</guid>
+      <description>Elon how you doing good? I mean the audience should know you know Gavin and Antonio are two of my best friends So, you know, you know, this is a best friend. This is a best friend buddy talk basically It's a good way to it's a good way to end my friend for sure.
+
+Chapters:
+0:00 Elon joins from China
+2:12 Starship's first ship catch
+4:59 Building a city on the Moon and Mars
+9:01 25 years to get here
+11:24 Rebuilding xAI and the Grok training stack
+16:22 Why AI training is a networking problem
+19:54 Usefulness over benchmarks
+21:59 Optimus and authentic robot demos
+25:24 When will Optimus do the chores?
+27:33 Optimus's first jobs: heavy industry
+28:53 Cybercab and FSD
+30:30 Terafab
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/elon/transcripts/DY8clym2-jQ.txt
+
+Original video: "Elon Musk on Why the Future Should Make You Glad to Be Alive | TomorrowX Summit" by iConnections.
+https://www.youtube.com/watch?v=DY8clym2-jQ
+</description>
+      <itunes:summary>Elon how you doing good? I mean the audience should know you know Gavin and Antonio are two of my best friends So, you know, you know, this is a best friend. This is a best friend buddy talk basically It's a good way to it's a good way to end my friend for sure.
+
+Chapters:
+0:00 Elon joins from China
+2:12 Starship's first ship catch
+4:59 Building a city on the Moon and Mars
+9:01 25 years to get here
+11:24 Rebuilding xAI and the Grok training stack
+16:22 Why AI training is a networking problem
+19:54 Usefulness over benchmarks
+21:59 Optimus and authentic robot demos
+25:24 When will Optimus do the chores?
+27:33 Optimus's first jobs: heavy industry
+28:53 Cybercab and FSD
+30:30 Terafab
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/elon/transcripts/DY8clym2-jQ.txt
+
+Original video: "Elon Musk on Why the Future Should Make You Glad to Be Alive | TomorrowX Summit" by iConnections.
+https://www.youtube.com/watch?v=DY8clym2-jQ
+</itunes:summary>
+      <itunes:author>iConnections</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>55:03</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://terbootinspace.github.io/pod-cfyshk/elon/episodes/DY8clym2-jQ.mp3" length="26512371" type="audio/mpeg" />
+      <podcast:transcript url="https://terbootinspace.github.io/pod-cfyshk/elon/transcripts/DY8clym2-jQ.txt" type="text/plain" />
+    </item>
+    <item>
+      <title>Elon Musk &amp; Ron Baron: Terafab, Starship &amp; Data Centers in Space | Baron Investment Conference 2026</title>
+      <link>https://www.youtube.com/watch?v=ir-DFO_5yPw</link>
+      <pubDate>Fri, 13 Nov 2026 15:03:10 +0000</pubDate>
+      <guid isPermaLink="false">yt:ir-DFO_5yPw</guid>
+      <description>Thank you, Elon, for coming again for the fourth time, and thank you for everything you've done for everyone here and for everyone on this planet for changing their lives. So, really amazing what you're doing. I hope you are.
+
+Chapters:
+0:00 Welcome and Introduction
+2:17 U.S. Chip Manufacturing
+4:26 The Terafab Vision
+9:00 Rethinking Chip Manufacturing
+10:13 Accelerating Innovation
+15:43 The Data Center Popularity Problem
+20:38 The Challenge of Scaling Compute
+22:28 Tesla, Manufacturing and China
+27:14 AI and the Global Economy
+31:36 Data Centers and Local Communities
+33:08 Plans for AI Data Centers in Space
+36:13 Starship and the Cost of Reaching Orbit
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/elon/transcripts/ir-DFO_5yPw.txt
+
+Original video: "Elon Musk &amp; Ron Baron: Terafab, Starship &amp; Data Centers in Space | Baron Investment Conference 2026" by Baron Capital.
+https://www.youtube.com/watch?v=ir-DFO_5yPw
+</description>
+      <itunes:summary>Thank you, Elon, for coming again for the fourth time, and thank you for everything you've done for everyone here and for everyone on this planet for changing their lives. So, really amazing what you're doing. I hope you are.
+
+Chapters:
+0:00 Welcome and Introduction
+2:17 U.S. Chip Manufacturing
+4:26 The Terafab Vision
+9:00 Rethinking Chip Manufacturing
+10:13 Accelerating Innovation
+15:43 The Data Center Popularity Problem
+20:38 The Challenge of Scaling Compute
+22:28 Tesla, Manufacturing and China
+27:14 AI and the Global Economy
+31:36 Data Centers and Local Communities
+33:08 Plans for AI Data Centers in Space
+36:13 Starship and the Cost of Reaching Orbit
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/elon/transcripts/ir-DFO_5yPw.txt
+
+Original video: "Elon Musk &amp; Ron Baron: Terafab, Starship &amp; Data Centers in Space | Baron Investment Conference 2026" by Baron Capital.
+https://www.youtube.com/watch?v=ir-DFO_5yPw
+</itunes:summary>
+      <itunes:author>Baron Capital</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>1:02:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://terbootinspace.github.io/pod-cfyshk/elon/episodes/ir-DFO_5yPw.mp3" length="30061662" type="audio/mpeg" />
+      <podcast:transcript url="https://terbootinspace.github.io/pod-cfyshk/elon/transcripts/ir-DFO_5yPw.txt" type="text/plain" />
+    </item>
+  </channel>
+</rss>

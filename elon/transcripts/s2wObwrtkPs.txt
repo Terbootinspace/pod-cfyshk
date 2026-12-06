@@ -1,0 +1,379 @@
+Golf has come a long way in the past century. Today, the R&A and Accenture are partnering to celebrate its heritage while shaping what's to come. Together, the R&A and Accenture are reinventing the future of golf, using data and technology to enhance your experiences of the game and drive the growth of golf worldwide.
+
+All this, and there's more to come. Accenture, the official business and technology consulting partner of the R&A. Learn more at Accenture.com slash R&A.
+
+This episode was recorded at the 2026 Dealbook Summit. This year's Dealbook Summit sponsors include Premier Sponsor Accenture, Associate Sponsors US Bank, Vanguard, Capital One, Dell Technologies, Genentech, and State Street Investment Management Sector ETF, Supporting Sponsor Target, and Contributing Sponsors at Lassian and.
+
+EndScale.
+
+I'm not MAG-I'm not sure what MAG-means, but if that means blind adherence to a set of policies by the Republican Party, then I certainly don't have that. I think I'm ideologically quite moderate, but I don't think I have any kind of extreme political views.
+
+This is Andrew Ross working with The New York Times, and you're listening to Eater Views from our annual Dealbook Summit, recorded on November 18th in New York City.
+
+Elon Musk is here, virtually everybody. It is fair to say that Elon is the most consequential private citizen in the world. This year he showed SpaceX, public, the biggest public listing ever. He runs Tesla, SpaceX AI now, SpaceX SI, X, the boring company, Neuralink, and even more than that.
+
+He was one of the largest donors in this month's midterm election to the Republican parties. He's also built a massive chip factory called TerraFab, which he says could become the largest building on Earth.
+
+And just last week, you probably all saw it, SpaceX made history when it caught the upper stage of the Starship rocket from orbit. And I think as you can watch it there, it really was such a marvel to watch. We're going to talk, we're going to talk about his power, his influence, about the future and just about everything, please welcome back to Dealbook.
+
+And I bet you remember the last time he was here, Elon Musk. Elon. Hi. Good to see you.
+
+It's good to see you. We don't have a seven second delay, but we thought about it because of our last conversation. Do you remember?
+
+You don't remember? Yes, I do remember. You don't remember a little bit. You know, sometimes I put my foot in the mouth and sometimes I managed to put both feet in my mouth and hover, which is incredible.
+
+There is a lot to talk about, and you're in China with the president. But I wanted to talk about something we've been talking about all day to virtually every guest, but I know you've been at the forefront of it because you're a close friend of his, and you've been out publicly talking about it, which is the.
+
+Jensen story and this idea of bringing Jensen back. And if not bringing Jensen back, the possibility of potentially hiring Jensen yourself. So what can you tell us?
+
+Yeah, I think I tend to speak my mind quite plainly online as is probably obvious. And as I mentioned, often shooting myself with a foot and then putting that foot in my mouth. I mean, it's, you know, I have to say, I've got myself in trouble quite a lot on X, formerly known as Twitter, as everyone knows.
+
+So you're not going to find me saying one thing publicly and another thing privately. I say the same thing. So, you know, Jensen is an old friend of mine.
+
+I think he's, I would call Jensen you know, Michael Jordan perhaps at his peak level, you know, in terms of what he means to a team. And I do, I do think it's, you got to think long and hard before you take someone let's say you're Chicago Bulls, you know, middle of your second, middle of your second season.
+
+And you got a winning streak that's just going to happen. And then you kick Michael Jordan off your team. Doesn't seem a smart decision to me. You know, I think when you, when you, there's, there's no one that can really replace Jensen.
+
+I mean, it's easy. He does the roles of several people. I mean, he's managing supply chain. I mean, you see him eating, you know, street food in Korea and Taiwan with critical suppliers.
+
+He has long-term relationships that have been built up over decades. He understands technology incredibly well. His team loves him, loves him. And many of them are there because of him.
+
+And I've had higher offers to go elsewhere and have turned them down because of personal loyalty to Jensen. So do you think that, man, you really think, you need to think long and hard before kicking someone else that out, you know?
+
+So someone that out. So it seems, you know, I, and I know that there's been you know, he certainly made some mistakes here. But I don't think he's disloyal to the United States.
+
+And, you know, I just, I've been clear. I think it's kicking Michael Jordan off your team when you're on a winning streak. And it just seems, it doesn't seem a good thing for shareholders.
+
+And you have to balance the good that someone does and brings relative to the bad, you know? So, yeah, I don't, I think it was, it was a mistake and I've said so publicly and a lot of other people have to.
+
+You've now also said that you would hire him. The board is- Well, of course, but who wouldn't, you know? He's an incredibly talented, he's one of the most talented entrepreneurs in the U.S. in history.
+
+Who wouldn't want to hire Jensen? Now, Jensen's not looking for a job, obviously, you know? And I think he's still somewhat stunned by these events. You know, I feel if this is a movie where in some George R.R. Martin script where you've got a major character that you're invested in and suddenly they're gone, it's quite shocking.
+
+Do you think long-term that he will I mean, do you think that he have you spoken to about this personally? Yeah, yes.
+
+And what did he tell you? And what do you think happens? I don't know what happens next. Obviously, the decision is up to the test up to the decision is up to the NVIDIA board, of course that the next level of authority are the shareholders but the shareholders would have to, you know, I think the current board would either need to change their mind or shareholders would need to vote the board out at the shareholders meeting which is, that's pretty rare for that to happen.
+
+But really the board is in charge of the company right now. So that's, you know. You're with the president. Have you talked to him about it?
+
+Well, I mean, I don't think we should make this the Jensen interview. No, I know. Yeah, well, I think the president has voiced publicly that he thinks Jensen should have stayed as CEO.
+
+And certainly everyone I know thinks the same. So, but this is a day of the day that the NVIDIA board decision, so we're not on the board. Right.
+
+Let me ask you about I want to get into all of your companies and SpaceX and Tesla and everything else but we did say at the top of this that you were obviously involved quite heavily in the politics of everything in the country in terms of supporting Republicans in the midterms they lost.
+
+And I just wanted to get your reaction to that loss and what you think the impact will be on the country what you think the impact will be on your businesses. We now have a blue governor in Texas which is a first in a very long time.
+
+What did you think? Well, I think first of all, the new governor actually I think is going to be quite moderate. I think I don't think she's sort of a far left governor.
+
+And based on everything I've heard about her I think things will be fine in Texas with Jane Eyre as governor. So I think things will be fine on that front.
+
+I do think that it's good to have some balance of power not have the, as a general rule not have the presidency Senate and House all be of the same party.
+
+So my goal, and I didn't mention this on X was that, I think we want to have at least one of either the presidency, the House or the Senate be of the other party.
+
+So you said, what was my actual goal here which failed, by the way, obviously was to have the Senate be 51 Republican in 29. But obviously the Republicans were routed in this election and the money they spent was, I think.
+
+I feel pretty foolish about having spent so much money and not seeing much for it or maybe it would have been much worse without that. But it certainly shows that, you know.
+
+American elections are not just about money. You know, obviously, you can put a lot of money into election and have, in fact that is relatively minor.
+
+And I think that was the case here. So probably I could rewind the clock. I would have spent less money. And I didn't put a lot of personal attention into it because I'm focused on building SpaceX, Tesla and, you know.
+
+The reason I asked though is whether you think it's gonna impact those companies because you hear people the chairman of the oversight committee saying, lawyer up and you hear the president saying, you know.
+
+I have to give him a pardon, meaning you I'll give him a pardon and I just I'm on a personal- I don't think I need a pardon, by the way because I haven't committed any crimes.
+
+So I mean, a bunch of these people are a little over the top because they're you know, a number of Democrats I think even the incoming Texas House majority leader said that I should go to prison.
+
+Then they asked him, but for what crime? And he couldn't name a crime. But I'm but he wants me to go to it's it was prison first crime later.
+
+And I'm the guy's trying to channel barrier from Stalin, where it's you know show me the man, I'll show you the crime type of thing. And I'm come on guys, this is a little over the top you know, but there are definitely a few people grumpy about my funding in this past election.
+
+But you know, hopefully in this country you still need to do an actual crime before you go to prison. I did, you know, aspirationally that should be how it works.
+
+Do you think this experience? I mean, it really needs to be first crime, then prison you know, not the other way around. I mean, what country we're living in here?
+
+But do you think that this experience though changes your thinking about being involved in politics one way or the other, meaning giving money to one party or the other in part?
+
+Because invariably, if you support the losing party potentially the winning party is then going to I mean, people talk about what they'll be hearings and you're gonna have to go to Washington and talk.
+
+I just wanted to know as somebody who's leading these companies and thinking about all this how do you think about it? No nouve, my motivations were very simple which is just to sort of have one one of either the House Senate or presidency be Republican in 29 and not have just a sort of in the worst-case scenario a supermajority of Democrats.
+
+I'm not in favor of supermajority of Republicans either. You know, I think we have some when I have some checks and balances here. I mean, that was it really.
+
+You know, I think I'm ideologically quite moderate although, you know, I don't think I have you know, any kind of extreme political views. And you've known me for a long time.
+
+I mean, can you think of some extreme view that I have? I have known you for a very long time. I think it's fair to say that you have said things or reposted things on X where, you know you got into an interesting interview with Zannie from The Economist where you guys went back and forth about some of the things happening in Europe and the around immigration that people did think were far or extreme.
+
+Yeah, I know you don't think they're extreme. Yeah, I don't think they're extreme. what? I think, well, look, I think in the US people in the US, some people in the US might think that some of the MAGA stuff was extreme and in some of the stuff in Europe around immigration and the there's some people who would think that and that's why I'm asking you about it.
+
+No, no, but you can't just say broad based of MAGA, whatever. I mean, I'm not MAGA. Well, at least I'm not.
+
+I'm not sure what MAGA means but I don't think I'm if that means sort of blind adherence to a set of policies by the Republican Party then I certainly don't have that.
+
+I think there are positive and negatives in both parties but politics is very tribal. And for a lot of people if they, you know, a lot of people cannot see any good in the other party and they cannot see any bad in their own party because they've sort of more or less invested in their party it's their hometown sports team and it's just their team and they won't accept that anything that the other team could do that's good or anything that team can do that's bad.
+
+Whereas the truth is that, you know both parties have their issues and on the immigration stuff I mean, I was just saying look.
+
+I think Europe needs to stop, you know massive amounts of illegal immigration into Europe which I don't know if that's these days that's controversial but I think it seems crazy that they've got these small boats landing all the time with people who are unvetted and in some cases do terrible things to the residents of Europe when they arrive.
+
+And you at least want to have some vetting process when people, you know countries have potentially dangerous criminals arriving illegally.
+
+Let me ask you- If that's the right review, then I guess so, yeah, sure. I mean, but that used to be a normal view not that long ago, you know.
+
+Obama and Hillary actually would say exactly what I've said you can literally look at their speeches that they're against it.
+
+Maybe they're for it now but they certainly were against it you know, quote, 10, 15 years ago. So this is not in any way some extreme ideological view.
+
+We'll be right back. Accenture is working together with the NFL to build a global game by evaluating markets developing audience insights and creating new ways to engage fans in cities around the world.
+
+The NFL is building a global game and Accenture is helping make that vision a reality by striking the right balance between what makes the NFL beloved in America and tapping into the passions and preferences that make each market unique.
+
+Accenture the official business and technology consulting partner of the NFL. Learn more at Accenture.com slash NFL.
+
+I've got a separate geopolitical question for you because it came up a couple of times today and actually Palmer Lucky who was here offered a fascinating defense actually of your decision.
+
+You've talked about it on X but I don't think you've talked about it publicly. Can you explain to everybody your thinking and also just personally how you felt about it around the situation with Starlink and Starshield in Ukraine and the idea of throttling it and what really happened because I don't think that the public really knows the true story.
+
+No, most people in the public just believe the person on TV or the article that they read and they have a somewhat service reaction to that. But I think it would probably be accurate to say that there was no private individual who has helped Ukraine more than I have.
+
+I made sure that Starlink was in Ukraine prepositioned ahead of the Russian invasion and when Russian invaded they disabled all communications all cell towers, all fiber cables and every satellite communication system there was one system they could not disable and that was Starlink.
+
+And if they had not had Starlink their entire line would have collapsed because they had no communication system and Russia would have won.
+
+Now does that sound a pro-Russian action to you? So then tell us what happened after this. Obviously it's a retarded question. So and even to this present day.
+
+Starlink provides the backbone of communications for the Ukrainian military and for Ukraine more broadly. And if we were to turn off Starlink the entire Ukrainian front would collapse immediately.
+
+So this is I think an action that can only be described as incredibly supportive of Ukraine. Now from the beginning I've said that Starlink is a civilian system.
+
+It is not meant to be used for offensive drone strikes that kill people. If you want to do that you need to do StarShield which is a separate system that is controlled by the US government.
+
+But do not ask me as a private individual to make kill decisions that sometimes result in the loss of innocent lives, not just soldiers. That is not my position to do.
+
+And yet we've been pressed relentlessly to do that.
+
+Which I think is outrageous and not a cool thing to do. So in the Starlink system there is a speed limit which is that speed limit is the speed of the fastest road speed limit in Ukraine which I think is about 80 miles an hour.
+
+Which means you can drive around and you can do anything up to 80 miles an hour.
+
+That's it. I repeatedly said look if they want to do something that's an offensive military action it needs to be the StarShield system where the kill decision is that of the war department perhaps ultimately the president and not mine.
+
+And that's how it's gonna be. And those rules that have been in place since the beginning for years. Now people are pressuring me to change it but I'm not changing it.
+
+And let me tell you a bit more about this because I can tell you a lot about this war and the origins and the history. A lot more than I think hardly anyone could tell you.
+
+Because I struggle with what is the right thing to do. And what I'm troubled by here is the thing that really troubles me morally is a continued conflict where thousands of kids, kids are sent in to die every day with no change in the borders forever.
+
+And I think anyone who supports that is a horrible human being or has not thought through the problem. And you should have empathy not just for the Ukrainian boys who are.
+
+But also for the Russian ones 年 because they're conscripted in force to go to that line. Nobody voluntarily goes to the line just to die in a drone strike.
+
+And now those sons are never gonna see their parents again. So the kids of those men are never gonna see their father again.
+
+Imagine if that was your son or your dad.
+
+And I think there's been too much of this Ukraine, good, Russia, bad anything done to the Russians is excusable. That's an unkind thing and a horrible position to take.
+
+And I can go on for this topic for a while. But then I should ask you one question because you have no help. Let me anticipate some of your questions.
+
+So Russia is the aggressor. No, no, that's actually that. Cause let me just be on a moment on this one.
+
+It's true that from an evasion standpoint Russia is the aggressor. But it is also true that we, America staged a coup to overthrow the democratically elected pro-Russian president of Ukraine.
+
+That does not strike me that is an offensive action. And without U.S. State Department and other agency help, this would not have happened. That is obviously an offensive action.
+
+I mean, the full answer would take too long. Maybe I should just write this up and articulate it. There were some, and it sounds I'm making excuses for Russia but I'm not.
+
+I mean, if you look at what my actions have done SpaceX, for example, has resulted in two-thirds of the Russian reduction, of the Russian space activities by two-thirds because we took away their Soyuz launches.
+
+We took away their commercial rocket launches and reduced the Russian space industry by a factor of three. I'm not exactly someone who's aided Russia. We have no business in Russia.
+
+We have no nothing in Russia. So just help us with this, though. There's one piece that I just, and maybe this will clarify it. President Zelensky talks about the fact that they are using he refers to it as star shield that he is using star shield the system of the U.S. government and then claiming that is the system that was slowed down.
+
+That's false. That's what I want to understand. I don't want to blow your mind but Zelensky is not always truthful.
+
+Okay, so maybe that comes as a shock. No, no, so does Ukraine... What? Is it not always truthful?
+
+No, it's not always truthful. Does Ukraine have access at all to star shield? The U.S. system, is the U.S. giving that system to Ukraine or are they simply working off of the commercial system called StarLink?
+
+Because maybe what's happening here is some of this is getting conflated. I think some of this is getting conflated. There are two satellite systems.
+
+One is StarLink, commercial satellite system. The other is StarShield. StarShield is controlled by the U.S. government. Any action taken by StarShield is up to the water department.
+
+StarLink is commercial and is not intended as a weapon of war. It is intended to, you know just be helpful to people.
+
+It's meant to civilian infrastructure. And so when the president talks about president's... ...you know, just be helpful to people. ...you know, just be helpful to...
+
+...you talk to the president, President Trump, about them about commercial satellites for events of military actions and we have declined to do so as we have declined to do so from the beginning of this conflict.
+
+End of story. So what's so interesting about this is, you know, we talked to Mark Carney the prime minister of Canada and others.
+
+So many people have looked at this story and suggested that a single person meaning you shouldn't have the power to turn on or turn off one of these services in the middle of a war.
+
+And that there's too much power for one single individual, right? I mean, that's the argument you've read. You've seen it.
+
+And as a result, some of these other people are talking about it diversifying away from using StarLink or trying to find other satellite services. Right, diversify away. Don't use StarLink.
+
+No, I understand that. But what I'm trying to understand is whether you think that there is a misunderstanding I think there are both deliberate lies.
+
+And misunderstanding.
+
+But nothing has changed with regard to StarLink. The same rules that haven't been a place for StarLink from the beginning are the same rules that haven't been are the same rules that haven't been a place for StarLink from the beginning are the same rules that haven't been a place for StarLink from the beginning are the same rules that haven't been a place for StarLink from the beginning are the same rules that haven't been party to a war, which we would be if we allow Stalin to be used for offensive military operations.
+
+That's why Starship was created, so that any kill decision there is done by the water department, as it should be, not me. And we've not turned off Stalin. This is false.
+
+By the way, Walter Isaacson made an error in his book, because when he wrote the book he acknowledges this error, and you can ask him about it, because a false statement was put out by Ukraine saying that, this was a few years ago, that I had turned off Stalin for an offensive strike against the Russian fleet in Sevastopol.
+
+This is completely false. At the time, the Stalin satellite beams were not on in Crimea. They were not on because Russia was a sanctioned country, and it would have been illegal for us to turn the beams on in a sanctioned country without state department approval.
+
+How do you feel, though, and I mean this genuinely, people looking at you and go this guy's got extraordinary power. And right now, they see that manifests itself, or they think they might see it manifest itself in the context of Starlink, which is so much further ahead than just about any competitor.
+
+Amazon was trying to put up some satellites even this weekend, and unfortunately had a mishap with the ship going up. And as a result, you have monopoly on space at the moment. You know, we don't actually file patents.
+
+The only patents we file at SpaceX are defensive patents. I encourage people to copy our rockets and to copy our satellites. We do not place any patent landmines in their way. In fact, we were quite open about how things work.
+
+You can go and look at our rocket, for example. There's one sitting right on the main street in Hawthorne outside of our headquarters. You could measure it and copy it. And I've actually said, look, if anyone wants to do that, we want to sue them.
+
+Go ahead and do it. It's a monopoly. We've just made a system that is much better than anyone else's. But we've done nothing to inhibit others from doing the same.
+
+In fact, we've helped them, if anything, by saying we're not going to patent or block any technology innovations that we do. And we've done the same at Tesla. I open sourced all Tesla patents for use by the rest of industry in order to help with the advent of electric vehicles.
+
+Talking about Starlink, one of the things that you are planning to do is create terrestrial telephone service. And there's a lot of questions about what that ultimately means to a Verizon and T-Mobile and AT&T.
+
+And whether you can, how easy is it going to be to pull this off? How much it's going to cost to pull it off? Clearly, it works in rural areas. It gets more complicated.
+
+The denser you get, what does that look to you? Well, we're trying to do useful things with regard to communications. These useful things you do with communications allow us to fund the development of advanced rockets Starship.
+
+So, you know, we created Starlink, which has the benefit of providing high bandwidth, low cost connectivity to regions of the world that don't have it today. So we've enabled high bandwidth, affordable connectivity to many rural schools and hospitals, to rescue organizations.
+
+The number of people whose lives have been saved by Starlink because they had connectivity, if they were a chef about to sink at sea or they've been a natural disaster and the only form of communication with Starlink, I'm not sure what the count here but I think it might be at hundreds of people's lives have been saved because Starlink was the only means of connectivity and a natural disaster or I said, for people who had lost or in aircraft.
+
+It's all over the internet. You just do a search and see what the good that Starlink has done.
+
+And it's the first ever global high bandwidth system. And but there was another sort of long term role that was important for Starlink, which is that we need to somehow fund the development of rockets that are capable of extending life as we know it, extending consciousness beyond Earth in order to secure a long term survival of humanity and consciousness and life as we know it by building self sustaining cities on the moon and Mars to see because something bad might happen on Earth.
+
+You never know. It could be, you know, a nuclear war. It could be a giant meteor, super volcanoes some kind of bioengineered virus. Do you think that's going to happen? Is that what's really dry?
+
+I mean, is that what is that what drives you and what you fear? Well, it's it's it's simply that if you simply look at the fossil record and look at how many extinction events have happened which is a lot, then, you know, this is simply a matter of time not it's a win, not an if.
+
+But I put that into the general class of things that are defensive reasons to extend life and consciousness beyond Earth. So these are all important. It's important to have insurance for life as a whole.
+
+You know, it's life insurance, but for everything. But if you ask me what motivates me even more than that I would say that it's that we I want to see a future. I want to envision a future.
+
+Where that is exciting that we were out there exploring new frontiers, going to new star systems and make science fiction not just fiction forever. That we should get a boldly go with it's Star Trek boldly go when no one's gone before.
+
+And perhaps we'll find some long dead alien civilizations or perhaps we'll find actual aliens we could talk to. And to be out there among the stars I think is an incredibly exciting future to look forward to.
+
+And you know, how you can figure out if something's really cool about the future, just ask your kid and they'll tell you. And you know, there are many problems and difficulties that we have to solve in this world but life cannot just be about solving one miserable problem after another.
+
+There have to be things that excite you and inspire you about the future that make you happy to wait when you wake up in the morning, you can't wait to see what happens next. And being a starfaring civilization is one of those things.
+
+So back to telecom for a second. One of the reasons to do that is to finance that. What I was going to ask, though, is it's extraordinary cost. And there's a lot of I wonder whether you think you'll end up buying a telecom company in America.
+
+The stocks of all those companies have fallen. And also, by the way, they're margins, the multiples they get on those companies are not nearly what you get. And so I'm trying to understand sort of the longer rationale.
+
+Well, I think I think we've got a we've got a plan that enables that broadly enables ubiquitous access on earth, including via cell phone. We've got we'll be launching the SpaceX direct to sell version to Constellation starting next year.
+
+That will, I think, have 40 times the bad width of the current direct to sell version one, some very big multiple. And there'll be version three and so forth beyond that where it can connect directly to your phone from space with no just with your normal phone.
+
+There's no nothing that needs to be added to it. Now, but there is a missing piece of puzzle here, which is that if you're if you're indoors, especially if you have a metal roof that blocks the signal from space.
+
+So we need something that's terrestrial that addresses situations where people are, you know, in a building with a with a thick roof, essentially. And that's where the 800 megahertz band that we bought comes to play where we can establish what I call micro ground stations or some very small ground stations and have a network of very small ground stations that are maybe bundled together with stalling terminals as well as one of the approaches.
+
+You know, basically instead of having these big launch towers or these are these big cell towers all over the place having a whole bunch of sort of micro cell sites that are scattered throughout densely populated areas.
+
+And this is a design we have a design for this and it's it's going into production. I think I think next year, which is quite a revolutionary sort of micro cell tower thing that you can just put on your roof a stalling dish and it addresses the, you know the problem of reaching people who are in a building.
+
+And I don't really think, by the way, I don't think this means you know, AT&T, Verizon or others go out of business or anything. And maybe they'll lose some revenue here. But I actually think that the demand for bandwidth will be tremendous in the future.
+
+And a lot and that bandwidth will be driven primarily by super intelligence and robots. And they're going to need a lot more bandwidth than humans because while humans can speak at maybe a hundred bits per second at a peak rate, the computers can do it at a trillion bits per second.
+
+So that means you're really going to want several orders of magnitude more bandwidth to connect to, you know to service the super intelligence and the vast number of robots that will exist in the future.
+
+You probably can't talk too much about it, but obviously the big news is about the potential of a SpaceX and Tesla merger. And I was curious what you would think if it doesn't happen. I think everybody thinks that eventually we'll find a way to happen.
+
+But if it doesn't happen, how much more challenging you think it would otherwise be to operate these businesses separately down the line? I think your path is possible.
+
+It's just that there's there's more and more areas of interaction or overlap with SpaceX and Tesla that didn't exist before. So if you'd asked me five years ago, do I ever think there's any purpose in SpaceX and Tesla getting together, I would have said no.
+
+And people did ask me this. And I said, I can't think of why that would make sense. You know, the word synergy is overused and misapplied. And, you know, very often, the number of mergers that actually worked out where the combined company is worth more than the some of the prior two companies is relatively unusual.
+
+What we are seeing is that is that is AI and robotics or SI and robotics is what's causing convergence here. You know, both SpaceX and Tesla have major AI software groups. Obviously, Tesla AI software group is primarily focused on real world AI with the Tesla self driving and with the Optimus robot.
+
+SpaceX has sort of the large model AI stuff. And on the that's on the air software front both Tesla SpaceX have advanced chip design groups. And if you look into the future, its orbital compute is really going to be where things scale to large to very, you know in the future, the amount of superintelligence compute that's in space will round up to 100 percent.
+
+Now, I remember that these words that because that sounds a preposterous thing to say, meaning that I think super intelligence compute will be less than 0.4 percent of compute. Therefore, orbital compute will round up to 100 percent.
+
+And I think this is a relatively easy prediction to make. And it's simply a matter of time before that happens. And the two companies to be together to do that, you think. You don't need them to be together, but would they be better together?
+
+I mean, probably yes. Now, this is not this. Most of the companies, no matter what, these require shareholder votes which may or may not succeed, at least in the case of Tesla.
+
+But even for my shareholder vote for SpaceX, I have to represent other shareholders. I can't just drag them into a non-economic merger that is bad for them, because I'll obviously ensue. So it really is just a question of do SpaceX and Tesla execute better together and create more value than if they're a part?
+
+And is that is that is that hypothesis stand up to scrutiny? Is it actually valid? And that will be up to the shareholders to decide. So but there are so many areas of convergence that didn't exist in years before and are increasingly significantly significant to the future.
+
+I got a hard question for you. We asked readers if they had questions for you. And one question that came back a lot was this. It relates to the merger of SpaceX and Tesla and relates to the idea that at Tesla, you have a pay award that's tied to operating targets but that if a deal happens, at least historically you would have been able to capture that compensation.
+
+And the question that they asked multiple times was given that was done originally so you could control Tesla and that you now have full control of SpaceX whether you think you should get or not though that piece of compensation, if a deal is done.
+
+Well, I don't think I should be compensated with any kind of award just for doing a merger. That would be unreasonable and not right. I mean, I think the right the right way to think about any deal is what did the parties intend at the time of doing the deal?
+
+And you should and you should keep your deals and stay true to your word. And so if, you know, if the say Tesla stock options that were contingent upon Tesla execution I should not receive those stock option awards simply for merging with SpaceX because that is not meeting the deal which was to that I should only get those stock options for Tesla performance, not just because of a merger.
+
+Right. Big question about cars came up a lot recently which is the Cybertruck, obviously you are sunsetting so you can make more room to make.
+
+Cybertaxis and eventually I imagine. Cybertruck, yeah. Do you think in the end that you make and continue to make? I just got one, by the way, a Tesla.
+
+By the way, I ordered it. I did not actually get it yet. You've got a long line. Which one did you order?
+
+The YL. We've got three kids. Certainly our most popular car. So really, I think we probably need to change all of the Model Y production to the YL because it's it's it's what most people seem to want.
+
+But the question is, do you think that you're going to be selling cars in the future or you're just going to be making cybercaps if that becomes the business? No, it's going to make sense for us to make cars that can see different amounts of people.
+
+So the cybercap is a seats two people which covers 90 percent of all passenger miles. So if you look at all passenger miles the average number of people in a car is 1.2.
+
+So cybercap being a two-seater covers about 90 percent of all passenger miles driven. But we still need autonomous vehicles for, you know, say if four or six or if you've got a whole family in the car you still need autonomous vehicles for that.
+
+So what we plan to do is have an autonomous version of Model Y that wouldn't have steering wheels and pedals and would be good for transporting groups of six or seven people.
+
+I know you got to run because you've got some meetings and I know it's early in the morning there. I have just a couple of quick questions for you that really relate to the AI piece of it.
+
+You recently said that you thought a lot of these neoclouds were going to be guppies and that the economics of some of this were going to fall apart. And I just wanted to expound on that especially this evening, as Anthropic is about to go public.
+
+By the way, I'm actually very interested in that, too which is what your take is on Anthropic. This is a company, interestingly that I think at one point you thought was terrible for the Western civilization.
+
+And now they're renting a lot of compute from you. Yeah, by the way, before we rented them any compute I went and met with a lot of people at Anthropic. I just moved forward with the deal.
+
+And it turns out I actually do know a lot of the people at Anthropic from my opening ideas. And no one I met at Anthropic set off my evil detective for what it's worth.
+
+So, and these are relatively short-term deals that either party can terminate. And if I feel Anthropic is doing something really terrible for the world, obviously I would end those contracts.
+
+And Anthropic, by the same token is able to end the contracts with depending on which one, three to six months notice. Do you think they will?
+
+Because there's been some speculation. They apparently had told some investors that they might. I think that it's unlikely that they will do so. So, when I've talked to Anthropic they tell me it is extremely likely that they will continue to rent compute from SpaceX and in fact that they want significantly more.
+
+But they have to say in a worst case scenario where there are extreme curtailments placed on what AI OSI can do then they may not be able to use compute.
+
+But they've told me that they're sort of highest probability outcome is that they would an incremental 10 gigawatts of compute from SpaceX. So that's a big number.
+
+Yeah, so, but my interaction so far with the Anthropic team is that they seem good people and they seem principled. They may, you know, there's some quirks about them we all do, but they seem, you know, they seem diligent and they seem to care about the future.
+
+And they're, yeah. So I don't, you know, I kind of the guys so it seems good and they certainly are that they make a great AI.
+
+Opus and Fable are a great product. Maybe two philosophical questions for you. The last time we saw you just so curious how you're feeling personally when we were up here last time.
+
+I talked to you about this idea that you said that your mind was a storm. And at the time I asked you whether it was an unhappy storm and I wanted to know what it's now.
+
+Well, I think it's not always a storm. I mean, I think it's sort of maybe there's weather conditions or something. Sometimes it's stormy weather, sometimes it's not.
+
+I wouldn't say it's particularly stormy weather right now. I feel relatively at peace. You feel relatively at peace? Yeah.
+
+Elon Musk, everybody, thank you. Thank you very, very much for the conversation. Appreciate it. Thank you.
+
+Dilbuk Summit is a production of The New York Times. This episode was produced by Evan Roberts. Mixing by Katie McMurran and Daniel Ramirez. Original music by Daniel Powell.
+
+The rest of the Dilbuk events team includes Julie Zahn, Chantal Rene, Melissa Tripoli, Dana Praskowski Matt Kaiser, Ezra Lee, Marissa Farina Jesse Brattenguyer, Nico Gallagley and special thanks to Sam Dolnick.
+
+Nina Lassum, Abe Seder and Maddie Masiello.

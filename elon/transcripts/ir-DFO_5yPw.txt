@@ -1,0 +1,415 @@
+Thank you, Elon, for coming again for the fourth time, and thank you for everything you've done for everyone here and for everyone on this planet for changing their lives. So, really amazing what you're doing. I hope you are.
+
+Well, that's the exciting times ahead, that's for sure. Yeah, I would say. We live in the most interesting of times, I think. I think so, too.
+
+You know, when I was preparing for this conversation, one of the things I just visualized was ET. So ET going across the moon, you know, with a boy on the bicycle and a contraption to communicate to call home, obviously a predecessor to Starlink, so I guess that didn't work.
+
+So, so, so Elon has used as a principle, you know, first principles about everything should be done the right way, not the fastest way, not the quickest way, not the cheapest way the best way. And everything looks at all over again, so if someone makes an investment on his behalf for one of his businesses, it's always viewed in the terms of, is this the best we can do?
+
+Best we can do, the fastest we can do, the most effective. So, so one thing I would say is that he's a builder. He's probably the only builder I'm aware of in the United States who builds stuff. But builds stuff that's not just regular stuff, 10 million square foot buildings 5 million, 20 million.
+
+Now he's got 100 million square foot building for TeraFab that he's thinking about or going to build. And, and so the question, and no one else has done this, no one. And anything it.
+
+And so the question is, of course, and when you're doing such a thing, then you get scaling benefits, you get to buy things, produce things much more effectively than you could if you were in a smaller entity. So the question is, how do you manage to do this?
+
+And why didn't anyone else ever try to do anything this? We're trying to get silicon to come back to the United States again. We need it, we need power, we need silicon. No one's doing this except for you.
+
+How come? Well, that's actually, that's not quite accurate in that TSMC and Samsung are building fabs in the US. So TSMC is building a large collection of fabs in Arizona.
+
+Some of them are, I believe, operational. And Samsung has some operational fabs in Texas and is building, or has built I should say, a fab for Tesla that will be dedicated to the AI5 and AI6 chip designs that Tesla's done.
+
+So, but relative to what's being done in Asia the amount of chip application in the US is very small. And even if you take the best case assumptions of all the chip fabs that have been announced, that will be built in America, that's still a tiny fraction, perhaps in the order of 10%, optimistically 10% of what's in Asia.
+
+So, as I think most people know, Taiwan does an incredible amount of heavy lifting on chip production. TSMC is an amazing company, truly incredible. The sheer number of a variety of chips and the magnitude and the volume is incredible, what that TSMC does.
+
+Same thing for Samsung. And I think Micron does a great job too, on the memory side. So, but it's overwhelmingly built in Asia.
+
+So, my concern really is that there is always some geopolitical risk in that region. And I think that risk may come to fruition at some point in which case, if we don't have all the pieces necessary to build chips at scale in America, then we may not have any chips at all, or very few make the 10% number type of thing.
+
+And then there's the maybe looking ahead, you know, past any sort of medium term geopolitical bumps in the road. We're simply, even if you exclude geopolitical crisis issues the rate at which we're making chips is simply too slow.
+
+So, if you want to get to, say, a terrawatt, a year of chip production which is our goal, that's the reason it's called the Terrapab. Sometimes people, when I say Terrapab, there's three possible meanings to Terrapab.
+
+One is terror, T-E-R-R-O-R. Which I think sometimes people are why would you want a terrapab? And then there's T-E-R-R-A, which it just means earth but it's actually T-E-R-A as in terrawatt.
+
+So, but arguably all three apply. So, it's terrifyingly large.
+
+So, the rest of the world is making, we'll make this year around 20 gigawatts of AI chips, maybe 25. And then next year, depending on whose projections you believe it's maybe around 35 to 45 gigawatts of AI chips next year.
+
+But if you want to do a terrawatt, you need 30 times what current global production will be roughly next year. For just us. We're building that for us.
+
+Well, yes, we're building... I mean, we can tell it to other people too, but basically we're building 30 times what the annual production is in one plant which you think is going to do as big a production as a GDP in the world as a GDP for the 20th largest country, one plant.
+
+Yeah, it might even make the top 10. So, no, no, obviously, you know, a plan this I think if it fails, it'll be crazy. And if it succeeds, it'll be audacious.
+
+So, it sort of depends on the outcome. I think it will succeed at least to some degree. I hope so. Yeah, I mean...
+
+It's going to cost a trillion dollars.
+
+Probably more than that over time.
+
+But we won't need that money immediately. We'll be building phases. And we are looking at ways to change the manufacturing process for chips to improve the efficiency of chip production as we've done in many other arenas. just one example, right now the amount of time that a wafer in a chip valve spends simply being transported and waiting is more than half the time.
+
+So, more than half of what a chip is doing in a chip valve is nothing. It's either being moved around or waiting for a machine.
+
+And I think there's basically a lot of potential for improvement in chip fabrication. Why don't these people do it themselves? If they have plans to just sit with chips half the time just not moving what's to stop them from improving their own systems?
+
+Well, no, actually, if you visit a fab you'll see that the fact that the fact that wafers are moving a lot they're zipping all over the place and waiting. But the amount of time that atoms are being changed on the wafer in a way that is useful is less than half the time.
+
+And I'd say sometimes it's maybe 20% of the time that something useful is happening to the atoms on that wafer. The reason that they don't want to try something adventurous with chip apps is that these things cost a tremendous amount of capital.
+
+And if they have a recipe that works they simply don't want to risk something new. So, generally, the preference in the chip industry is to repeat what they did last time with minor changes and not take any risks.
+
+So, we're building a research chip fab in Texas just in Austin, at the Gigafactory Texas. That research fab is going to try many different approaches to chip fabrication. And many of those approaches won't work but some of them I'm sure will work.
+
+And then we will translate those improvements to the tariff fab itself the production tariff fab, which is in Grimes County in Texas, near Texas A&M. And that's where we'll scale up production of our AI chips. I think one of the things that's going to be interesting about the research fab in Austin is that under one roof, we will have the ability to do logic, memory, packaging and do the lithography so that we can design new chips.
+
+And under one roof, make the whole chip tested with a very fast iteration cycle. Something that would normally take a year. I think we may be able to reduce to a month.
+
+So, for any given technology endeavor the pace of progress is determined by how many iterations can you do and how much progress can you make between those iterations? So, if you can improve the speed of iteration and how many iterations can you do per year or per unit time and the progress between each iteration, in any given technology you will accelerate your progress at a rate far greater than anyone else.
+
+If you're able to iterate in order of magnitude faster as opposed to approximation it will advance your technology in order of magnitude faster. So, most people are, there's a tremendous amount of inertia in business because if someone makes an effort to spend money and it's not successful, then that's a black mark on them.
+
+And if it is successful and they're trying to get the top job of the business then it just means that they have to work harder. So, if they're successful, they work harder and if it fails, they're finished with their opportunity for the top job.
+
+Elon has established a culture in his business businesses where it's always about, come to me with ideas and then if you think it's successful and I believe that's the case then we'll throw away what we've done before and start all over again.
+
+It's always about doing the best thing. One of the things that's interesting to me about your culture is that you introduced me to key luck. The person who's in charge, Intel who's now going to have an interest in TerraFab.
+
+And so I spent some time with him and he comes to visit me and I said so what's it to work with Elon? He says, well, other people come to visit my facility in Oregon and they come and they walk around for an hour and a half and they leave and Elon comes and then he sits there for four and a half hours and he interviews one engineer after another after another after another and he's questioning everything.
+
+That's all concept. So everything that he has to do is speed and then when I went to Texas, to Boca Chica to visit their car factory that they were building there while it was under construction they introduced me to the head of that facility, the manager giant man and of course everyone seems a giant to me but he was a really giant guy and he had been previously the head of production at Ford and so I said, well, so what's it difference between Ford and Tesla?
+
+He said, well, when I was at Ford and I had a change I had to go through six different levels to get a change approved. When I have to have a change here then all I do is walk upstairs and there's Elon and so when a plan to something under construction.
+
+Elon's not some distant guy, he's there. He even has an air stream. He lives in an air stream. Do you know any other executives of any big companies potentially the largest company in the world going to live in an air stream to make sure that all the questions that are taking place in making a facility are going to be answered fast.
+
+So it's amazing culture, amazing person and amazing people who's recruited. So this whole people who work there they're just brilliant people.
+
+It's harder to get a job there than to get into Harvard. Of course, I don't know what people are going to Harvard anyway anymore. Well, by the way, air streams are actually pretty nice.
+
+So I wouldn't say I'm .. I thought that bad, honestly. I don't my little air stream.
+
+But it's actually right next to the power plant. We built this power plant that's producing over a gigawatt and probably it'll go to one and a half to two gigawatts of internal power plant production in about a fifth of the time that such a thing would normally be built.
+
+So built in about a year as opposed to normally be about five years from that. And it's not as though somebody has to come to me upstairs. There is no upstairs.
+
+We have an awful floor at our Memphis Colossus 2 thing. I walk the entire site. Sometimes two, sometimes three, sometimes four or five times a day. So the entire site, the power plant and all the buildings.
+
+And I also insist on doing at least some of the work myself manually. So I've pulled power cables the size of an anaconda. They're incredibly heavy and long. And I've done the fiber optic cabling.
+
+I've done electrical switches.
+
+I've worked on the power plant management software. I try to do at least a little bit of everything so that I'm not numb to the pain of the people who are actually doing it. And I have some understanding of the difficulty and what can be done to improve the situation.
+
+So it's not as though I'm sitting in an office and somebody has to come to me. I'm walking the floor, asking them questions actively.
+
+It's amazing. So let's talk a little bit about data centers which are now in the news and people... Yeah, popular topic.
+
+How to make friends and influence people, you know. The pitch folk level for data centers is pretty high. Yeah, I'd say.
+
+But if you want to have AI, you've got to have data centers. And so let's talk about them first on this planet. So Elon believed that the roadblock that would be in the way of data center construction would be having enough chips, enough compute, actually.
+
+And so what he did is that a lot of people... We have Brock. So he was at the forefront of open AI. I mean, in traffic, those guys were his guys.
+
+And then, of course, he doesn't open AI anymore. But... Yeah. Well, I did start open AI as an open source nonprofit and now it is a close for maximum profit entity.
+
+So it's literally the polar opposite of what I started. Right. And then Anthropic was founded by seven people that left open AI because they didn't trust Sam Altman for good reason.
+
+They said this perfectly. This is not a secret. And so, effectively, Anthropic is an offshoot of open AI.
+
+So, yeah, I guess I should have just started open AI as a regular C corp instead of as a nonprofit. But, you know, I thought this would be something that would be a philanthropic thing for the world.
+
+I didn't anticipate it would one day turn into a for-profit that is a closed source. And when you left because you were disappointed in the direction they offered you an ownership interest and you said no, I don't want it.
+
+And so you left. Well, yeah, I mean, well, I was confused as to how you could have a commercial interest in a nonprofit. That didn't seem to make sense to me.
+
+You know, I provided almost all the capital in the beginning for the company. It was my idea and I named it and recruited the key people and taught them everything I know.
+
+But apart from that, nothing.
+
+So to go back to data centers. So you thought that the idea about putting all this AI in operation was we need data centers and people want to build them and it takes them ordinarily about two and a half years to build one and it costs maybe $60 billion to build it $50 or $60 billion to build a gig.
+
+And then the people who build them for hyperscalers and rent them in order for them to get the capital they need to borrow it or get it in some way that they have to have long term leases, five years at least to get them.
+
+So the rents people pay in five year leases are maybe $12 billion a year for $60 billion investment. What we do instead is that we build them and we build them because we have the use for them because we're vertically integrated for our cars, for our robots, for our rockets for everything and because we need them then we can take risk of building them without knowing that we have contracts for other people.
+
+And what happens though is we have them built and they're not. So it takes us somewhere, it was taken us four months it's now taken us eight or nine months to build. So it takes them two and a half years takes us eight months, nine months, costs them $60 billion, costs us $35 billion.
+
+And the demand for a compute is so great that people who built centers are dark because they don't have the power to turn a line. And we'll rent them to compute until we need it for ourselves for GROC and we'll rent it to them for somewhere around $50 billion a year.
+
+So we're getting $50 billion a year for $35 billion investment. So the revenues for SpaceX are about to explode. Going up.
+
+Yes, they are exploding. So I think Q2 to Q3 revenue increase was I think over 80% this year. I'm not sure what the exact numbers will be Q3 to Q4 but probably something 70% Q3 to Q4.
+
+And I would say maybe it's something similar Q4 to Q1. It is extraordinarily difficult to bring on compute at scale.
+
+And I think there's a lot of speculators out there who think you can simply order some GPUs hand a purchase order to some company to build the data center and just rake in cash.
+
+And the reality is it's insanely hard. So there's a meme that I think is quite funny which I think is called the Jose meme where there's, you may have seen it before that there's one guy digging the hole in the road and there's eight people watching him dig the hole.
+
+So now, meaning there's one person doing actual work and then eight people watching the guy do the work. Now, unless you increase the number of Jose's in the country then the amount of work done does not increase.
+
+And so adding more people who simply issue purchase orders to Jose does not result in more things occurring only if there are more Jose's, more work. So I aspire to be Jose.
+
+And SpaceX wants to be, is Jose, we do actual work. This is a really big deal.
+
+And with the massive expansion and construction in the United States, frankly it's not as though there's been this massive influx of people who do actual work at a physical level.
+
+But there's been a massive increase in the number of people who issue purchase orders. So that means that the people doing actual work are spread incredibly thin.
+
+And so you have a large number of partially completed data center projects throughout the country because at this point, the peanut butter is spread slow then you can barely taste it.
+
+The difference is that at SpaceX we actually are used to doing incredibly challenging physical work in terms of building giant rockets and vast launch complexes.
+
+And Tesla is also very good at large scale construction. And probably the two best companies at physical hardware on earth outside of China are SpaceX and Tesla. I don't even know who would be number three.
+
+And I think even the best in the world even including China, where China is incredibly good it's worth noting that the Tesla Model Y is the best selling EV in China.
+
+Well, you taught them a lot in China. This is winning a land war in Asia classically difficult. And yet we kind of are actually in that Model Y is the best selling car in China.
+
+Think about that for a second. And let me tell you, the Chinese car companies are super good. Yeah, the person from Ford went there. He said he was blown away by the quality of his cars in China.
+
+Yes. China's awesome. I love China, by the way. It's inspiring to go there.
+
+Well, most people who build in China they have to have Chinese ownership of a significant portion of the operation in China. And they were so anxious 49% is what you're allowed to own in China normally.
+
+And Tesla, they wanted us to be there so badly that they let us go 100% ownership for us. Yes. That took quite a few years of meeting with Chinese officials.
+
+And I actually, some of the people in the government they actually literally yelled at me a spit-flying type of thing that we had to get married to a Chinese partner.
+
+And I'm well, we're just a baby company and I don't think babies should get married because I would look funny going down the aisle with a baby. And they're you're not a baby.
+
+And I'm no, we're a baby. And babies should just not get married, it's too young. So eventually they said, OK, fine, we'll change the law and then you can own the factory.
+
+And mostly it was we just need to be able to move fast and make decisions. And if you've got to always ask someone else for permission to do the decisions then it's difficult to innovate if you don't actually have your hands on the steering wheel.
+
+Well, these days you don't need your hands on the steering wheel because of self-driving but that metaphor is not going to make any sense in the future. Yeah, so we're talking about revenues going up a lot.
+
+For SpaceX, it was, I think, 15 or 16 billion last year. And this year it's going to be ending the year 26 at $100 billion or so of annualized revenues. And then next year, we think it's going to be between $500 billion and $1 trillion.
+
+So we've gone from $15 billion to somewhere around $100 billion annualized to $500 billion to $1 trillion. And that's just really just getting started.
+
+And what's really cool about selling renting our data centers to competitors that basically they're paying us $50 billion for something cost us $35 and we're going to have collections of cash coming in for renting data centers that we still own so we got them for free, right?
+
+Well, I think just to comment on a few of those things. So we are tracking to have an annual rate of revenue that is in excess of $100 billion in December. Obviously December is pretty close so I have good intent to that.
+
+So unless there's some sort of natural disaster or something, we will meet that target. And then based on the plans that we have next year it seems quite likely that our annual recurring revenue in December of next year will exceed $500 billion.
+
+Now, this is not a promise. This is what I think will happen. This is my best guess. Just want to distinguish between this is a promise to do something versus what I think will occur.
+
+What I think will occur is an ARR in December of next year of $500 billion. And I simply said, a trillion is not out of the question. Meaning it was previously out of the question and it is no longer out of the question.
+
+Maybe 2% or something we heard. But it's interesting that it's not 0%. That's the interesting part. And the probability is increasing with time.
+
+So what my biological neural net predicts for digital superintelligence in terms of its effect on the global economy is about a 20% to 30% increase. Without taking robotics into account.
+
+I think there are a 20 to 30% increase which would be roughly a $25 trillion increase in the global economy. And this will happen very fast.
+
+It's at $130 billion global economy and you think that digital AI is going to increase that by 25, 30%? 20 to 30%.
+
+Yes, that's my guess. What's your guess for how much it would increase the economy? I think probably 20 to 30%. It could be higher than that.
+
+But it probably doubles the productivity of white color work. So that's just digital. That's not physical. That's digital.
+
+Digital is something we're going to be dominant in, I think. The way to think about physical AI in the form of robotics is that any given economy is the number of people in it times the average productivity per person.
+
+So if you have a humanoid robot that is extremely productive and can work 24 seven. So it's working 168 hours a week. It doesn't take vacation or bathroom breaks or need to eat food or anything that.
+
+And the speed at which you can operate is faster than human speed. You can expect roughly a productivity per week that is on average five times better than a person.
+
+Because a person is maybe working 40 hours a week and doesn't need to take breaks, obviously and doesn't move as fast as a robot. So I say a minimum productivity expectation for a humanoid robot would be five times that of a human.
+
+Then take the population of the United States say how many people are either in school or retired. Well, that's about half of the people are either in school or retired.
+
+And then of those who are working age not everyone works or is engaged in highly productive employment. So then you're left with perhaps around, I don't know, 120 million people in America that have a net positive output of goods and services.
+
+So then you say, well, how many robots then would be needed to match that productivity? Well, I guess you'd need about 20 to 30 million robots to match the goods and services output at the United States.
+
+And we would build those less expensive to build a robot than to build a car. Yes, initially I'd say about the same. But then over time it would be much less.
+
+So 30,000 cost for a robot on the way to 20? Yeah. And we would rent those or we would sell them or what would we do?
+
+Do we have an idea? Yeah, I think probably rent them. To stay on the data centers then if people are really upset about data centers in their communities is there any way that since these are so profitable for us why wouldn't we just say okay, here your utility bills in your community will stay flat and we'll subsidize it.
+
+And we will use that subsidy and we will also give you $50 million for your schools and hospitals. Do we have any programs that where we have gone to communities and say yes, we are going to help you in your communities and we'll give you more jobs?
+
+We're really a job creating company. No one creates jobs the way we do. Is there anyone, any way? I don't think we've done.
+
+I don't think our industry's done a good job about explaining how this is a benefit of people not harming them. Yeah, well actually locally in the Memphis area.
+
+I think we're actually quite popular.
+
+The lack of popularity is where there aren't data centers and they think the data center will have a bad effect. But in Memphis, you know Memphis is booming because of SpaceX.
+
+The restaurants are full, the hotels are full we're paying at times twice the prevailing wage that people were earning before. People wait about this, why are there stories about this?
+
+There are some stories that affect. We've also helped out with local schools.
+
+And the tax revenue that the county and the city are earning is tremendous.
+
+So I think maybe this popularity thing is a temporary concern because there actually is tremendous prosperity that's brought by the data centers.
+
+And if you talk to people in town they will feel it because their businesses are booming. So then go to data centers and space the obvious solution.
+
+So people don't have to worry about them in their communities anymore if they don't want to. And for us it's less expensive to put them in space and every time we put up new generations they become more and more powerful than they had been before.
+
+Isn't that, and everyone says well, it's 10 years away. And Elon says, no, we're starting Google has already tested with our satellite that we've run for them.
+
+It's been effective. And so we're going to be starting to put them up in 27 or 28. How long will it impact?
+
+Yeah, so yes, there's currently people have tested NVIDIA GPUs. So there's a satellite with an NVIDIA GPU up there that we launched.
+
+And there's a satellite we recently launched with a Google TPU that and these are operating into the vestment lodge that they're working fine in space.
+
+We expect to start launching the first StarMind computers which we've co-designed with NVIDIA probably, I'm just guessing here but in the third quarter of next year.
+
+And we'll start off slow but then it will ramp to significant volume probably in 28 and then very large volume in 29.
+
+And this really in order to get to the terroir per year scale or even I'd say maybe the 200 gigawatt per year scale you really need to go to space because there isn't enough power on the ground to realistically get to those levels per year.
+
+Just as a frame of reference the average power consumption in the United States is just over 500 gigawatts.
+
+The peak power capability in the United States is roughly 1.2 terawatts but average power consumption is just over 500 gigawatts. So you can really see that if you're doing say 200 gigawatts a year of AI that would be doing a 40% increase in the entire US power grid every year which is simply not feasible.
+
+And when you take solar panels and you put them in space because essentially it's always sunny in space and the solar panels can always face the sun directly.
+
+They're not off angle to the sun.
+
+And you don't have atmospheric attenuation of solar power so you get 30% more solar power in space. It's sunny all the time, there's no seasonality. You don't really need you can get away with a very tiny battery pack because you don't need to last through the night.
+
+The cost of intelligence in space is dramatically less than the ground once you have a low cost per ton to orbit. So Starship, because it will be the first fully reusable rocket will lower the cost of access to space by a factor of 100 or maybe more.
+
+I think actually in the limit within the say probably two or three years the cost of a ton to orbit will be less than the cost of air freight from California to Australia.
+
+So NASA said that in 2010 the cost to get to orbit was $18,500 a kilogram. That was because you used a rocket one time.
+
+And then when we came up with a rocket Falcon 9 you could use over and over again. It became, I think it was $2,500. And then it went to $1,500.
+
+And now it's going to go to $100 or $15 or $15. I think we'd get to under $100 a kilogram to orbit. So it's important to just appreciate how profound full reusability is.
+
+So with Falcon 9 we have I guess probably around 80% reusability so the booster comes back and lands people probably see in the videos of the Falcon 9 booster landing.
+
+And then the bearing on Osco and that contains the satellites those bearing halves land by parachute in the ocean and we refly those. But we do not refly the upper stage.
+
+So we're unable to recover the upper stage of Falcon 9 and the cost of the upper stage is roughly the cost of a medium sized jet. So that means the minimum cost per flight for Falcon 9 is a medium sized jet.
+
+Now that's still much better than anything else. But it's safe to say that there wouldn't be a lot of air travel if every time you flew somewhere you had to throw away a medium sized jet.
+
+You'd be I think I'll drive.
+
+So now with Starship the entire system is designed for reusability.
+
+And not just reusability but extremely rapid reusability. The reason to catch the booster and the ship with the tower arms, we call it the travestics it's kind of Mr. Miyagi and Karate Kid and they're catching the fly but just make it bigger.
+
+And the reason for that is is that the rocket takes off from the launch pad so the rocket is placed on launch pad by the tower arms and then is caught by those same tower arms and placed back on launch pad when it returns from space.
+
+So you don't just have full reusability you have extremely rapid reusability you really couldn't get faster reusability than landing back where you took off.
+
+And this in principle would allow us to refly the rocket the giant booster, the super heavy booster, once an hour. Ten thousand launches a year. Yes, probably more in the end but yes more than a launch an hour.
+
+So when I was young people would line up to watch every now and very rarely a rocket and we could do one an hour. It doesn't even make newspapers anymore.
+
+Yes, well this will be quite, I mean you really want to watch this one. This one's cool. I mean it's the largest flying object ever made and it's the highest thrust object ever made by humans of any kind whatsoever.
+
+So this thing weighs over 5,000 tons on lift-off and it's going straight up, you know, fast. And then that giant thing comes back from space five minutes after lift-off that booster is coming down one way or another that's going to hopefully in a good way but it's coming down one way or another.
+
+So excitement is guaranteed. Success is not always guaranteed but excitement certainly is. It's very cool when you see it come back and lands in the same place where it took off.
+
+Yeah. With chopsticks. Yeah, it looks crazy. You know when I first proposed this to the team they looked at me I lost my mind but I'm look I think this can be done, you know.
+
+There's nothing that's preventing it from happening from a physics down point and the only thing I can think of that would be slightly better than catching it with the tower arms would be literally landing on the launch pad itself.
+
+But then, you know, if you get something wrong then you damage the launch pad and that would take a lot of work to fix. So if we just catch it with the arms that's a little better because we don't smash the launch pad necessarily if something goes wrong.
+
+But that's a difference of minutes between catching it with the arms and simply landing in the actual launch pad it took off from. Now the, much harder than the booster is catching the ship.
+
+And the, you know, the ship we've got to have there's a lot of things that have to be done that have never been done before. No one has ever made a truly reusable orbital heat shield.
+
+So the, the shuttle heat shield required nine months of repair between flights.
+
+So even though the shuttle orbiter portion did come back they'd lose the main tank which is the primary airframe or the primary sort of primary structure really to which everything attacked on every flight but they'd get the orbiter back but it would take nine months of refurbishment of the heat shield before they could fly again.
+
+So no one has ever made a fully reusable orbital heat shield. It's an incredibly difficult thing to do and it's something that we've been working on for a decade basically.
+
+It's so hard. One of the hardest technical problems I think humans have ever tried to solve. But we've got an incredibly talented team that has worked incredibly hard for a very long time and we've been able to iterate go back to iteration.
+
+We've had many, be able to do many iterations whereas the shuttle couldn't really iterate. They always had people on board the shuttle so they couldn't take any risks because somebody might get killed whereas with Starship we were taking many risks in order to explore the physics of what's needed to achieve full reusability of the heat shield and the entire vehicle.
+
+So we've actually achieved sort of precise soft landings of the ship several times out to sea in the ocean.
+
+If there had been a tower there the ship would have been caught. So that's maybe an interesting point to make. The ship thought it was landing with a simulated tower and had a tower been there, it would have been caught.
+
+Now we want to make very sure that everything is going to work when we bring it back to the actual tower so that we don't smash the tower or rain debris on people's heads which would definitely affect our popularity.
+
+So we want to be highly confident in the reliability of the ship and I think we're finally there where we think it is worth with Ship 42 which hopefully is prophetic 42 is kind of a special number that we can try to catch it with the tower.
+
+So that's what we're going to do in about a week from now. We're all rooting for it.
+
+So Starship is the great unlock here. Just as an aside I was watching the young person who was the head of the Starship operation and he was speaking to a group of people in the audience wearing sports jackets and suits and white shirts and he came on and he was wearing engineer boots and blue jeans and a plaid shirt and unshaven and really long hair and he starts talking and he said.
+
+F this and F that and F this and then I'm looking at him and saying oh my God, that's me when I was 40.
+
+Really good guy.
+
+Drive from motorcycles.
+
+So this is the great unlock and but all the things that Elon does they might not make sense to you at the very beginning when you hear about them and then you say oh wow I see he probably was thinking about that all along and so when you think about reusable rockets when you talk about so much cost to get to space the only ones who can go to space that was $18,000 the only ones who can go to space are governments to protect their countries or it can be a television company who spends $2 billion in a satellite so it grows to one place no one else and so when bringing down the cost so dramatically then all of a sudden you enable Starlink and Starlink you have 10,000 satellites now on the way to 20,000 and that's what I thought and now Elon says no it's not going to be 20,000 it's going to be 100,000 why is it going to be 100,000 because we thought in the past that the revenues he'd be generating from Starlink were going to be from consumers and government and enterprise and now though he says that agentic is going to be multiples of what we thought about before and every time you...
+
+Yeah well my understanding is that actually agentic internet traffic already exceeds human traffic if I read that correctly from Cloudflare and I believe Cloudflare predicted that in five years agentic AI traffic will be a thousand times more than human traffic and if anything I think that is underestimating the amount of agentic AI traffic 1,000 times and how many years? Five?
+
+Yes So we've been thinking about Starlink as being a business that could do a trillion dollars in revenues and make seven or eight hundred billion dollars in EBITDA in ten years and be worth fourteen or fifteen trillion all of SpaceX is now worth less than two trillion so that was one opportunity but now.
+
+I think we're probably really alight on how much SpaceX, how much Starlink can be worth but because you're adding so many more...
+
+Yeah so many more satellites now we've got space centers data centers.
+
+Yeah, the Starlink revenue is growing very rapidly by any normal business standards you're roughly doubling revenues per year at large scale and I remember when that used to be a big deal it wasn't that long ago that doubling revenues with high gross margin and positive cash flow every year would normally be an impressive thing although I have to say with AI it does exceed that so with AI you have order of magnitude per year growth potential so.
+
+And I mean if you think about the things I've just said because I've said a bunch of things sound extremely crazy but.
+
+I think we'll get there you know sometimes I'm a little optimistic on the time frame but I always deliver in the end so you know there's and also I'm not always late.
+
+I'd to say that because the press always reports on when I'm late but they never report on when I'm early and actually I'm early quite often so but the press they never write positive articles they just ignore the times when I'm early and only print the times when I'm late so it seems I'm always late but that's actually not the case my predictions.
+
+I aim for my predictions to be at the 50th percentile which means that they are basically half wrong half right with respect to the predicted time frame and that's about how things have turned out so you know we have 11,000 satellites up there right now primarily the version 2 satellite we've just started launching the version 3 satellite version 3 satellite has over 10 times the capability of version 2 satellite and we'll be launching 10 times as many of them so the amount of bandwidth that Starlink will produce in I don't know 2 or 3 years will be 100 times more bandwidth than it currently offers and yeah so.
+
+I think you said what's the revenue per gigabit per second type of thing it's gonna be high and then you say how many gigabits are you transferring it's a very big number and with massive demand by AI robots the far exceeds human demand it's literally a thousand and just the Starlink communications revenue will be something staggeringly high but if you look at the the AI stuff if we do say 100 gigawatts a year to space of AI compute so what's the value per gigawatt of that compute.
+
+Well even if it went down to 10 dollars that would be a trillion dollars a year extra and cumulative so every year there would be another trillion dollars because the satellites don't vaporize so you'd be stacking a trillion dollars a year of revenue per year and if it was say at 50 you'd have 5 trillion so how are telcos per year how are telcos ever going to meet demand for the service with the infrastructure that they have and if they have spectrum for example which is a public good why does the government why would the government allow that to continue to be the case when there's a need for a lot more capacity than they can possibly provide.
+
+Yeah well.
+
+Should we pass that question?
+
+I think SpaceX will be able to get very far with the spectrum that it's acquired but you know at a certain point if we're able to make much better use of the spectrum than say a legacy telco is we could just acquire that legacy telco and use the spectrum you know 10 times more effectively and we have we've been thinking that for the data center so we're thinking about 10,000 to 100,000 for Starlink ultimately and every time every 5 years we replace the satellites that exist replacing them with 10 times the capacity of what we're taking down deorbitating so that's your those are your thousands of huge amounts of capacity we're going to be providing yes we still see opportunity for order of magnitude improvements in the satellites capability so.
+
+I think Starlink version 4 will have 10 times the capability of version 3 especially with the long distance laser links so the our current laser links are around 100 gigabits a second our next generation laser links will be 10 terabits a second 100 times better.
+
+And then we'll put 10 of them on so you know to you know so we can get a pet of that for a second so we get a little short of time but there's a couple things more so when people are worried about data centers and about AI people in China aren't worried about you know about having too much data centers and too much power so in China they have about three times the amount of power that we do and they're adding as much power a year with 300 gigabits compared to our 550 that we have in total they're adding 300 a year.
+
+I'm not sure if that's the steady state power number but there are certainly increased I don't think it's quite that high it's a little lower than that.
+
+But it's it is a massive number so China at this point I think is roughly three times the power output of the United States and it's trending to get to at least four times the total power output of the United States and industrial capacity to first approximation is proportionate to your electricity output and then chips they're behind for now they're moving forward fast yes and one executive at SpaceX a number of years ago told me that she thought that the only thing standing between my grandchildren speaking Mandarin and with SpaceX do you believe that well I think there's some merit to learning.
+
+Mandarin you know either way it's a very interesting language but yeah I think there's in terms of being of competing with China you know from an electricity generation standpoint and just overall sort of how much digital intelligence have you honest for economic activity I think the only way to be competitive with China is to take the intelligence to space so there we can sort of bring on a few hundred gigawatts a year and potentially out you know a terawatt year so if we if we're able to do a terawatt year of intelligence to space then in that scenario unless China can do a terawatt year to space then we will have an economic output in excess of China.
+
+So but that's a very big number of course that's that's saying we do twice as much digital super intelligence per year as there is currently the average power usage of the United States so average power usage of the United States is 500 gigawatts a terawatt is 1000 gigawatts so for the terawatt per year that would be doing twice the current average power usage of the United States to space with digital super intelligence every year these are staggering numbers basically so two more questions why do we need so much power why do we need so much chip why what's the demand that's going to come for that intelligence for that power in chips the demand will be this is going to sound somewhat circular but the demand for intelligence for digital super intelligence will come from digital super intelligence which is for medical purposes which is for I mean what does that mean it means that super intelligence will saturate all human needs by far there will be universal high income universal extremely high income universal medical care that is better than the best medical care available on earth today.
+
+Where you could wish for a castle or a say whatever you want basically and the digital super intelligence can make it for you as a side project so.
+
+I guess if you zoom out a lot you sort of think well okay as civilizations progress you can think of the progression of civilization as how much energy has been harnessed by civilization and and so currently just just to show you how much room for growth there is in our civil system even if we increase the amount of power harnessed by our civilization by a factor of a million we would still be using much than a millionth of the sun's energy that's a lot of room for growth.
+
+And you'd obviously you know completely saturate anything anyone could ever wish for on earth and and at that point it's really the digital superintelligence serving the digital superintelligence.
+
+And our economy will seem quaint quaint and and our money system will seem you know exchanging seashells for currency that's what our monetary system will seem to superintelligence you know technically that's the thing that used to happen well I mean we used to use it money used to be shiny metal that people would give to each other.
+
+I'll give you this shiny silver piece of metal and then you have some shiny gold pieces of metal and you'd have to carry these shiny bits of metal from one place to another and in order to do transactions which is really onerous frankly and in easy to rob you know if you've got gold coins or silver coins but that used to be how people would you know paper things it must have been incredibly difficult to buy things long distance you know because you've got to transport all the silver and gold over the ocean and the shop sinks and you don't even know what's going on it's not you can call them on the cell phone or something that so obviously it'd be fun for me to talk to you forever and but amount of time and so I have just one last question so when you're 83 I am how do you want people to think about you so you're working these crazy hours you're making you know nobody would work the way you work to just accumulate money.
+
+I think and so you think that whatever you have is going to be highly taxed at the end but you have a lot of money ultimately going to foundation your foundation what is how do you want people to think about you how will you want people to think about you when you're 83 well I guess I'd.
+
+I would this perception in reality I mean I would the reality whatever the perception is but I'd the reality to be that.
+
+I made a significant contribution in the furtherance of civilization that you know I yeah.
+
+Thank you so much for being here today and thank you for having me.
