@@ -1,0 +1,73 @@
+Hey, it's Matt and I'm on Twin Peaks in San Francisco, California for another episode of What's New in GrockBot and this week is big.
+
+I say that every week but this might be the biggest week since 1.0. We're gonna kick it off. We got event-based triggers for you all.
+
+So previously, GrockBot ran on what were called routines which were basically crons or hourly daily jobs that run based on time. Now you can trigger GrockBot based on events and we have a bunch of events that we support directly out of the box.
+
+For example, using Gmail, using Linear and a host of others, but we also support WebBooks. So anything that really supports making an API call can trigger a GrockBot.
+
+Why would you wanna do this? Well, you could imagine it's easier to push these events to GrockBot. It uses less usage.
+
+It only happens when you need it to. It's actually more efficient than running GrockBot on a schedule to check for things. So event-based triggers are huge and I think, personally they're gonna change the way that people use GrockBot is sort of if this, then that workflow.
+
+So that's the first big one. Second one, a lot of you have been asking for this. Now, you know we recently added a calling feature to GrockBot, so GrockBot can make calls on your behalf.
+
+It can hand calls back off to you. It can navigate phone trees and do all sorts of great things on the phone. We've made improvements so that GrockBot can actually just call from your own number.
+
+So now, you can link your phone number. You can have GrockBot make calls on your behalf. And this is really great because if you've ever called in a service to manage your account you might know that sometimes they identify you based on your phone number.
+
+So this is the first step towards making GrockBot more of an actual assistant. Maybe somebody who would call using your phone number and also mitigating any sort of spam concerns that might come from these random numbers that we were using previously.
+
+So this is a huge one. I've heard really positive feedback from this. Next up, and this might be one I'm most excited about we have Apple Health on iOS.
+
+So now you can pull in all your Apple Health data whether that be your sleep, your steps and ask GrockBot about it. I'm trying to keep track of my steps though that hasn't been a problem with all of these walk-in talks so far.
+
+Give that a shot. Data is read only on Apple Health for now. Speaking of iOS, for our Apple users out there we also have home screen and widget support.
+
+So now you can add GrockBot as a widget to your home screen or add GrockBot to your lock screen. Shout out to the entire design team. Shout out John By, shout out Evan Bacon who I know is very passionate about iOS development.
+
+This is a big feature and a big one for iOS users. We have improvements to our usage breakdowns and tips. So now you can see more detailed views in GrockBot's settings under usage and we're gonna give you tips hey maybe you could switch from routines or time-based triggers to event-based triggers to save some of your usage.
+
+What we found is that the best way to optimize GrockBot is to just ask GrockBot to optimize itself. Feel free to do that but we're also gonna suggest these things proactively for you now.
+
+Some more updates for you. Now we have an eight-sleep connector. Tie that in with Apple Health. You can get a complete 360 degree view of your health in GrockBot.
+
+We're huge fans of the eight-sleep team. We to sleep. We also love eight-sleep. Shout out Matteo, shout out to the entire team for making this one happen.
+
+Check it out in GrockBot. You can change your temperature you can do things check the status of your pod get your analytics, all these other things in the eight-sleep connector in GrockBot.
+
+Now, as many of us know X The Everything app is the place where conversations are happening but say you're in sales say you need to get information from LinkedIn.
+
+You can now read LinkedIn profiles and company pages without logging in GrockBot. That's a welcome addition to the tool. We know that you have to use LinkedIn for work.
+
+We know nobody wants to go to LinkedIn but now you can use GrockBot to go to LinkedIn so you don't have to. And this one, I think the team took some inspiration from me.
+
+You can now ask what's new in GrockBot and it'll tell you exactly in the chat. You don't even have to watch my videos anymore. They're trying to put me out of a job.
+
+They can't, we're out here, we're on Twin Peaks and we are filming on a Sunday morning. So GrockBot can't do that, unfortunately, yet. It's coming for me, but you can ask it what's new if that's your sort of thing.
+
+This is one that I'm pretty passionate about. We just launched a new program, Grock4Builders. I guess this isn't GrockBot related but you can get GrockBot in Grock4Builders.
+
+So if you're an open source contributor if you're writing code for the people go to grok.com slash builders and you can apply. We're gonna get you some credits.
+
+We're gonna get you GrockBuild and GrockBot for all of our open source contributors out there. We've also got some great updates to routines for you. You can now use time or event-based triggers to make a purchase with routines which means that you can have GrockBot watch maybe certain reservations and book them for you.
+
+You can have GrockBot watch certain items and make a purchase for you. That's, I guess, copying a drop as the kids are saying these days.
+
+Check that out, routine-based purchases. You can also fill values from your vault when using routines, which means that if you have a routine that's firing and it needs to provide logging credentials after you approve that action from GrockBot it will be able to do so.
+
+And we've added some updates to the routine overview page. So now you get a cleaner view with more information for each routine or time-based trigger. And we have some updates to TeamBot analytics and some admin controls.
+
+The analytics now show new and unique users so you can kind of maybe compete. If I was you, I would compete. I'm a competitive guy to see who can build the most useful TeamBot who can build the most useful internal tool and admins can manage basically the routines that users are creating.
+
+They can disable them as an admin. That probably makes you feel pretty good so somebody's not creating some kind of crazy routine out there on your team.
+
+Finally, we've been making lots of improvements to our connectors. I think the last month we've added 30 or something that.
+
+New connectors, correct me if I'm wrong. And those include things meta ads Google Analytics, Google Search Console 8 Sleeps, Superhuman, Uber.
+
+There's a lot of new stuff coming out. Lot of new connectors for you to try out in GrockBot. Give them a shot. I'll throw up a full list.
+
+I'm Matt. On top of TwinPeaks getting my steps in and tracking them in GrockBot. In this week's episode of What's New in GrockBot.
+
+I'll catch you next time. Peace.
