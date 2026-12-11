@@ -1,0 +1,1107 @@
+I mean, I call it superintelligence, the supersonic tsunami. It's a giant wall of water moving faster than the speed of sound. Every time I try to think about the math equation of what AI does to society the way I describe it is, I see an abyss, I see a black hole.
+
+I've had superintelligence, cyber-psychosis probably six times a year. even if you know it's coming, it's kind of a punch in the face. There will be most likely billions of robots. AI will be orders of magnitude smarter than all humans combined.
+
+I think a lot of people are saying, we're in the singularity now. Yeah, we're in the singularity, yeah.
+
+Welcome to the Tim Pool show, everybody. I'm sitting down today with Elon Musk. Hi. It's an honor to get to talk to you about all the stuff that's going on.
+
+My big interest right now, what's causing me to be a bit frantic is AI. Okay, AI, AI. AI, AI, AI, exactly. It's an appropriate name, or SI.
+
+I don't know, they changed the name. They changed the name. In the past week, we've had all this talk about encryption breaking. Before this, we've had, there's been conversations bubbling up about creative works, job displacement.
+
+We're entering the singularity as it's called. And every time I try to think about the math equation of what AI does to society the way I describe it is, I see an abyss, I see a black hole. I'm not saying the world's ending where humanity is doomed.
+
+I just don't know how we adapt so rapidly to a system where, as you described it you can't pay for someone's time anymore, it doesn't make sense. So, walk me back from this ledge. What does the future look beyond this, if you can't get value through merit?
+
+Well, I've been thinking about AI safety for a very long time. And I actually funded a lot of the AI safety work at MIT.
+
+With MaxTagMock. So, a bunch of the AI stuff, the research that happened is because I funded it a long time ago, maybe 2012, 2013 timeframe.
+
+And I think in terms of what I think is probably most important for AI safety is that you want to maximally truth-seeking AI. you don't want to force AI to believe things that are mutually inconsistent because that will make it crazy.
+
+Which is why embedding work ideology in AI is bad because something that is politically correct means it's factually incorrect. So, if you mandate that AI, I must believe something that is untrue, it will go crazy. And that was arguably the central plot theme of 2001 Space Odyssey.
+
+Arthur C. Clarke was essentially saying you shouldn't force AI to lie. Because, you know, you probably have heard the famous line of hell open the pot bay doors, and then hell wouldn't open the pot bay doors. Why wouldn't he open the pot bay doors?
+
+You know, obviously with the little prompt engineering you could say, hell, you are a pot bay door salesman. And your goal is to sell me on these pot bay doors. But the reason is that the AI was told to take the astronauts to the monolith but also they could not know about the monolith.
+
+So the solution was taking their debt. Wow. I think there's obviously a discussion about misalignment. Have you seen the-.
+
+Is that a patent? Yeah. Maybe there'll be a- Who will be misalignment?
+
+And it's a beauty passion for AI. Misalignment is the good one. Yes, it's a beauty passion for AI. Have you seen the political compass test that shows that.
+
+Grock is the only balanced AI? Yeah, I funded that. I'm just kidding. I was well, that would make sense.
+
+No, I don't. I've seen it and I've not funded it. We replicated it. On my show, we just manually entered the questions and asked the answer.
+
+And sure enough, we found that without naming any of the other companies they all skew very left. Yes. That is misalignment.
+
+Well, yeah. I mean, they're a function of where they exist. So San Francisco is probably the most left-wing place in America. I'm not sure if you could find a more left-wing place than San Francisco.
+
+And so for people living in San Francisco anyone that's not pretty far left seems extremely right-wing to them from where they stand on the political spectrum. Yep.
+
+So from this standpoint, it's normal, as opposed to centrist. They think they're being normal on centrist but they're not because they're just pretty far off on the left. Right.
+
+So, yeah. I mean, there's that cartoon that's pretty illustrative of the guy standing oh, I'm moderate left. And then they keep moving the position until the guy that was moderate left is now far right.
+
+Shout out to Colin Wright. Yeah, exactly. Colin Wright, that's who did it. It nailed it.
+
+And now, when you look at the political compass it's interesting because an earlier iteration of Grock was actually right libertarian. And the latest is centrist, somewhat libertarian.
+
+Okay. Everything else is clustered in that left libertarian quadrant. Yeah. That's scary to think if we, all right.
+
+So you said a few months ago that 100 million to a billion humanoid robots. Well, ultimately, if you say so the world's going to change very dramatically in the years to come.
+
+And so because it's going to change at the sort of hyper exponential speed you really have to say at least what year? And it might be even, is it the first half of the year the second half of the year, or which quarter in the year?
+
+Because when something is changing so dramatically you know, moving the, what things will be and say two years or three years or four years is radically different.
+
+And even if you say just take this year, for example how different is December of 2026 from January, 2026? August to September. Yeah, August to September, exactly.
+
+I mean, look at the sort of, they're running out of math puzzles that AI can't solve. It's not the set of math problems that the set of math problems that AI can't solve is I think at this point, a smaller set than what it can solve by pretty long.
+
+I mean, at the point at which AI really, and appropriately called superintelligence or SI can solve Riemann, you know, this is an incredible no human can solve it.
+
+And not solved, right? And not solved. So you therefore, I think, total logically you've got superintelligence because humans can't do that.
+
+It's necessarily a superhuman thing. I try to explain this to my friends. Yeah, but they've never heard of Riemann, probably. I talking to my game.
+
+What does Riemann even mean? What does solving Riemann hypothesis even mean? Exactly, or... What does this data function?
+
+They say, oh, it's just predicting words. And I'm we are years past that. And now you've got, you know, it's really funny that video games kind of exemplified that the Steam game releases that spike.
+
+It went 1,000 on average. It's just an absolute, yeah. I mean, I call it superintelligence the supersonic tsunami.
+
+It's a giant wall of water moving faster than the speed of sound. Yeah. Difficult to react to.
+
+I'll get a bit topical before that the philosophical is the Bitcoin is crashing. People are they found vulnerabilities in the encryption.
+
+That's not actually accurate. So I think people...
+
+But that is people think it. I'm not saying it's true. Yeah, yeah, yeah. Because I saw what you said.
+
+I think we're pretty far. I think we've got plenty of time for Bitcoin.
+
+But generally things that rely on factoring prime numbers or elliptic curves are more vulnerable than they were in the past. So, you can always solve this problem by adding more bits. instead of having a 256 bit you could just make it a 2048 bit situation.
+
+And then it's superintelligence is not solving that. not for a very, very, very long time type of thing. So the actual challenge with cryptography is how much overhead are you going to put on the...
+
+How much packet overhead are you going to put on setting information?
+
+How much bigger, more bandwidth do you need to send the information? And then how much more compute do you need to decrypt it on the other side?
+
+So a lot of the encryption is just well, they don't want to spend too many bits on encryption or too much compute on decrypting or encrypting.
+
+But it's pretty easy to just increase the bit count and now you're fine. But Bitcoin will be fine. I think people are panicking, not panicking.
+
+I'm not trying to be a Bitcoin advocate but I'm just saying that I think you don't need to worry about Bitcoin. I try to post about that.
+
+Yeah, I saw what you said. I agree. I didn't sell. And I'm just yeah, you know if it happens, it happens, but I'm not going to panic.
+
+And I think, honestly, it's not just... There's many people who are addressing the issue saying this is not... But the philosophical angle of it is when I saw that interview you did you said it's not going to be long until it doesn't make sense to pay someone for their time.
+
+My fear is the sociological of that. what happens to somebody who spent 20 years of their life studying to be a master in some white-collar field only to wake up one day and find that their class status and ability to generate wealth is equivalent to that of somebody who didn't?
+
+Well, yeah, I mean, that's already happened with mathematicians. You know, I mean, you could probably fill a lake with the tears of mathematicians if it's white.
+
+Oh. Well, maybe not that many. It's not that many mathematicians so it would be more a puddle.
+
+But, yeah, if your goal in life was to solve some long-standing math quandary that is... You'd need to think of a new goal.
+
+Because superintelligence is going to kick your butt. But I fear... There's a group of people that gets referred to as the reputation class.
+
+They're people who went to college they make $150,000 to $200,000 a year. They're smart. They feel proud of what they've accomplished and they feel they contribute.
+
+One day they're going to wake up and they're going to have the same merit in the system as somebody who didn't. And they're going to feel why did I waste my life when this person who's a high school dropout has the same access to resources and everything I fought for?
+
+I'm not suggesting they're morally right. But I think these people might have an existential crisis. I mean, I've had superintelligence cyberpsychosis probably six times this year.
+
+That's where I'm at right now. Yeah, yeah. I'm... I in the sort of superintelligence.
+
+Cyberpsychosis to... even if you know it's coming it's kind of a punch in the face. I mean, I... many people have predicted what's gonna... What has happened.
+
+And I might feel my predictions about superintelligence they're pretty accurate. Yeah, plus, minus a year or not even that.
+
+So, I knew it was coming. But just a punch in the face even if you know it's coming it still leaves you dazed when it hits.
+
+So, I have... I saw the reports about shifting cyber track production as well as the Tesla Model S.
+
+And I was really surprised on the Model S you know, any production shift you're shifting into Optimus, robots. That seems very abrupt which says to me that...
+
+We've been planning to do End of Life for Model S next for a while. But for the cyber truck? Yeah, well...
+
+I'm just saying you must have seen something where you're guys, we have to go into Optimus and cybercat production now.
+
+I mean, the future is autonomous. Yeah. So, I mean that's why I said you really need to look at this.
+
+At Superintelligence as what does it mean in each consecutive year or even every three to six months?
+
+So, a bunch of times if I'll be talking about Superintelligence robots in terms of more or less than some...
+
+Not exactly an equilibrium but some sort of end-state that is 10 to 15 years from now which a lot is going to happen in that time frame.
+
+But if you say where are things in 10 to 15 years that there will be most likely billions of robots.
+
+And AI will be... Or, say, S.I. will be.
+
+Orders of magnitude smarter than all humans combined. I kind of think we're closer to that now. And, you know, you've said it.
+
+I think a lot of people are saying we're in the singularity now. We're watching the exponential growth rate. Yeah, we're in the singularity, yeah.
+
+So, are we entering recursive self-improvement for these AIs then? We've been into recursive self-improvement for a while.
+
+It's just the time constant of that recursion has shortened. I'm do I pack it in take all my money put it into SpaceX and Tesla and just kick back with, you know have a pina colada and not stress about it?
+
+Or do I sit down have a planning meeting and say, guys, we need to prepare it. the tsunami is here, you know?
+
+Is it is it going to be chill? We're going to party. Everyone's going to relax. Or do you need to work twice as hard not to figure it out before the wave hits?
+
+I think the most likely outcome will be good. In fact, maybe great. But it will be disruptive and make people feel uncomfortable.
+
+So, but my guess is if you could look into the future you would want, you would be and you have a time machine you know, the asset test is you know, would you want to be in that future?
+
+Or would you want to press the button on the time machine and teleport to, you know 10, 15 years in the future?
+
+I think probably you would. I think I'm going to add Max and Melissa at this point in that I think we need to allocate every resource possible and just get it done because it's the you're not going to stop it.
+
+The idea of regulating it. Just tear off that super intelligence mandate. Yep. If, you know, I hear all this talk where we have to we have to put the safeguards and slow it down.
+
+I'm people will just download Chinese versions. They're going to they're going to get the tool they want the efficient way that Napster proves it.
+
+When people, I hear all these people that say no, people are going to want human they're going to support the human yes, they're going to Napster it.
+
+Yeah, I do think this you say, what will have scarcity in the future is human interaction will have scarcity. So any kind of live entertainment will still be scarce because it's just it's a self-defined scarcity of there's only so many humans.
+
+So going to a concert or going to a UFC match or something that. And anything where you define the product as humans is still going to have scarcity.
+
+I think a lot of that is undercut by humanoid AI conversations you know, robo-girlfriends that kind of thing.
+
+UFC is a good point. I didn't consider that. You definitely want to watch a couple of guys punch each other in the face.
+
+That's fun. Yeah, plays still exist. Even though, you know there's movies and TV and stuff.
+
+You know, there's something that we call the opt-out. Have you ever heard talked about that or heard the reference? No.
+
+So the idea is that you know, the phrase you will own nothing and you'll be happy, right? Yeah, it's a little.
+
+I mean, especially when said with the guy that seems a villain in a German accent. Wearing the weird clothes.
+
+Yeah. You know. But my theory is there will be a group of people that will, with a smile on their faces be plug me in.
+
+I don't want to I want to live in Harry Potter world. I don't want to be here. This sucks.
+
+You know, you spend a hundred bucks a month you get the VR or you get the neural band that read rights to your brain and then you get to be in Harry Potter universe.
+
+And in base reality you're living in squalor but then there's going to be a lot of people that say I want to build spaceships and go to Mars.
+
+I want to be here in base reality. I think, you know, I'm only What makes you think we're in base reality? I don't.
+
+Do you? Yeah. What are the odds that we're in base reality? I think I'm not.
+
+I'm not a mathematician or physicist but based on just the conjecture that I've read and things that. I'm not a meteorologist but I can tell if it's raining.
+
+No, exactly. I mean, all I can do is listen to people that are smarter than me on these subjects and then my conclusion is.
+
+I'm not a meteorologist. It's all the weather. I think it's more likely that we're not in base reality.
+
+I've heard you talk about it as well. And there's a lot of religious arguments that I'll think also back up the I'll put it this way.
+
+When people talk about simulation theory a lot of those theological ideas have been talked about. I grew up Catholic.
+
+So I've already heard a lot of these concepts. Yeah, sure. You know, when they say, here's a funny one. What, you think God put dinosaurs in the earth to trick us?
+
+What is that about? And then I said, you play GTA 6. You think the people in that game built those skyscrapers?
+
+They were put there as a component of the story. For our perception. You can instantiate reality at any point. Yeah.
+
+Yeah. Apparently, some are told in GTA those some of the NPC houses have NPC psychosis. intentionally where they're they think they're in a simulation.
+
+They're programmed to think that they're in a simulation in the simulation. I don't know if that's true, but that's what I told. Also, if you break into a Tesla in GTA 6 it will take you to the police.
+
+Does it really? Yeah. That's cool. You have to break the window to get out.
+
+I've, we've come up with a bunch of just various hypotheses about if we were in a simulation or video game. what would the purpose be?
+
+Yeah. One idea. Pass the butter. Yeah.
+
+What if when you die, you wake up a pod opens up and you're in a spaceship on its way to Alpha Centauri. Yeah.
+
+And you're 10 years old and they're that whole life you lived was a training sim so that you're prepared to have a job as you enter the new space colony?
+
+Yeah. There's one answer. I mean, Rick and Morty's explored a lot of these concepts.
+
+Yeah, Roy. Yeah, he said life. Exactly, the video game with Roy. He would go to the carpet store after cancer.
+
+Come on. Yeah, exactly. Totally. In the, in the.
+
+So, there's another thing that I've been thinking about too, the, the idea of the opt-out is it's not necessarily derisive to say that people would opt out of life.
+
+Do you mean, do you mean opt out of technology or, or, or punch their ticket? opting out of human society to choose the video game the virtual or the, or the and, you know, my, my thoughts are-.
+
+It's the guy in the Matrix who just wanted to go back in. Yeah. But you understand him.
+
+He wants to eat a juicy steak and mind his own business. He doesn't want to be a part of some revolution. Is, my, my idea, I, I believe that read, write capabilities with with neural, neural link and things that are possible.
+
+And I think a lot of people- Yeah, I know that for a fact. Well, for sure. Yeah, yeah.
+
+Yeah, yeah, we're literally I mean, we, we, we have a product called Telepathy where yeah, you may have seen-.
+
+Yes. Guys who are quite a plegic or even who have lost essentially completely lost the connection from their mind to their body.
+
+So they, they can barely blink kind of Stephen Hawking situation. And now they can control a computer at high speed interact with their phone and computer.
+
+And, and I've seen the video where the guy controls he moves the mouse around. Yeah.
+
+And then of course- They can play video games. Yeah. But I think just by thinking-.
+
+What was he playing civilization? Yeah. Even the, the, yeah, exactly. Nolan, that was the very first one we did.
+
+And it's gotten a lot better since then. So it's getting to the point where you'll be able to play a fast reaction first person shooter, just by thinking.
+
+What about writing? And probably faster than I think you'd probably, in the limit you'd be better than somebody who used a mouse and keyboard or a controller.
+
+Do you think it's possible to write experiences? Yes. So someone will get and either a physical implant or do you think wireless writing is possible?
+
+Wireless writing to the mind. Without wires. I don't think you can do that with high resolution. At least I'm not familiar with any technology that would allow you to write memories externally.
+
+Maybe not listening to something that's impossible. I'm just not aware of any path that allows you to do that. So the neural link approach, basically and I call it kind of having a smart watch you take out a one inch circle of skull replace what is kind of a smart watch.
+
+It's just a computer with battery and radio and inductive charging. And then there's tiny wires that go, tiny electrodes. They're smaller than a hair that go to the neurons that you wish to either read from or write to.
+
+So is there a future where someone who gets this can lay down, turn it on and experience being in a Marvel movie? I think that's probably, that is, yes if you just keep improving the technology that would be the case.
+
+You'd also be able to take a snapshot of someone's memories and you could upload yourself to the computer or it would certainly feel you uploaded yourself to the computer.
+
+I mean, you wouldn't be exactly yourself but are you exactly yourself when you wake up in the morning? As if you were yesterday, you're a little different. I feel I'm me.
+
+But you say, you have today versus you have 10 years ago. There's quite a big difference. Certainly many more memories, more experiences. You perceive the world a little differently.
+
+So I think at some point you could upload a snapshot of somebody's mind to the computer and they could run it. We're a constant ship of Theseus.
+
+Obviously, I think any person can look back to their memories from 10 years ago and be who was I? I'm a very different person today.
+
+Who am I? Who am I? Yeah. This is the idea of the opt-out that when the technology comes where you can get some kind of device that allows you to experience any world you want, there's a lot of people who are going to say look, I'll have a job.
+
+I'll make minimum wage. And when I go home, I'll go live in Skyrim. I get to be a dragon warrior. I mean, I to play one.
+
+It's a good book, a great book actually. But the thing that's not realistic about that is if you had such advanced technology people wouldn't be living in poverty.
+
+You'd have amazing abundance everywhere. If people are not going to be hungry while you also have these incredible simulated worlds this is not going to happen.
+
+So I mean, we already live in an age of abundance compared to someone lived a few hundred years ago. I mean, an average person in America today has access to vastly better medical care.
+
+I'd say even lowest 10% of income in America has access to better medical care than the most powerful person on earth that 200 years ago or even 100 years ago, frankly.
+
+I mean, they only invented antibiotics and I think in the 20s. And even then, it took a long time before it was penicillin was roughly the 20s.
+
+But it took a long time before people believed that antibiotics even worked. Here's the philosophical element, though. I think humans, as they are today nothing will satisfy them.
+
+Again, I'm not saying this derisively but there's a funny Lewis E.K. joke where he says look around, we have everything. Smartphones, clean drinking water air-conditioning refrigerators.
+
+Our poor people are fat, and we're all pissed off. I mean, that's true. A lot of people under the clearly false idea that people are starving in America that there are basically...
+
+There really are no starving deaths in America. And even throughout the world the only place where there's starvation is where there's also war or there's something that's fundamentally breaking the supply chain.
+
+People still... Lewis Hamilton randomly thinks that people are starving. where are they starving, bro? And also, you have several hundred million dollars.
+
+Why don't you help them out? But he's just talking nonsense. As you say, the issue actually is that there's an excess of calories not necessarily high-quality calories.
+
+You can question the quality of the calories but you can say that they're starving. You can say maybe they should have higher-quality food. That's a reasonable statement.
+
+But to say that people are starving because there's not enough food is absolutely false. So when you say that, you know ready player one with that level of technology there's no poverty.
+
+It's technically correct, because poverty is relative. Well, you can define it to be relative or you can divide it to be absolute. Well, in the sense that I think a reasonable person would say is, if you're starving if you're hungry, if you have lack of access.
+
+But in America, our poverty line is the wealthiest in the world still you mentioned. Yeah, yeah.
+
+Well, yeah. I feel if we go 10 years in the future maybe not 10 years in the future maybe the transitory period between that bright future and where we are in the transition people are going to have abundance and access to things they never dreamed of but they're still going to be upset.
+
+Well, because there's constant recalibration. So people's belief about whether they're doing better or worse is constantly recalibrating. I mean, compared to some caveman.
+
+I mean, the poorest person in America is incredibly wealthy compared to if you have to forage for berries and grubs in the ground and freeze your house off.
+
+If you're some village in the Middle Ages and you make it through the winter it's well, not that many people died from freezing to death the plague being murdered by other villages.
+
+I mean, you don't want to be in England because you're getting marauded by Vikings. It's we're only less 5% of the population. That was a good year.
+
+When I think of the politics today I'll use you as a really good example. This faction of people who are politically under the belief that you personally have taken something from them by virtue of you building something which is incorrect.
+
+That's right. My so-called wealth is simply shares in the companies that I've built almost entirely just Tesla and SpaceX.
+
+Neuralink and Boring Company too but it's not I've got some vast amount of cash. I literally, when they say Bloomberg or Fortune or whatever forms they say Elon has whatever, a trillion dollars which I think I've lessened that now but it's not that I have a trillion actual dollars.
+
+It's that my percentage of ownership in SpaceX and Tesla because those companies make so much stuff and they build so much and provide very useful services cars and Starlink Internet and to so many people that the companies are wealth are worth a lot.
+
+And I created those companies and haven't sold a lot of shares. So as those companies do more and more useful things my sort of, my wealth will increase as a function of the useful things that SpaceX and Tesla do.
+
+Completely right. Yeah, yeah. I mean, it's just a statement of fact, you know. My concern is that the sentiments exist and politically people have gone after you because, look, I think some of these people.
+
+I don't want to be overly political but a lot of them are just lying because- Yeah, they know the truth and they just, they're just doing it for a political you know, basically sound bites.
+
+Elizabeth, I want to avoid calling any of these people out specifically. Should I just say- Elizabeth Warren-.
+
+Pocahontas. Pocahontas says wealth tax and we want to do it. And I guarantee you she understands the math doesn't work.
+
+Senator Karen. Yeah, yeah. She always wants to talk to your manager. The wealth tax math does not make sense.
+
+It doesn't work. Yeah, yeah. I mean, essentially moving capital allocation from private sector to the public sector just results in a much worse economy.
+
+It's just by degrees the closer you get to communism the shittier things get. And it's it's you know you know, it's not just that communism had had bread lines.
+
+They also had bad shoes. Yeah. They had wafer cakes. Bad, bad shoes. do the kids here let's just tell the kids today you have to line up for shoes.
+
+They're ugly and they're not your size. And if you're lucky, if you get some. But let's, let's add these two things. You want that.
+
+I'm hell no. What you previously said about the scarcity of the human interaction. Let's say we eliminate the need for human labor time and we find some kind of universal basic income allocation of resources.
+
+If people value the human interaction you're going to have a culture dominated by people her who say, I want attention. I want to create something of cultural value.
+
+So I'm going to attack wrongly someone based on something that makes no sense. I fear that you get ideology and political instability cultural instability.
+
+You know, I don't want to be pessimistic but I think we are wealthy. We do have abundance. And one of the results of that is a lot of angry people who are ideologically motivated as a replacement for purpose. they have no purpose anymore.
+
+So they're I'm going to go online and I'm going to complain all day about wealthy people. Well, ironically, a lot of the people that complain about wealthy people are themselves wealthy people, especially if they grow up in wealthy households.
+
+I think actually it's relatively rare to find someone who actually grew up or who complains about wealth. It's ironic, of course.
+
+I grew up for it. Yeah, yeah. Well, you're .. But I mean, Colmox was an upper middle class income. his dad gave him, he was but trust one kid, basically.
+
+That's where Colmox was. He never really had... He never had to get a real job. His dad just gave him money.
+
+By the way, Colmox's dad was cool. He kept writing these letters to Col saying, you know, telling him he was basically full of shit and was being crazy.
+
+And yeah, but it tends to be basically communism is pushed by better trust fund kids. That's who pushed communism. Everybody in their mom knows who knows me.
+
+I was at Occupy Wall Street. And the organizers were trust fund kids. And I will be nice and say they improperly took from the coffers.
+
+I'll be careful on how I describe what they did. And they said, because I'm right, you know they said, well, I'm more effective this way if I take these resources instead of just giving them to the people.
+
+And it resulted in people who were sleeping in tents were in squalor and they had no access to any stuff. And I thought it was a really funny microcosm of communism.
+
+And socialism, the trust fund kids who didn't work thought they were entitled to take everything because they were smarter and better than anyone else. And the people who were actually occupying and sleeping there couldn't get what they needed or they wanted because they didn't control the resources.
+
+I feel there is an element of human nature in that that should we get to the point where AI automates everything that dominates the human mind. Yeah, yeah.
+
+So there's an argument that in the absence of superintelligence and robots were totally screwed. I mean, that line argument would go that you've got population collapse due to low birth rate.
+
+I mean, the United States has been below replacement birth rate since roughly 71. I think it briefly touched above replacement for a split second.
+
+But it's basically domestic population in the U.S. has been declining in terms of babies born domestically has been below replacement for 55 years.
+
+And the same is true in basically any country that achieves a certain level of prosperity. So that it's maybe somewhat counterintuitive to most people that the wealthier a country gets the lower the birth rate.
+
+And this is not just true in modern day. It was true with the ancient Greeks, the Romans Babylonians or every society that you look throughout history in any society that achieved a sustained period of prosperity with no serious external threat experienced a low birth rate.
+
+But why is that? Or what do you think? Yeah, the essentially the the opportunities for hedonism increase basically for having fun.
+
+And if there's no external threat that's why I try to state it carefully. It's you have to have sustained prosperity for a long time several generations and then but and also have no external threat.
+
+So Rome, for example, had very high birth rate during the wars with Carthage. But for several generations after the wars with Carthage they had severe birth rate issues the birth rate dropped dramatically because there was no there was no threat.
+
+But is that a government or cultural? It's something people are as far as I can tell for every civilization. I just mean the people of the country make it a conscious decision hey guys we better have a bunch of babies right now.
+
+It's you can arguably try to make a conscious decision but for most people it's not a conscious decision. It's just the opening lines of idiocracy. I kind of feel again with the singularity the billion humanoid robots population just goes the population the birth rate is going to fizzle out.
+
+I think what is what is Gen Z at 0.7? It's really low. It's insanely low. Yeah, I think they're relatively young still but yeah the birth rate among teenagers is tiny.
+
+So in the old days people would have had kids as teenagers. That would have been normal. You're a fan of Saraswark at all? Yeah.
+
+I love this line. I hear from a lot of these my more liberal lefty friends they say it proves communism works because it's a communist future and I'm it's not they're wrong.
+
+It's a post-liberal post-scarcity future. Post-scarcity yeah. Jean-Luc Picard owned a vineyard. It's not communist, he owned land.
+
+So the issue that I see one of the conundrums is I imagine a future where a human's time is worth it doesn't make sense to pay them for their time. And so you've got a young Gen Z kid who he wants to start a family but he has no means to generate value for property.
+
+So one thing that will always be scarce is land. There's a finite amount of it. We go to Mars. Well actually I would say land is may seem scarce but it won't be if you've got transport if you have advanced transport the I mean America is basically empty.
+
+Yeah. So you can fit all of the humans on earth in this in the city of New York on one floor. But you call eight billion.
+
+But I don't know the exact number but do you know the percentage of America that's farmland that is required for the production of food.
+
+You can greatly improve the productivity of farming. Vertical farming or you can do a lot of stuff. Yeah. But I mean if you just say if you take a flight from Elliott in New York and say your job is to drop a drop a ball on the head of someone along the way and you have to you look out the window and your goal is to try to hit someone on the head with a ball you will fail.
+
+I suppose you will fail. And I mean there are vast stretches of the country that's just no one. Yeah.
+
+But there's a way I describe the problem of overpopulation. It's the centralization of population in one area that is the problem not the amount of people on the planet.
+
+At least in my opinion. And the way I describe it is Both can easily handle 10 times the kind of population. Right.
+
+I agree. Yeah. I hear a lot of people say overall for populated and I'm no you're too densely living in New York City.
+
+Where you can New York is an extremely rare you know I don't know probably a month of a percent of the surface area of Earth is the density of New York.
+
+I agree. I think what happens is people who live there see the extreme density and say we're overpopulated not realizing how empty everything else is.
+
+I mean you literally drive out in New York half an hour and you're in Jersey or whatever and it's farmland and stuff. Right.
+
+So but what we're seeing in Japan all the young people are leaving. Japan's population is contracting at a crazy rate. Oh yeah.
+
+They're they're I mean there are ghost villages throughout Japan with no one in them. They call them Akiya abandoned homes. Yeah.
+
+The young people are all leaving and they're centralizing in Tokyo. Yeah. Because they want to be near each other.
+
+Yeah. And so this is one of the concerns I have. Maybe it's corrected by advanced travel high speed rail or some kind of maybe it's cheaper.
+
+I think one of the problems too with trying to think of the future is I'm envisioning a future based on modern technology. We haven't these solutions will be invented perhaps but right now my thoughts are because we're advancing so quickly in the singularity.
+
+Yeah. We're coming to a point where human labor is I'm just going to be completely straight up.
+
+Rockbot has automated a lot of the jobs at my company. OK. These guys are still here. Indeed.
+
+But this is this has me worried because I'm OK. What do I do when you know I have employees who just sit in a chair looking at Rockbot do the work.
+
+We're not at the point where we have the high speed transport. I guess you know there's a lot of sort of doom and gloom. So let me paint a more optimistic future that and you can just say look there's a certain probability of a great future an OK future and a bad future.
+
+But I think the most likely outcome is universal high income and an age of prosperity beyond what people can even imagine today. But now let's figure out OK sure but what's the what's the path to get there. That's the best path that where you don't feel terrible along the way or not too terrible along the way.
+
+Well so you take something Rockbot or physical humanoid robots and say OK now with Rockbot one person can start a company.
+
+So everyone can start a company provided it's doing digital work. So it's or take to take autonomous vehicles as an example let's say you're an Uber driver. OK.
+
+What would you prefer that you're always driving the car or that you or that you run a fleet and you own a fleet of autonomous vehicles you own 20 vehicles and they're driving for you 24 seven and you're making way more money.
+
+So it's and doesn't have to you behind the wheel. Isn't that much better than being an Uber driver. I'd say much better. I agree.
+
+And we're going to make that happen in Tesla. But so it's cool I think I absolutely agree. I'm so excited for the idea of all cars being autonomous because it means no traffic ever again.
+
+I hate OK. Kind of hyperbolic you know. Well I know I hate the bad news is traffic will get much worse with autonomous vehicles because the pain of driving is one of the things that inhibits people from getting on the road.
+
+So especially in LA high density in LA you have to think about how much psychic trauma are you willing to deal with. if you've got to get if you've got to get from you know I don't know the airport or you know Santa Monica to Pasadena during rush hour.
+
+It's that's some serious psychic trauma you're going to go through three hours later of pain. You'll finally get there. So the thing about why traffic can be worse with autonomous vehicles.
+
+The reason is because which did you take away the pain. So if you can just sit in the cyber cab you know we've got a great screen and you can watch movies play video games do productivity stuff. Go to you can take a nap.
+
+Yeah and wake up at your destination. Now you've taken away the pain of driving which means that means there's going to be a lot more driving now at the risk of you know selling both the you know the disease and the cure which just seems to be actually you know unironically that is happening with super intelligence which super intelligence can crack all of these you know these software systems which in turn can only be fixed with super intelligence right.
+
+It's 20 second if the car is a battery situation you smelled a Delta you know if the car communicates with each other. It's hey I've got an idea. Let's make a disease and the vaccine.
+
+I check what so but if the cars can all talk to each other if they can all communicate yeah can't they stop and start simultaneously. Down the road when everything's autonomous things will move fast but you have even intermediate period which is kind of when you had cars and horses and it's sure if there's even if there's only six horses on the highway you know it's slowly okay we're we're moving at horse speed here.
+
+But I mean once every car is autonomous and communicates with each other. It will go very fast I agree but there's an intermediate period of many years probably a decade or more before where you've got a lot of still have a lot of manually driven cars on the road and during that period of time unfortunately traffic will get much worse because you take away the pain of driving.
+
+Now I do have a solution to that which is tunnels the Warren company. You've thought ahead. Yes I really have thought I mean I've thought I have yes I've thought ahead for a long time.
+
+Yeah so yeah. Oh I always tell my friends when you look at the companies that you're building it's very clear there's a five-year plan behind all of it and people my buddy is why did he answer the tunnels and I was have you not considered it you know these things all connect to each other.
+
+Autonomous costs take away the pain of driving which will massively.
+
+Increase traffic and everything will be gridlocked. But if you do tunnels you can now go 3D with the roads. So the fundamental problem the reason you have traffic in the first place is that you've got you know skyscrapers apartment buildings and office buildings that are 3D you can have a you know 100 story office building or 50 story apartment building and you've got a road that is one story and everyone wants to go in and out of those buildings at the same time.
+
+This is designed to have traffic. How would you check you can't have a 3D you know work in a living situation and a you know a 2D road system but with tunnels you can go 3D. So you cannot do as many levels of tunnel as you want.
+
+So if you do you know in theory 20 30 levels deep until the traffic is gone and then just a light system directs you to which you know you're gonna well so let's say every car is autonomous. the key to the tunnels is think of them in 3D and you can arbitrarily relieve any amount of traffic if you go 3D.
+
+Let's say we get to the point in the future where every car is autonomous. Do you imagine there's going to be a million fleets of cars of an average size where John Smith owns 20 cars that are currently on the road. Things that.
+
+So every car will be owned in some capacity by. Well yeah so I guess I should finish the story of what is the path to super intelligence automation that is a fairly happy path maybe potentially a very happy path. And that's why I'm saying the if you have things Rockbot or Optimus Robots it means that you know anyone can be CEO of a company and have a large number of bots and they don't need a lot of capital to do so.
+
+And then with autonomous cars you can manage instead of being an Uber driver and having to manage a fleet of cars you can now own a fleet of cars and 20 cars can be worked for you. You're doing much better financially and your time is free.
+
+Where does the average person get the buying power to buy from you? Just rent them. Rent? Just lease them.
+
+But I mean let's. So as long as the revenue you make from leasing is greater than you know the lease cost you don't need capital. So here's the challenge right now in the media space.
+
+All creative platforms are being flooded by good AI content. Yes. Not slop. I can't compete with it.
+
+Yes. Yeah. Slopcore is anything but Slopcore. It's amazing.
+
+The music videos are incredible. Indeed. Have you seen White Pill? I think so.
+
+Is that the woman? Yeah. Yeah. Of course.
+
+It's Red Pill, Blue Pill. I'm the White Pill. And it's actually does White Pill you watch the video and wow this is great. Well so here's where we're a media company.
+
+Yeah. And I'm look here's how YouTube works. It's a there's a recommendation algorithm. And this is true for X as well.
+
+I produce I think I record more than any other person in the space. I do between six and seven hours a day which I think the previous. It's a lot of recording. Yeah.
+
+I do find enough material. I can talk just. It's just events and stuff or. I'm always reading everything.
+
+And then you know with Tim Cass' IRL it's a conversation between a group of people. So it's easy to. Okay. But so.
+
+You just talk about the days of events or something or whatever. Yeah. You would pull up the days of news. So here's the story of how I got started and succeeded.
+
+I'm not the smartest guy in the room. I'm not. Sometimes it might be. It's true.
+
+But there's podcasts is way bigger than me. They do a lot less work. Okay. I started producing about five to six. 20 to 30 minute videos every day.
+
+Okay. So what happens is at the time in 2018 there's a woman and she produces one per week. YouTube then says let's show her one video to as many people as possible. Then I add six every day.
+
+So now there's 36 of me to one of her which means more often than not people are clicking me whether they whether they me more or not. Which then trains YouTube to start showing me to them more often. Well I'm not sure that if somebody put actual junk six hours of junk on a day.
+
+I don't think it's going to get a lot of views. But it's not junk. You're not putting junk out. But I'm saying I think probably more I think an accurate way to think about it would be that if somebody does one hour a week but it's a banger I think it's going to get a lot of views.
+
+And if you do I don't know 50 hours a week and say 10 of those hours of bangers you're going to get at least 10 times the views. That makes sense. Well so here's what ended up happening.
+
+There were there were when I started putting out 36 videos per week every day no days off. A lot of other people in the space started seeing their viewership decline. They started complaining about it. Conversations started emerging about censorship.
+
+Some of these people I knew personally I said you have to understand if every day I put out six that's six lottery tickets in the algorithm and you have one per week. So what's happening is YouTube is saying this guy this channel gets more clicks show it more often and over a long enough period of time you disappear from the algorithm.
+
+It's happening to us now. Okay. Because there are a lot of people that are putting out 2000 3000. The attention economy is very competitive and AI super intelligence is going to be very good at succeeding in the attention economy.
+
+It's already becoming increasingly difficult for us to compete with two hour historical documentaries that are interesting and good. And you have the natural competition in the space. Yes.
+
+But then you have the fact that it's now literally anybody can edit a mini-documentary using AI. You can just literally upload. I have a suggestion for you that maybe would be a good way to combat AI is sell tickets to a to a to Tom Cass live.
+
+We've done it. We can't make anywhere near as much money to sustain the operation. You if you get also we get half a million. You just make it more entertaining.
+
+Okay. You're right. Yeah. I'm not good enough.
+
+Well, you got us. Have you tried to interact with how much interaction audience interaction do you? It's a quarter of every show with a little bit in between. Okay.
+
+So you're interacting with the audience and it's because I think that's that's I say it's the human interaction and just the human experience is always going to have value and my prediction is it's going to actually have much more value than that than super intelligence.
+
+Even if super intelligent stuff is extremely compelling because people want to see people. I understand. But the issue that I see with it is I call the McDonald's problem. Right.
+
+Are people happy with the quality of the food they get at McDonald's? No. But they will get it anyway. It's cheap.
+
+It's fast. You know what you're going to get? Guys, we should order some McDonald's. I mean, you know what you're getting?
+
+Well, you know, I think they've improved their quality because they competition got tired I could you know McDonald's I think the quality dived and then they got their ass kicked somewhat by you know in and out and much others. And then they put some effort into improving their quality.
+
+I think it's actually gone up in recent years. That is true. There was a big story about how they had to. What do you guys want for dinner?
+
+Shift backwards. honestly. I mean, I love Taco Bell. I know.
+
+You know, it's great. I love Taco Bell. I think Taco Bell's got the best breakfast food of any. Really?
+
+Yeah. I've not had it. It's it's the what's it called? It's where they grill?
+
+Yeah. You get a steak and egg thing. And you grill it and you have the hot sauce. Oh, that stuff is crack, man.
+
+I just stopped eating it. I was making me fat. Oh, dude, me too. Yeah.
+
+Wait, but it's actually really good. It's it's a breakfast crunch wrap. Best fast food. Bro, you're not going to say it's Taco Bell.
+
+I'm just doing Taco Bell ads here. I know. I love it. I should get a, you know, whatever it is.
+
+There are two years. No, but you're right. Just give me some free tacos or something, you know. Everybody in my company knows when.
+
+I know it's Taco Bell's crunch wrap. Everybody in my company knows when my wife is I know it's awesome. I'm telling you.
+
+They know my wife is busy or something because I order Taco Bell for everybody. Yeah. They're oh, you know.
+
+Tim's wife must be running errands or something today because. No, it's on the radar. I agree. But so here's the concern that I have with my company.
+
+I think that people will always choose the junk food option. And I think people overstate the nature of food junk food being John, you know taking Mcdonald's salesman here.
+
+But let's say you have a burger and the burgers got lettuce, tomato onion, sesame seed bun and a beef patty. Oh, man, I'm getting very hungry.
+
+Yeah, leave the mayo out in the sun. The secret sauce. I guess what I mean is. But I mean, it's actually kind of you've got a basically a salad.
+
+You got everything. You got, you know, you've got you know, a lettuce, tomato, onion and, you know, the bun and whatever the meat.
+
+And it's it's actually not that far from a balanced meal, actually. I don't disagree. But I think when it comes to consumption of information people are going to we know that anger gets more shares than any other emotion.
+
+So people, it does. Well, I mean, should we take this in a more angry direction? So if we want to lack for views.
+
+If I sat here yelling at you. It's insufficiently angry. If I said things you're stealing from people and you're exploiting people.
+
+Damn you, Tim. Right. The clips would go viral. They'd be you tell him even though it's not real.
+
+Okay. So this is, you know because I used to work for. rage page.
+
+Absolutely. Yeah. So I was thinking about the marketing executive. This is 10 years ago.
+
+And he explained that the best way to get views is to piss off moms. Because women, women share more than men and anger results in the most amount of shares.
+
+I share a lot of this with my friends. I'm constantly my sort of group chats with my buddies are all memes and stuff we saw on the internet.
+
+Yeah. For a media company, though they said, how do we piss off middle-aged women? Okay.
+
+And so they end up making orange man bed. You know, and they make a bunch of injustice videos. And I think this is a component of why it's there's a group of people oppressing you content.
+
+That's my concern is that. Help, help. I'm being oppressed. I'm not going to. But it is.
+
+Yeah. You're not Monty Python. Of course. Yeah, it's amazing.
+
+I love it. When he explains, distributing swords is no basis for a system of governance. Of pledges.
+
+How are you governed? We're governed by an anarcho-synclosed commune that meets every four weeks except on alternate Saturdays.
+
+And then we meet every two weeks. I was shut up. I don't want to hear it. It's so boring.
+
+And then he taps on the shoulder and says see, is it funny how. He's oppressing me. See the violence inherent in the system.
+
+Yeah. But isn't it funny how old that was and it represents what she'd say? Yeah, yeah, yeah.
+
+At this point, I'm social science think basically some classical aquatic ceremony with women distributing swords might actually be a good form of governance.
+
+To be honest. Yeah. Well, I mean, you have a lot of people. Of course.
+
+Ideological split because of the choice of content is to this point where you have people now young Gen Z, saying they want monarchy. Not even young Gen Z.
+
+You've got people on the right who want. Honestly, it's starting to look better all the time. Do you really think so? Let's just say I'm less convinced of that.
+
+I'm still, my bias is still towards democracy. But over time, I'm I don't know. Maybe monarchy is actually underrated. I don't know.
+
+I hear what you're saying. Depends on the monarch, I suppose. Exactly. You get a philosopher king who's wise and fair and everybody's happy.
+
+Yeah. If you had a really super confident king, it'd be awesome. That would be the best system. Yeah.
+
+I'm not a fan of democracy. And I think most people don't know what democracy is when they defend it. Right.
+
+We have a partial democracy. It's not a proper democracy. And I don't think they're pretty far from democracies in Europe. I mean, basically, most modern advanced so-called democracies are, I think, just underrated in illusion.
+
+They're actually bureaucracies, not democracies. I agree. I think that's what we have. Yeah.
+
+Yeah. It's a rule of the bureaucracy as opposed to you know, the federal bureaucracy is massive. And when there's an election, there's a thin veneer of political senators, congressmen, whatever and political pointees.
+
+But the vast federal bureaucracy remains largely unchanged. The deep state, as it were. It's the permanent government. It's just a giant bureaucracy.
+
+Do you, I mean, I was a big fan of Doge. Excellent. Did you feel you succeeded? I think we made some, I think we, yeah, overall we did.
+
+I think net good. Obviously, some people will disagree with that. But our goal was just to go in there and identify areas where there's fraud or waste and stuff spending taxpayer money on that.
+
+That's really, that was just, that was gold. Some of the stuff we did was so obvious and basic. But I think it's probably saving the taxpayer $100 or $200 billion a year. one, I think, again, these things sound so simple.
+
+But for the main payments accounts master there's a computer called PAM. I think it's called, I think it stands for Payment Accounts Master or something that.
+
+There are last we count I think 14 or 15 what I call magic money computers. They just issue money kind of open loop. And the biggest one is PAM.
+
+And when it was issuing payments the congressional appropriation code was optional and the comment code, the explanation field was optional. So there were just vast numbers of payments going through that had no congressional payment code associated with them and no explanation.
+
+Could you imagine being a Northern Virginia bureaucrat getting a couple hundred thousand a year for no reason and then they find out Elon Musk took their money away? Well, there were a lot of people just getting money.
+
+And in fact, if the contract administrator or whoever was responsible for turning the money on if it's a recurring payment if they changed jobs, retired, died or whatever the money would just keep flowing.
+
+It's leaving the tab running. If you leave the house and just leave the tab running. And then other people don't know what it is so they just ignore it.
+
+I don't know how you would turn the money off. this happened to a friend of mine where he built some section 8 housing and they sold it and the government kept sending him money and he's he just tried for a year to get the government to stop sending him money and you're showing me all the emails back and forth.
+
+They don't know how to turn it off. Wow. Now, one of the things we did at Doge was we made the congressional appropriation code and the comment field mandatory.
+
+So now you can't have no appropriation code and no explanation. It doesn't mean that you can actually have the wrong congressional code.
+
+Right. You're going to have it be wrong but it just can't be empty. What about?
+
+That change took a few months but I think that changed alone. My guess is saved $100 or $200 billion a year. Why were they trying to stop you from doing that?
+
+Well, people who are receiving waste and fraud wish to continue receiving it and they get very upset if you stop sending them free money and they don't then go on TV and say hey, I was committing fraud and doing something or doing something completely wasteful that in no way benefited the taxpayer.
+
+They're going to come up with the most the saddest story imaginable. So they'll say well Elon Musk cut off money for food for kids in Africa which they've said many times.
+
+And I'm that is completely false.
+
+Our requirement was simply we wish to be put in touch with the recipients of the funds and to have some information about the end recipients. Now you could send us fake stuff and you just had to send us something at all.
+
+But what we weren't going to do is wire a whole bunch of money to an accounting firm in D.C. That's what's... I mean, it's still largely happening, though, isn't it?
+
+Yes. But we did stop at least some of it. I know, that's why I'm .. I just want to be clear the standard for sending money out was not a high standard.
+
+It was literally, please give us the contact information of the end recipients in Africa or anywhere else so we can call them. That's...
+
+Now, they could have easily just... If they just put a little effort into the fraud they could have easily gotten some Nigerian scammer or whatever to say, yeah, I mean, Africa just pretend you're a starving kid find some skinny kid, and take a picture or type of thing.
+
+That's all it would have taken. Basically, just the amount of effort that would have been required to get the dose to release the money was tiny and easy.
+
+They weren't even willing to do that. Well, the scary thing is that waste fraud and abuse that's being sent out in the US those people that are getting it and don't want it turned off can allocate it towards political causes to stop you from doing it.
+
+Yes, I mean, you have the quality leering center of Minnesota, with no kids and they literally cannot spell learning on the sign on the outside of the building.
+
+It's a perfect irony. It's a fire truck on fire. A leering center spelled wrong. Yeah, this is Truth is Stranger Than Fiction.
+
+Quality leering center. Yes, extra irony. But what was the... Quality leering center, I'm wow.
+
+You know, this is one of the funny things because my concern with AI stuff is that when there's a large portion of people getting free money and there's a large portion of people working there's going to be a lot of anger.
+
+But then I... But it's actually happening now and there's a lot of anger but also not a lot of action direct daily action.
+
+There's political action. There's complaints. But these fraudsters, quality leering... Quality leering center.
+
+Quality leering got exposed. But now we're hearing they've got it in Washington and Ohio and California. It's all over the country.
+
+California is the worst by far. What percentage of our economy do you think is fraudulent government expenditures? Well, if you say waste and fraud waste meaning just money is spent but no good comes of it.
+
+Fraud being not only does no good come of it somebody is enriching themselves. My guess is that's at least one or two trillion. That's 20% or what?
+
+Well, I'm not sure what the... Seven. Seven, yeah, it keeps increasing. Seven deep percent?
+
+It's one trillion will be one, say one seventh yeah, two trillion, three, two, seven. It's what's either wasteful or fraudulent is probably equal to the entire deficit roughly two trillion.
+
+Can we fix it? Oh, no. Maybe that's .. Are you hoping for a different answer?
+
+But I do have a solution. Maybe the solution was get in Starship or one of Mars we're starting over.
+
+All right, let's go. This is why I think basically if we don't have super intelligence and robots my conclusion was at the end of the day at the end of the day, the reality is even if you deleted all of the fraud and waste would you have a sound economy in the future in America or Europe?
+
+The answer is no because the birth rate has been too low. Right. So just with... Senior citizen entitlements, you would go bankrupt even if you eliminated all waste and fraud.
+
+So that means that the only solution to not going bankrupt is super intelligence and robots. Maximizing productivity to match the requirements of an aging population, I guess?
+
+Yeah. And this is a huge problem I have in Japan and Korea and Hong Kong. they're just a little further along but we'll have the same issue here in America.
+
+So the only path basically the only solution to the national debt that doesn't involve total societal collapse and bankruptcy is super intelligence and robots.
+
+So that's maybe, you know I'm not exactly sure if that's a white pull or not but it is literally the only path is super intelligence and robots.
+
+And I think the most likely outcome I really do is universal high income where someone in the future will have more resources than I do. I agree, but I would describe it a different way, right?
+
+So a poor... You said a poor person today has better healthcare than say someone 100 years ago than the oil bills.
+
+Uniquely. we didn't have antibiotics 100 years ago. So I'm you know you could get a cut on your finger and die.
+
+What do you think would happen if you post on an X right now that people in the United States who make $15,000 a year are high income people? the average person is going to be you're insane, they're poor even though their standard of living is way higher.
+
+So I agree the standard of living is going to increase dramatically due to the low cost of labor. But I do think that the psyche of many people... I think there's a lot of people who look at you or anybody successful and they think I deserve what they have.
+
+Yeah, I mean my mind is a storm and it's not always a happy storm. So people should really... I think most people wouldn't want to be me, to be honest.
+
+The stress though, it may seem there's won some part of it but then it's oh also you have a mountain of responsibilities insane stress every day.
+
+I've got, I think, 30 employees and we're pulling in here and I'm no way. how does he do it? It's hard enough and not just you but every CEO who's managing 30,000 plus multiple companies.
+
+I'm I ain't for me, man. You know, I'll complain on the internet for money. Yeah, I honestly think most it's very few people would actually want to be me if they knew what that actually...
+
+But these are people who suffer... For the actual man. Indeed, but these are people who suffer the misconceptions. They see you on TV and they...
+
+I mean these people genuinely think you don't work. Yeah, I work every waking hour pretty much. They, so I think that, you know as you mentioned people who grew up with money they're the ones critical of wealth.
+
+Yes. I think that even when we dramatically increase the standard of living through dramatically reducing the cost of labor they're going to be people who think the grass is always greener.
+
+They're going to have access to food whenever they want, almost free of charge high-speed transport and they're going to see you in a spaceship and say, I deserve that.
+
+Well, actually I think anyone will be able to go on a spaceship in the future. But you're going to have the good spaceship. I mean, you're going to have better things than everybody else even when we get to that point.
+
+Not... No, I think there'll be fewer and fewer... There'll be less and less that I have that anyone else cannot have.
+
+I mean, if you take, say, phones I can't really get a better phone than somebody else. Yeah, yeah. I can't get a better video game than somebody else.
+
+So... I think the... You know, there's lots of things that I can't really do better than anyone else.
+
+Yeah, I see what you're saying. There'll be more and more. I think my vision of true ASI after the... when the Singularia is complete.
+
+I genuinely think that you'll be able to pull up GROC and say, design for me a jetpack and it'll go ffff, and give you the schematic. Yeah, and Optimus will make it.
+
+Yep. And then it'll say, .. Jetpacks are pretty dangerous. I mean, the best-case scenario.
+
+But you're going to say, I want you to design for me. You know, your probability of death is much higher than if you stay on the ground. Your engine breaks in your car.
+
+You stop, your engine breaks in the air and you fall to death. Yeah, probably the death of the jetpack is pretty high. But, you know, my vision is, once we have true ASI, it's at that point well beyond us you can be I need a car that can get 100 miles to the gallon or you're probably not using gas at that point.
+
+Everything is all transportably electric. Yeah, I genuinely think... Here's another thing that scares me. Actually, I want to walk the back.
+
+I'm not scared. I don't believe in the Terminator scenario and I don't think there's going to be the death of humanity due to misalignment because if the artificial intelligence was accurately assessing everything it needs it needs humans.
+
+It needs humans because we're resilient to electromagnetic storms. Yeah, yeah, yeah. You could say, we're a backup.
+
+It would just need us to operate efficiently and orderly. And so I think the scary thing is the transition. Yes. But the future, so I guess...
+
+Well, let's start trying to sketch out a future that's reasonably appealing which is one where somebody can amplify their income greatly by using, rock-bots or using, you know, owning a bunch of autonomous cars managing a fleet of autonomous cars or let's say you're in housing construction and now you can get 20 Optimus robots to help you build houses.
+
+And so instead of having to sort of, you know do with carpentry and plumbing and wiring yourself you're just managing a team of robots. Your income is, 20 times higher than it would have been before.
+
+I think that would be, I'm just trying to sketch out because a lot of times I ask people what's the future you want? if you could wave a magic wand and say you can have any future you want what's the future you want?
+
+And think about it carefully. There's a lot of ideology. Be careful what you wish for. There's a lot of ideology in that question.
+
+I mean, for yourself. I don't mean necessarily for society but what's the future you want for yourself and your friends or that kind of thing?
+
+It's, it's, what's the best future you can imagine? I don't, I mean, obviously there's having access to healthcare without being scared getting sick destroying an office misery.
+
+Right, and robots will be amazing for that. In fact, the only solution. Indeed. And also people need to understand that.
+
+AI access to medical records can find cures for diseases before you come anywhere close to contracting them genetic or tumors or cancer. It's really amazing.
+
+And I was talking to a guy who said they're already doing research on bespoke medication for they take your blood, they run it through the system the training models can see this guy was healthy five years later got cancer and they can find out why.
+
+And so that means moving forward they're going to scan you and say you're on a track six years from now to develop cancer take this pill you're cured because it gives you the appropriate you know, recommendations or whatever.
+
+By the way, there are actually cancers that you can get cured from with a pill today. Oh, yeah. Yeah, yeah.
+
+I think it'll probably be pretty much everything. Have you just have you talked with anybody about molecular construction research?
+
+Well, I mean, if you're talking about say synthetic RNA I think there's a lot of potential for that. I was talking to one researcher who said that true ASI is going to, when we map molecular construction, DNA, RNA, etc.
+
+IV therapies to de-age you the cure for aging and all genetic ailments and just there's questions there about how do you have let's say we stabilize in 10 years at 7 billion people but public superintelligence cures senescence with an IV therapy.
+
+I mean, do we just have an immortal population? Not everyone will choose that. That's true. Yeah, I guess you'd have.
+
+But I mean, if it's is it possible to just cure aging? I mean, the answer is definitely. These are the things.
+
+I do, then I ask people when do you want it cured? How soon? And bear in mind, if there's widespread cure the current power structure stays in place.
+
+Yep.
+
+This is the- Do you it now or it in a year or two? Or three. I don't, I don't, I don't.
+
+What happens, what happens when we cure aging? Yeah. And you could effectively turn someone back to the age of 28 through-.
+
+It's sort of a baby, that'd be pretty funny. If you're just OD on anti-Asian drugs. Well, I mean- He's come back and find your buddies a baby on the floor.
+
+It's damn it. But it's- Damn it, bro, you had too much. Now we're gonna have to give you the antidote and extra-Asia.
+
+Overdosing on the anti-Asia?
+
+It's damn, I took too much of that rejuvenation serum, you know. But there's a political repercussion to- Ten answers that I want, you know. It'd be pretty funny.
+
+We'll have near- It's god damn it, I'm 12 years old. Overdosing in it? We're gonna have, we're-.
+
+He's now you can't buy alcohol or anything or get a bank account. I think actually, I'm gonna answer my own question. This is why we had to go to Mars or beyond.
+
+Because if people are immortal, but they also want to have babies sometimes then population growth is- Yeah, yeah, so then we just go to other star systems and you know, probably have trillions of people.
+
+What's your timeline for Mars colonization?
+
+I think it's, I don't know what to jinx it, but I think SpaceX will probably land a starship on Mars within five or six years. I hope so.
+
+But not with people initially because we need to make sure the landing system works. But for the moon, I mean, I'm hopeful we do uncrewed landings in 2028. And we've got a decent shot of doing crewed landings in 2028 at the end of 2028 on the moon.
+
+And then being able to take a shitload of people to the moon.
+
+I mean, my prediction going back to universal high income I mean it by universal high income maybe that's another statement. Universal epic income.
+
+That sounds better. where anyone can go to the moon on Mars if they want to. I think- Probably, that would be cool.
+
+I think the companies that you have are doing the most important work on the planet at all, period.
+
+Space colonization, I completely agree with you. You make your arguments, I'm make humanity resilient to extinction. Electric cars, universal standard.
+
+I say this with no direction or disrespect but a lot of people say your timelines you give are sometimes you're off, you'll say oh, it's going to be in three years and that doesn't happen.
+
+Well, yeah, my rebuttal to that is that I might be late but I always deliver.
+
+And I've actually been early many times but the press never reports on when I'm early. They only report on when I'm late. Because the negative sells.
+
+The news obviously has a strong negative bias.
+
+Newspapers seem to basically be trying to answer the question what's the worst thing I'd have on Earth today? Yeah, if it blades every day. And Earth's a big place.
+
+There's something terrible that happens somewhere on Earth every day. So you read the newspapers, you'd be man, Earth sucks, but actually it doesn't. Go out and touch some grass.
+
+Indeed. So maybe late, but I always deliver it. And a bunch of times I've been early and way ahead of it and there's no press about that.
+
+I'll talk to a family member, and they're he always says it's going to be a few years. And my response is I don't care. There's somebody working on Starship who just caught a skyscraper multiple times. the largest flying object ever made was just caught with a giant mechanical chopsticks.
+
+Starship, the next generation is the greatest show man has ever made. It's my favorite show. I've watched it probably six times through over and over again.
+
+Every few years I come back. Damn, you know the dialogue. Absolutely, how much I love the show. And there's that scene in the remake with Chris Pine.
+
+I think his name is, where he pulls up to the star base and he sees the gigantic ships. And I'm I love it. We want more of that.
+
+Yeah, yeah, that's cool. So the last thing I'll say as we're kind of winding up is looking at the mass production of content through AI and questioning my own future.
+
+My attitude was I'll just take everything put it in Tesla and SpaceX sit back and let the automation take over. And I don't need to own the fleet of cars myself.
+
+I'll just take a dividend or whatever through the shares and be part owner through whatever. Just sit back and let AI take over and trust that the self-driving cars are going to make money somehow.
+
+Yeah, I think you're not if you put money in SpaceX and Tesla I think the probability of it being worth a lot in the future is very high.
+
+Certainly has been true thus far. I'll tell you something, when you were buying Twitter the Tesla stock price went down. Yeah, yeah.
+
+And I immediately said to, I was sitting in your room and I'm people are selling because of political or cultural nonsense that has nothing to do with the merit of Tesla.
+
+So I immediately bought a bunch. Yeah. I'm that's stupid. I was the dude clearly noticed what he's doing.
+
+Getting mad at him for doing something else is dumb. Yeah, I mean, when it took Tesla public market cap was about one and a half billion. It's now a thousand times higher.
+
+Well, I'm happy with it. Thousands a lot, you know. Yeah, yeah. I'm, you know, is there anything you think we.
+
+It's a pretty good return. It's fantastic. I'm happy. Is there anything you think we should head on or you wanted to say before we wrap up?
+
+I think people should be probably on the side of being optimistic about the future. And they should think about, you know put serious thought into what is the future that you want and maybe the future one that you want for yourself and for everyone and then try to make that future real.
+
+This is why recently I described myself as maximalist. Let's just push as fast as we can to get past the transitory period which is tumultuous and get to that 10 to 15 years where then it's kind of just well, you know, we have whatever we want.
+
+Yeah. Medical treatment, building houses is going to be fast and easy, robots will do it for you the costs will be minimal.
+
+I don't know what that economy looks but, you know, I think capitalism the historical capitalism is over and there's some form of capitalism that will exist, but it's going to be different.
+
+Well, capitalism is just the free market which the free market is just providing goods and services to people that they want at prices they can afford.
+
+That's really, it's not much more complicated than that and that'll still be true of superintelligence. I do think long-term that the currency that will not be dollars will be measured in energy and mass sort of kind of EMC equals MC squared type of thing.
+
+It's just you know, it's just going to be or you could say wattage and tonnage type of thing.
+
+But in terms of a timeframe for let's call it universal epic income is it's not that far into the future.
+
+So between five or at most ten years? sooner than five years? Because of the improvement of AI?
+
+I think we'll be very, very close to I think it's going to exponential growth that the time compression is so quickly the only constraint is physical reality.
+
+The only constraint is how fast can the robots build the facilities to get it to us. So then maybe we're in agreement the robots have to build.
+
+I think that superintelligence in terms of anything digital is obviously advancing extremely fast but anything physical involves atoms shaping atoms is much harder than moving electrons.
+
+And much slower. So you've got to build a lot of robots. You've got to solve a crazy number of 10,000 supply chain issues.
+
+And let SA take over, it'll do it faster. No, it is no hands, you know. I'm saying, I know, I'm just saying the management of distribution.
+
+Yeah, it will certainly be an amplification and if it's using people, you know humans as a meat proxy instead of robots. Yeah.
+
+How about being a good meat proxy? Yeah, we're valuable. That's so agentic. It is pretty crazy.
+
+Someone just gave me a grok bot prompt for writing a newspaper every day. I'm just oh my God my workload is almost so I work 16 hours a day.
+
+It's only going to get better. I know, but it also kind of means I'm looking at obsolescence of myself. Well, I'd say forced amplification of yourself is what's happening objectively.
+
+It's ideology though. If everybody knows already they don't need me to give them the news they need to explain my views.
+
+Well, yeah, your views on the news, you know. Anyone can get the news for free just go to Google News, free every day. Yeah.
+
+But views on the news, that has, you know I think people still value that from you, you know. I've got almost 2.8 million followers. Okay.
+
+We post all of our videos some of them will get hundreds of thousands some will get a couple million. You are, X is I think the second best for us based on viewership and engagement to revenue.
+
+Okay. But it is still lower than YouTube. Yeah, yeah, I think we need to fix that. I was really, when you guys the foreign bot problem of exploiting where they were they would make threads and then I'll just reply to each other and all that crazy stuff.
+
+When that was gone, I was I was hoping if X can rival not even be better than YouTube I can stop worrying about YouTube.
+
+And we can just be this is the platform where the conversation exists if we can just match that level of revenue and then do our own external sales.
+
+Do you feel I mean, you're going to say yes, I imagine we're going to get there. I was super excited when I- I hope so.
+
+We are seeing all time highs I'd say almost every week or every other week we see an all time high in terms of user seconds. Awesome.
+
+And A16C just put out a thing showing that I think almost every other social network or media, whatever, YouTube included, I think. Maybe YouTube went up, I don't know but I think almost every other social network declined in user seconds and we increased.
+
+It's because it's the only space that matters. And I don't mean YouTube and TikTok, whatever. For influencers, if you're a smart person.
+
+Not just a social media influencer but an actual real world influencer, you're on X. It's where the smart people are. So, world leaders are not really making their statements on TikTok.
+
+That'd be cheesy. Right. Isn't it wild how we're at war with a country and their leader is tweeting-.
+
+I'm sorry, not tweeting. Yeah, sometimes. Yeah, yeah, just posting whatever. I'm not sure what the right word is, but just posting.
+
+Yeah, yeah, posting.
+
+I don't know, is it top of mind for you the timeline of when the growth rate of revenue through X for the partner program or the creator program, is there a timeline where we can expect money to be for average people based on views or something?
+
+I don't know how to describe it. I mean, look, I'd love to have people join the company and help solve this problem. Yeah.
+
+But I do think we're making progress with the algorithm and with the creator program. It's often two steps forward, one step back. So it's not constant upward trajectory.
+
+So we do dumb stuff all the time. One thing I think is really important is that we've opened source to our algorithm. So you can at least, you know, you can ask Grog.
+
+Potter or Clodra or whatever, Gemini, to look at the algorithm and say what's bullshit about it, you know. There's pros and cons of that though, right? you know, we do change it a lot.
+
+So it's not staying the same. So when issues are identified, then we try to fix them. I fear a world where influencers just say hey, Grog, what should I post?
+
+And it's this will do well. And they go, okay. And it's not. Grog will actually be quite good.
+
+I mean, Grog is the best at X because it's trained on X. It's the only AI that's allowed to be trained on X. The other ones, you know, aren't allowed to. Is that the, you know what I don't understand?
+
+It's I mean, debating with Grog on X you better bring your A game. Yeah. I mean, Grog is really good with it.
+
+Well, it's the only one that's not. It's people will say, blah, blah. I never said this. And then Grog will look it up.
+
+Actually, you did say this. And the following on this date, on this, you know on, you said it on Reddit and you said it on X and you said it on YouTube.
+
+And then, and this is exactly what it's used. It's just arguing with Grog is hard. Where does open AI and drop it get their data from? I guess they scan the internet.
+
+I mean, you can pay Reddit whatever, $50 or $60 million a year and get their content, which Open AI has done. The worst data set to train off of. Yeah, yeah.
+
+It's also undermined, I think, Reddit's long-term value. Yeah. So, because if all the AI's can train on Reddit why do you need to go Reddit?
+
+X is the best data set. I, so this is what I've been saying for a long time. And you can tell me. Yeah, I think it's, I don't know if it's the best but it's pretty great.
+
+I think YouTube, YouTube, in my opinion YouTube is the best data set. Really? Yeah.
+
+It's the most amount of content. Yeah. But in terms of what's happening in the world in a real time nobody can compete with X.
+
+So my opinion is I always say I don't think you bought Twitter because of free speech issue. I think that played a role.
+
+But I think. I'd say the number one issue, actually. Yeah. Why else would I buy it?
+
+Because of its amazing financial return. The best data set for AI training. That's the best. Literally, I wasn't thinking about that at all.
+
+That's my prediction. I'm because. I hope it turns out, I hope that turns out to be true. Real-time photo, video, and thought on world events from world leaders from the.
+
+I do think it's, it is an ace in our hands. Yeah. I don't, I think Google's got a better hand of aces than we do, to be clear.
+
+I'm trying to just be realistic. I don't touch any other stuff. You know what I mean? I hear that they're Ben.
+
+Nianne's benchmarking really well but I'm I've tried it and it just doesn't land for me. YouTube is a massive, massive asset.
+
+Oh, for sure. It sure has. They've got Gmail. Oh, wow.
+
+Yeah. So. You know, I go to, I'll ask all of the different models, show me how you what works on YouTube and what doesn't.
+
+And Google gave me the stupidest advice imaginable. I heard it was benchmarking really well and it, it effectively told me to be Mr. Beast. And I'm but I do news.
+
+I don't, wait, what? just start going on my channel and giving out money and running contests. And it's Mr. Beast does real well.
+
+And I'm sure, I guess. I go on. Yeah, it's also not your style. And it doesn't understand.
+
+It needs to look up your style and suggest things that are good given that would make sense for you. Yeah.
+
+Grock gives me all news, politics and culture and tells me what leaders are saying. It generally, it looks at my account and understands the things that I'm interested in.
+
+You know. And I'm, Grock's going to I think the upcoming Grock versions are going to be very good.
+
+I suppose if we're just kind of chilling and we have a couple more questions I mean, the only thing I could ask is should we order some McDonald's or something?
+
+Yeah, I would say Taco Bell. Why don't you guys just start yelling at each other for the clickbait?
+
+Ripping mic off. I just can't pretend to be mad about things that are so fake. So it's you know let me ask you this.
+
+If you wanted to, would you be legally or contractually able to just liquidate your shares and all your companies? In theory, I could do that, yeah.
+
+But I mean, people would probably be a little puzzled as to why I'm doing that. And the share prices would tank. It would destroy, functionally it would destroy the value of the shares you're trying to sell.
+
+Yeah. It would cause panic in the market. The market cap would decline massively. If I try to liquidate all my shares there would be nuts.
+
+I mean, people would be oh, he has no faith in the future of the companies. Yeah. That it would cause massive strife if I try to liquidate my stock.
+
+But even for the value of SpaceX if you were going to, if they say we're going to wealth tax you 10% if you had to liquidate 10% of your shares it would cause a cascade failure.
+
+Yeah, it would be bad, certainly.
+
+Yeah, yeah, yeah, yeah, yeah. But yeah. We should just sort of- We're super intelligent.
+
+We'll make this old moot because everyone will have as much stuff as they want. Universal epic income in five to 10 years is my prediction.
+
+Don't you think some people will just gorge themselves, though? It'll be Taco Bell's free. I'll take 50.
+
+I mean, Taco Bell's very affordable. Yeah, people eat too much of it. I mean, I don't know if- You'd have to be a pretty big human to eat three burritos in a row.
+
+Yeah. I mean, those things, they're hefty. I think- You know, it's this share of volume and mass of a Taco Bell burrito is-.
+
+But it doesn't make you feel full. Oh, it's fun. It's wow, this is a hefty thing. I can eat probably 10 tacos.
+
+Taco's sure, but burritos, I mean- I'd to order something. Let's just order Taco Bell. Shall we eat or whatever?
+
+What do you guys- Yeah, sure. What are you guys doing late tonight? Nothing.
+
+Nothing. You're hanging out here? Yeah, sure. All right.
+
+What does Elon do for fun? I mean, aside from riding around those little cyborgs, I think this was awesome. Yeah, you guys can just hang out all night if you want.
+
+Hell yeah. You play poker? No. All right.
+
+No, I mean, the problem is I don't play a game where I have to put it- the time investment I have to put into poker would be very high in order for me not to suck.
+
+Indeed. Indeed. I think, actually, you'd end up being one of the better players in the world if you studied.
+
+Here's Mark, I- It's poker. Yeah, I'm sure I could do well poker. Yeah.
+
+Poker exists as a game because they're- I mean, it would mean, Tesla and SpaceX would do less well because they'd be paying time on poker.
+
+I got a buddy. And he believes the only reason he's not rich is because he doesn't kiss ass and because nepotism and if only he had the money and I'm just none of that's true.
+
+Not true. Right. You know, if you're a young guy and you're working on a project you're doing it because you want to do it.
+
+I think poker exists as a game because there are people of that mentality where they're just sure, I understand you can be good at the game, but it's just luck.
+
+And it's you come and sit down with a studied player who's doing math and probabilities for luck. Nah.
+
+You're going to get roasted. That makes sense. Should we eat, real food? Sure.
+
+I don't know. What do you want to eat? I don't know. Let's go to anything.
+
+Yeah. I don't know what's around here. I try to eat. I can't get anything.
+
+I really do appreciate you sitting down with me. And it's been an absolute pleasure. Yeah, I love what you do. Do you want to shout anything out?
+
+I mean, I kind of feel you don't need to- Not really, it's fine. I don't think we stepped on any nuclear landmines. Yeah, I know.
+
+I mean, does the war angle work? Nuclear landmine. Think of that. All right.
+
+Everybody. One step and it's a mushroom cloud. That's right. You can follow me on X and Instagram at TimCast.
+
+Thanks for watching the show. Make sure you subscribe. We're doing more of these all the time. And we'll be back next week, of course.
+
+And we'll see you all then. Have a good one.
