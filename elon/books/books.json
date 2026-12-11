@@ -1,5 +1,34 @@
 [
   {
+    "key": "ready player one",
+    "id": "ready-player-one",
+    "title": "Ready Player One",
+    "author": "Ernest Cline",
+    "synopsis": "Ernest Cline's 2011 science-fiction novel is set in 2045, when much of humanity escapes a bleak, impoverished world by spending their days inside the OASIS, a vast virtual-reality universe. After its creator dies, he hides an Easter egg in the OASIS and leaves his fortune to whoever finds it, setting off a global hunt.",
+    "verified": {
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL15936512W",
+      "official_title": "Ready Player One",
+      "official_author": "Ernest Cline",
+      "year": 2008,
+      "cover": "https://covers.openlibrary.org/b/id/8737626-M.jpg"
+    },
+    "mentions": [
+      {
+        "episode_id": "JtqP8AufO64",
+        "episode_title": "The Singularity is Here with Elon Musk",
+        "channel": "Tim Pool Show",
+        "date": "2026-12-07",
+        "video_url": "https://www.youtube.com/watch?v=JtqP8AufO64",
+        "t": 1412,
+        "link": "https://www.youtube.com/watch?v=JtqP8AufO64&t=1412s",
+        "kind": "mentions",
+        "elon_said": "Responding to a scenario where people opt out of ordinary life to live in virtual worlds, he says Ready Player One gets one thing wrong: technology advanced enough for those simulated worlds would also end poverty, because there would be amazing abundance everywhere.",
+        "quote": "But the thing that's not realistic about that is if you had such advanced technology, people wouldn't be living in poverty. You'd have amazing abundance everywhere."
+      }
+    ]
+  },
+  {
     "key": "hitchhikers guide to the galaxy",
     "id": "the-hitchhiker-s-guide-to-the-galaxy",
     "title": "The Hitchhiker's Guide to the Galaxy",
