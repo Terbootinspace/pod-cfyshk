@@ -1,0 +1,855 @@
+Okay, we are live. Hello, chat. How's it going? Thanks for joining us.
+
+I think it's been a few weeks, three, four weeks, something that. It has been. Was it a month? I think it might be a few weeks.
+
+It might be a few weeks. But yeah, we got a lot of exciting stuff for y'all. Last stream we did a little, we did a little rock Q&A. But today we're going to talk about a very hot topic.
+
+We're going to talk about some software factories. Yeah, it's definitely a very, very hot and heated debate. What did you call it? I may have contributed to some of this debate.
+
+You called it a weasel word, I believe? I did call it a weasel word. I think maybe in hindsight that was a bit too harsh of a term. But I meant more that factory.
+
+The word software factory I think is very ambiguous. And it's so broad that you can really contort it to mean anything. And I think that creates this, you know, almost this air of mystery where, you know you sort of think ooh, how do I build a factory? do I have to buy it from someone?
+
+And I think a lot of the content that I put out and, you know, in my talks, I also talk about basically you can build one of your own. Right? I mean, you can call a factory if you want. But yeah, I just think that the term is very ambiguous and it could be better.
+
+I agree. And I see in the chat people are asking, what is a software factory? We're going to address that. That's actually the right response.
+
+And that's what we mean when we say it's software factory. It feels this is very kind of esoteric. what is that? I don't know.
+
+I also want to give a shout out to some folks who noticed that I now have a larger laptop. In this chat, I was getting trolled really hard for having a teeny tiny laptop. So, you know, I'm a self-conscious guy. We've got to make sure I had to catch up to Laura.
+
+And also, another thing we talked about in the other chat was chicken rice. Chicken rice, yep. And we had some chicken rice. We had chicken rice for dinner.
+
+This is becoming our pre-stream routine. Pre-stream, yep. So chicken rice, bigger laptops. And now we're going to talk about some software factories.
+
+Yes. Laptop maxing. So I guess we can kick it over. We got a little browser view, Lauren.
+
+Or you got something you wanted? Yeah. Wait, wait. Before we start, I just want to shout out the World Labs team.
+
+So I was there today to, you know, talk to them. And they made me this really cool. If you can see, it's this sweet potato. They 3D printed it.
+
+And it's so cool. It's a Christmas ornament. So big shout out to World Labs. In the chat, can I get that chicken rice recipe?
+
+Shout out Rooster Rice, San Francisco. If you, if you look at my, I don't think we're supposed to be endorsing companies on this but really good chicken rice. If you look at my door dash, it's just chicken rice, chicken rice, chicken rice.
+
+It is good. It is very good. Cool. So we'll kick it over.
+
+I think we got this cued up here. I guess this, before we talk about factories here, I'm talking, or I'm working on a new way to frame how the job of the software engineer is changing slash evolving. Does this resonate?
+
+So I'd love for you to talk through this, Lauren, and tell us a little bit about the idea. I'm still definitely kind of workshopping how to explain this well. And I honestly don't even know if it's a very useful framing, but it makes sense to me in my brain.
+
+But this was somewhat, I guess swirling around in my head for a while now. And it wasn't until literally this morning when, you know, XQC was streaming and he was basically building a Roblox game on stream. And it just got me thinking about what the future of software and games kind of look as models get more and more complex or sorry, more and more capable.
+
+And it occurred to me that, you know, a lot of the work that, you know, people in product engineering, so people who build, you know, UIs and applications that you use as a consumer, I kind of think of it as, you know, with agents, a lot of the work that product engineers used to be able to do are getting, is getting more democratized because now, you know, somebody XQC who has played a lot of video games can bring his ideas to life, right?
+
+In a way that is actually pretty decent quality because it's built on all of Roblox's stuff, right? They have their own language, they have their own libraries and frameworks. And he doesn't really have to worry about performance, right? That's taken care of by the Roblox game engine.
+
+So he just really needs to focus on the content. And yeah, and that sort of actually inspired me to think about our own, you know vocation, our job where the sort of, you know, the people who are focusing on product engineering I think this is not to say a consumer with taste will necessarily be better than a product engineer but it's the playing field is sort of leveling out, I think.
+
+And I wouldn't be surprised, you know, in a year, maybe next year we'll start seeing more and more interesting software that's built by people who've never coded in their lives. And so, you know, for an engineer and you're thinking about your career and, you know how you work with other people on your team.
+
+I feel the point of leverage and the amount of impact you can have really moves towards sort of this framework library and language layers where essentially you are now building a platform for other people, right? So, of course, you have product engineers, but you also have designer as PMs or even non-technical people who don't work in the tech industry and you're empowering them with the ability to build high quality software.
+
+And you do that through building, you know, great frameworks, great libraries great programming languages where you can do that by default. So, you know, as a consumer, I don't really have to care about the technical details as much. I can just really focus on the content that I'm trying to build.
+
+And yeah, this is something I'm still working on. I'm curious, you know, in the chat, if you've seen this picture and it resonates or maybe it's leading to more questions or it's confusing I'd love to see what you'll have to say.
+
+Well, this is actually interesting to me because I feel a lot of engineers are feeling disconnected from the code currently. They feel oh, I don't get to write code anymore and they're working on higher level concepts.
+
+But to me, this graphic almost says you actually need to think lower level. You need to think more at the framework level. How do you think about that difference? thinking lower level.
+
+Yeah, I mean, right, you're talking about designing languages here. I think maybe most people are product engineers that are thinking they're not writing code as much here. Yeah, I think, you know, this goes back to something I mentioned in my AIE talk as well.
+
+Where, you know, I sort of also said there that the job of the engineer and actually Theo says this as well but the job of the engineer has become kind of gardening, right? You're creating the environment so that agents write good code and that, you know, you can actually just have a lot more trust and confidence in the work they're producing.
+
+But the same extent, not just for your own agents, but for other people, right? so on the GROCKBOT team, for example our code base is very, we built a framework for GROCKBOT, right? We call it DUNE.
+
+The framework itself isn't that interesting but it encodes a lot of our engineering taste, right, into the framework so that even, you know, a designer, PM, who's not really coded much but they, you know, they have a vision of what they're trying to build they can just go off with high confidence and just build a production quality feature end to end and ship it and not worry that they're going to cause an outage or have a, you know, crappy feature.
+
+And that's also why I think, you know, if you're even if you're not building your own stuff, right and you work on a team and by moving upwards, right if by defining your own, building and defining your own tools for other people to use, you just have so much more leverage and, yeah, control over the resulting code quality.
+
+I fully agree. And I'll say, being on the other side of that being a consumer quote-unquote for a lot of these products that are built by other people whether I'm jumping into a code base or trying to work on, you know, a new project it's very refreshing when there's a great developer experience when agents just feel they understand these things.
+
+And so I think to your point, there is a lot of leverage there especially on teams. And also, I'll say that the sentiment you made originally really echoed with me where it just feels you can kind of jump into anything even if you've never written a language before if you've never worked with a specific technology and build with it.
+
+And that's really exciting, it's also really fun. And so it'll be interesting to see what that means when quote-unquote anybody can build some of these tools. Yeah, and I think you know the same goes for, you know because I wrote in my, in this diagram.
+
+I said consumer with taste and product engineer is sort of merging. Well, you can also think of it as, you know a software engineer can sort of very easily move up or down on the stack, depending on how you see this because agents just make it so much simpler.
+
+If you have taste, right? If you have, you know, you, as a software engineer maybe you've never built a programming language of your own, but you've used many languages you have some tastes, right?
+
+For what you think it makes for a good language. Nothing is stopping you from just going off and kicking off a prompt and, you know go and design your own language and, you know all the frontier models can churn it out. they're so good at coding that you you know, if you have good taste you can very rapidly, I think learn how to move up or down or I guess move down the stack, right?
+
+Building your own frameworks building your own libraries building your own programming language. Not to mention it's also very fun because, you know, it's you get to really decide, right what keywords, what syntax, you know what semantics does your language have or your framework, right?
+
+I think there's some very important things here which are meta patterns. And I'll also say that this is to me, this is the biggest white pill on AI, right?
+
+Is that a lot of people are oh, you know, I'm a new grad I'm getting into the job market. I feel it's harder for me.
+
+While that may be true while you know certain things have changed, I will say. You can also learn so much faster now.
+
+And you just said you can move up and down this ladder so much more rapidly because knowledge is essentially the latency to knowledge is practically zero. if you want to know something you can know it at any point, right?
+
+Because of how all of them work. So if you're I'm really this is now, this is the second thing you just said. You think it's fun, right?
+
+Yeah. And I think that defines your in many ways, defines your success because if you think something is fun you are going to invest time in it and just do it out of intrinsic motivation.
+
+And so if you're hey, I want to learn about how, I don't know, TypeScript, Python any of these things work and then have the taste to understand what it means to build a language you can 100, anybody can do that practically, you know?
+
+Yeah, I totally agree. I think, you know AI has really just leveled the playing field for almost any domain because much how, you know, with YouTube, right?
+
+That's sort of, you know, in the past you could just learn, you can learn anything, right? how do you tie a tie? How do you do this? how do you wrap a gift?
+
+You can just watch a video on YouTube. And in the same way now, you know it's with agents, right? They're not just great at producing stuff but they can also teach you things, right?
+
+So I think there's very much this idea to have as well, you know, as an engineer or anybody who is interested in tech, right? You don't have to feel helpless anymore because the agent is there.
+
+You can very patiently explain any concept to you in any way you want. You know, you can tell it to explain it to you your five. You can tell it to explain it to you by drawing a comic book.
+
+You can, however your brain, you know, processes and learns new things you can tell an agent to just do that and teach you how does a compiler work?
+
+How does React work under the hood? And that might give you some insight into oh, you know, I never realized that's how React works.
+
+And as you demystify some of these concepts for yourself, you realize that, you know, it's not it's not people who work on React or a library or a programming language they're not you know, programming gods.
+
+I mean, yeah, they were, right? some of them were actually legitimately just really cracked at programming. But, you know, a lot of it these are concepts you can learn as well.
+
+Right? And there's a tweet somewhere that someone said about you know, I can't really call what it said but there was something around the lines of you know, it's not that you, for example the example is mathematics.
+
+It's not that you're bad at mathematics it's that you lack the prerequisites. And, .. I that.
+
+Yeah, and so the agents really help you learn all of those things that maybe you never paid attention to in class or whatever, you know, maybe you never did computer science.
+
+You did something else. You can, you know, teach yourself a bunch of things, right? And I think going back to what I was saying earlier as well there's this element of taste, right?
+
+That I think is very useful. taste in what a programming language should look taste in a framework or even just taste as a product engineer.
+
+Yeah. taste is becoming more and more of a differentiator. Taste, and I would even want to say your mastery of vocabulary.
+
+Yes. I made this tweet as well, right? you're sort of limited by you know, in what you can prompt by what you can imagine.
+
+Yeah. Right? And if I've never, for example built a framework before.
+
+I don't know all the terms I don't know all the names I don't know how to really describe what it is that I want.
+
+And so that puts you at a disadvantage to someone who does or who can actually very clearly describe the vision. but again, you know agents can teach you that, right?
+
+Yeah. I mean, there's a lot of a lot of stuff you're talking about. And it's actually interesting because I think it's converging not just for software engineering.
+
+We'll get, we'll start talking about software factories soon I promise you all. But this actually applies to learning and getting good at quite literally anything.
+
+Software engineering is a skill much anything else, right? But if you wanted to build a business if you wanted to, you know learn a new skill if you wanted to.
+
+I don't know, start going to the gym. you just take what people already know and you can query agents to understand shared knowledge build a vocabulary understand what the goal is and then pursue that goal through first principles.
+
+You know, I used to I love doing front-end stuff. I love the way I love doing design work much to the chagrin of our actual designers who are Matt stop designing things.
+
+But, you know if you understand what border radius is agents probably can understand that a little bit better if you're oh, you know.
+
+I want a border radius that reminds me of Apple design guidelines, right? That is you're using shared experience to communicate, essentially with an agent, right?
+
+Have you learned some of these terms before you start? Because you've been doing a lot of work with video editing.
+
+Yeah. And I'm, you know there's a bunch of terminology there sorry that helps you describe your vision.
+
+Exactly, right? you know describing cuts you know that's a very common one.
+
+I want to jump cut here. Right. You know there are a bunch of different cut terms using storyboards.
+
+Again it's as you go through it you start to oh, hey, you know what is this thing called where this layout where I have this layout?
+
+And if you're curious you can just ask an agent and it's going to read that back to you. And then you pick up on the terms and it allows you to iterate iterate quickly.
+
+Lauren I'm hearing that you're you're a little soft. Maybe you might adjust the mic to keep it a little bit closer.
+
+Sorry about that. Thanks. Thanks for the feedback chat. Yeah.
+
+I do want to shout out someone in chat Chris for saying that taste is making no mistakes. And I think the thing I'll add to this.
+
+I think actually maybe another interesting way to look at it is I think building taste is making a lot of mistakes right?
+
+And for me at least if I'm learning a new skill I think that making a lots of mistakes actually is a really helpful way to learn.
+
+Because as you make those mistakes you learn a little bit more about what you want, right? Whatever it is. you know for example, for yourself making videos as you produce more and more you start to build your own you know, design style.
+
+Yeah. your own preferences for what you think is a high quality video.
+
+And it's I think for me you know I'm very.
+
+I learn best by practicing and producing things. So you know build.
+
+I think I said this as well on on X but.
+
+I think if you want to learn anything you should build it a thousand times. Agreed. Because that process of doing so will help you build up a lot of taste a lot of judgment for what constitutes quality in that domain.
+
+Yeah. I mean, again these are principles that apply not just to software engineering but getting good at anything.
+
+And I think it's similar to what you said of oh, you look at these people that you look up to maybe core contributors to react back in the day pre-AI.
+
+And you're wow how did they get there? They probably never make any mistakes.
+
+So they're on some different level. And the truth is everybody's made mistakes and everybody started out somewhere.
+
+And I make a lot of videos. My first videos were really bad and now I just try to make the videos less bad and eventually they get to a place where you're pretty pretty proud of them.
+
+But that takes years and it takes years of trying reflecting on what didn't work thinking about why it didn't work and then thinking how do I make this thing 1% better?
+
+And if you do that intentionally as an engineer right that'll get you somewhere.
+
+If you do that as a video creator it'll get you somewhere. what is going on in the chat.
+
+Laura Knight? You're laughing at me when I'm talking about Taze. Oh, just we're just just replying to some people in the chat.
+
+Thanks everyone for in our chat as well for, you know being engaging and interacting.
+
+And hopefully you're having a great Wednesday evening. Yeah. Happy Wednesday.
+
+We're here. We're talking about software fact. Do you want to start talking about software fact?
+
+The title of this chat. Okay. Okay. We should talk about it.
+
+Okay. I think maybe maybe we can start by you know.
+
+I think we shouldn't even talk about the definition of a software factory yet. I think maybe it's more why you know why is the concept of a factory so appealing to people?
+
+And I guess maybe we do need to define it. I think for some people right this idea of the software factory is it almost comes from this desire to.
+
+How do I say obviously it's all about automation right? Because the term factory implies that there is something that is happening without a human involved where it's just you know maybe the human designs how the factory works and then from there on you know the factory just operates and you don't have to pay as much attention to it.
+
+I think the the problem with that framing is that some people see this as you know.
+
+I think incorrectly as sort of this silver bullet you know oh if only I had a software factory or I built a software factory then I don't need to even prompt my agents and I can just go you know sip some sip a cocktail on the beach, right?
+
+But I don't think that's really true because you know it comes back to the whole taste thing right? ultimately humans are the ones who have taste, right?
+
+And as long as you're producing software for other humans I do feel that there is an element of human taste where you know we just get how other people think, right?
+
+And we have our own convictions and vision for how we want you know to bring our vision to life versus if you just told the agent just build whatever you want it's not going to be good.
+
+Yeah. Or even if it's good you know maybe it's not practical.
+
+Okay, so we're going to get tactical here. What I want to do is we'll talk about your post which I think sparked a lot of controversy.
+
+But before can we define clearly in our even if it's in if it's in say it's a flawed word what is a software factory?
+
+And why should people care about it? Can you can you move this for me?
+
+We can you're saying we have something. We have we have something.
+
+This is our super high tech set up here. Shout out Teal Drawf.
+
+Yeah. I love Teal Drawf. Shout out. Shout out, Steve.
+
+So we have our little don't automate a bad loop screenshot here. Yeah.
+
+Or maybe you could walk us. I think you need to move us out of the way for a minute because we're blocking the loop the diagram.
+
+I can actually hide us. Yeah, just hide us for a minute. There you go.
+
+There, so. Yeah. So really for me a factory the reason I also don't really the term is because it just makes it sound fancier than it really is.
+
+And so, okay maybe I'll start from the first loop on the left right?
+
+The the low trust thing. Let me get my little handy pointer in there.
+
+So we're you know, right now we're talking about this. I'll just put it in red.
+
+So this red arrow I'm pointing at is kind of I think where a lot of people kind of get stuck where you know your agent writes code that is not good.
+
+And then perhaps you as the human needs to verify it by you know maybe you have to run the application you have to click around you have to essentially review the work yourself right?
+
+Maybe it's code review maybe it's clicking around or whatever. And then after you find any issues with the implementation or where the goal was met then you just prompt your agent again and then it goes up and writes more code that is not great and it doesn't actually solve the problem that you want.
+
+So in my talk you know I talk about why you know as software engineers you should really be thinking about how to before you even start thinking about the factory right?
+
+Because a factory is really about automation. And if you for example try to automate this loop right?
+
+Where your agent is not writing good quality code and you are a bottleneck then how would you even do that?
+
+Right? if you just automated the writing code part well all you've done is you've created a new problem problem for yourself but you now have to review a thousand pull requests that are all crap right?
+
+And not just that but you've wasted a bunch of tokens that you know humans have to go off and review and make sure it's actually good.
+
+So a lot of my advice is really not even about I think some people can against the concept.
+
+I'm against the term. And a lot of my content actually is trying to help you to get to the I loop.
+
+Where, you know I can bring up my maybe you can find it for me while I bust the the the you know if you've seen this this where I sort of how you can actually go from low trust to high interest environment you.
+
+We focus on pushing up the you know the checks right into things that are more deterministic.
+
+So obviously things that your code base is deterministic because you know if you refactor an.
+
+API that is has a lot of foot guns then you've basically solved that problem right?
+
+It's something you no you no longer have to catch in code review. And you know you can make use of static analysis tools as well linters compilers.
+
+CI and tests to find these issues for you as well automatically.
+
+So doing this is so much more token efficient right?
+
+Because your code is checking it for you right? you know for example you imagine for a moment that you could write a lint rule for video editing because every time you correct your agent right?
+
+It's the same mental model of you know I don't want you to add a lot of text to my videos because I will not tell right?
+
+And if you're if you're somehow able to add a lint rule then that's one less thing you got to worry about right?
+
+You don't have to touch it anymore. And it's the same principle for code, right?
+
+You know if I if I look at bugs or performance regressions or just anti-patterned by you know if I look.
+
+Pros which is rules and skills and human review are the most expensive parts of an agent loop.
+
+So you want to move right? And then can we move this way?
+
+You can still lean it if you want. Yeah. And so if you invest in nothing that then you can get to this point and actually that that for example.
+
+But yeah if you get to the point where your agent is now writing good code right?
+
+And your agent has ability to work right? Whether it's formally or at runtime it then you see, the issues found is something that you don't have to do right?
+
+The agent can do it for itself. And when you get to this point then you can really start thinking about automation, right?
+
+Because again you don't want to just automate a loop that produces slot.
+
+And if you think about a real factory it's the same concept right?
+
+If you have a factory and it produces the lowest quality slot t-shirts ever with you know it's just not comfortable to wear it's falling apart.
+
+Why would you want to automate that, right? So you want to have really high quality t-shirts that you're producing.
+
+And so you work on that first before you even think about throughput you think about quality.
+
+And once you have that then you start thinking about, okay, now I can actually automate the good loop right?
+
+And that is what people call the factory. But I think it's also you know factories are almost too again it's too vague right?
+
+What exactly does it mean? So I prefer to just call it for what it is which is an automation.
+
+And specifically you know for example if you use GrockBot or GrockBuild for Milena and this cursor we have these things called triggers or routines right?
+
+So GrockBot you can very easily create a routine I don't know every time I get an email or every time someone posts on Slack or I can even do a cron routine a schedule every day.
+
+This is where I wanted to get. This is the good stuff. So this is a hot take.
+
+A factory is just an automation, right? Yes. Exactly.
+
+And I've been thinking about it as feedback loops right? hey you just want to you know.
+
+Lawrence I think there's a lot of loops on the diagrams we've been trying but it's just kind of you want to be able to take context and continuously pipe that into an agent on some potentially event.
+
+And that's why you're talking about these routines which could be cron-based or an example.
+
+I was building an iOS app. And it turns out you can hook into crash events on iOS.
+
+And because we have in GrockBuild webhooks when my iOS crashes my iOS app crashes.
+
+I'm going to take the logs and pipe it into my agent which then has debugging skills for that app.
+
+And then you get this nice little feedback loop of oh, well theoretically now these crashes will then repair themselves.
+
+Now that is predicated on a high trust high trust system.
+
+Because if it's a multi-tasking system the bugs don't get fixed right?
+
+If we go back to our browser here you know if I have a webhook that's feeding context into my agent my agent's bad the agent's writing here a slop code and nothing's getting better.
+
+But if I have agent that are writing good code and that code is built on some of these principles the pyramid that you shared with us it verifies it.
+
+And then you have a positive feedback loop whereby your software just gets better and better theoretically.
+
+Exactly. Is that a factory? Yeah that's literally it.
+
+If you want a factory you can just download Grockwa and just say every time.
+
+I get an email go off and spawn a cloud agent which we have in.
+
+Grockwa and just fix it fix the bug that the user reported.
+
+And you know depending again on what I call the inner loop of the agent's actually writing code and verifying its work you may or may not want to go too overboard with something automating too much.
+
+I think at the end of the day it just comes back to trust. If you are in a position where you can actually one-shot things you've done enough investment into your code base your rules your skills your system that every project that you do is very low touch.
+
+You can just kind of prompt it a little bit and just walk away and the agent can merge its pull request.
+
+Then that's a signal to you, right that, okay, my loop is actually really high quality and it's high trust because I don't have to babysit the whole thing.
+
+Right? And only at that point should you start to bring in these triggers and, you know to do that because it's just it just makes sense, right? you know when you think about a real factory.
+
+I keep going back to the real factory example. If my factory is producing really low quality T-shirts.
+
+I do not want to figure out throughput. That's not the problem right now. Figure out quality first.
+
+Yeah. I mean, I to sometimes tie these back to human examples of what does it mean to build a team?
+
+And effectively all you're doing is building a really efficient team that has you know if I was building a team of humans and there was no team guide to how things worked or there were no documentation your team would operate in a pretty haphazard and inconsistent way.
+
+But if you can tighten that loop and get consistent outputs everything's better.
+
+And I actually think one thing I really love that you keep, you know it's kind of you always say you're not a victim of slop, right? you can do something about it.
+
+And that goes back to a very classic principle which is just no broken windows.
+
+You know, if you have something that doesn't work or you're getting inconsistent outputs don't patch, fix it. think about what a durable solution looks.
+
+And often that's skills verification everything that you're talking about right?
+
+Yeah. And then in my tweet you know, the sort of the spicy one behind this loop thing if you move it away.
+
+I sort of talk about this as well, right? where I say you know, here's a big non-exhaustive list of things that I extracted from my talk.
+
+And I think there's also an element here for why I don't the factory term. Because again, you know it just sounds something that you have to buy from someone.
+
+And, you know I mean okay, first of all wait, wait.
+
+Not of course, but I mean first of all let me say that I do not you know, I'm not trying to dunk on people who are selling a factory product but I mean that you don't you don't have to.
+
+You know what I mean? I think engineers we're naturally curious. We want to know how things work.
+
+And again by demystifying what this term means I hope to you know start more conversations around the actual useful techniques, right?
+
+That you would need to have as a prerequisite to a factory anyway. Well, yeah.
+
+And I love that, right? Because a lot of people are this is a big intimidating thing. I don't even know where to get started.
+
+Again, it's you go in GROC build and you set up a web hook trigger or you go in GROC bot and you set up a routine that fires off a cloud agent.
+
+And it's okay, you kind of have a software factory, right? Yeah, exactly.
+
+And yeah it's once you have all of this stuff right? you have you know if you scroll down a bit type systems you got the static analysis stuff you got you know a bunch of testing whether it's model based testing or you know there's so many on here snapshot testing mutation testing architecture.
+
+Well, you know one thing I is that some of this might be intimidating to some folks who have never heard of these things before.
+
+Right. What is fuzzing, right? Fuzzing is just using your application, right?
+
+Yeah, kind of. And so a very maybe a very minimalist way of doing this or very beginner way of doing this is okay.
+
+GROC build you know you make it your agent or you make your application so that it can or if it's a web app the build can test it with computer use you know you have this feedback loop hey, build click the buttons and make sure they work right?
+
+Yeah we do this all the time. you know before we do a client release for GROC we will our our bots our GROC bot will spawn a project a GROC build project which is an orchestrator of agents and that will go out and actually fuzz the build.
+
+So it will it will you know boot it up on its own virtual machine the production build the actual build that will go out to production and it will just start clicking around and testing and you know all the new features we're building it will actually check and see does it you know does it actually work?
+
+Is there anything that causes a crash? And only when it passes those fuzz tests do we actually roll the the build out.
+
+But yeah I think even if you might find some of these terms kind of intimidating right? you know what we were saying earlier the beauty of agents is you can teach yourself anything.
+
+You can literally just copy paste or tell your bot to link give your bot a link to my post and just say hey explain all of this to me.
+
+I'm five. You can you can learn about what this means.
+
+You have the pro skill and you know it's not magic. It's really just software engineering and a lot of these tools just help you build confidence, right? your agents can do the right thing by default, right? and this is sort of a replace.
+
+These are deterministic checks that replace you manually reviewing stuff, right?
+
+Because you know if in a factory you don't want to you don't want to just ship stuff that you don't actually trust to be good.
+
+Yeah. And so how do you actually trust that it's good?
+
+Well, all of these techniques and with higher velocity there's more code and more PRs.
+
+And so you can rely on I love the idea of relying on inputs outputs, right?
+
+What is the state? How do we you know this is why I just love some of this stuff because it's well, you know when you say hey, you know you can be more ambitious with your prompts go out and make this thing a hundred times faster.
+
+Some people that might be Lauren, that's crazy. However, right if you're okay.
+
+I want you to reduce the latency by a factor of 10 and an agent can measure a start and an end and then have a goal to work towards.
+
+It's going to be much more effective and give you something concrete.
+
+And if I see if an agent comes back to me and says hey, you know the database latency was 100 milliseconds and now it's 10 milliseconds and these are the things.
+
+I did I can kind of validate the same way I would validate if.
+
+I had an engineer that came to me and was I reduced the database latency and I don't have to ask them about how the code works.
+
+Exactly. I think the other beauty of some of this stuff as well is it can actually test to a much greater degree than you can because even fuzzing right the idea of you an agent fuzzer right is it means that the agent is actually literally using the app a human would.
+
+But it also means that it because it's actually not going to be able to exhaustively test every single edge case.
+
+So that's where something property-based tests come to play right where you can actually define these tests that essentially you know a function or some program or take some input right and you want to assert that the output of even with any kind of input always makes sense.
+
+So in the in the coding context it's you know as a simple example you have a function that takes a string and it returns a string and you want to make sure that no matter what kind of string it is it always returns something which is a string and it doesn't throw an error or, you know doesn't crash or infinite loop.
+
+All right. And so property-based tests allow you to write code that or tests that and it will essentially run through thousands or even millions of different kind of strings, right and just essentially kind of give you a ton of confidence that you have this function will always return the string.
+
+And then when you apply it to something UI property reassessing and to shout out to your friends that.
+
+I always cannot pronounce their name antithesis. They have this really cool livery called Bombadil.
+
+B-O-M-B-A-D-I-L Shout out to Oscar who works on that. It's a really cool livery because it does let you do UI property-based assing where you are you can write a test where the this isn't an agent actually it's the test has its own runner and it will randomly it will type lots of random characters really fast it will click it will try out every single keyboard shortcut and give you a ton of confidence handled all the different education and so it's way more effective than you or even your agent buzzing the app for you because it can again exhaustively find all of these different education and then you can go and fix it.
+
+It's you know making the argument for open source you know given enough eyes all bugs are shallow.
+
+I don't know if you ever heard that one no I haven't heard that I that one I've been thinking given enough tokens all bugs are shallow you know because if you can if you can use no this is also just being clever and understanding software engineering but if you can use these tools with tokens in an effective way you can create areas where you are so confident you're more confident than having human testers going through your software yeah I agree so.
+
+I think that's that's super interesting actually hold on I do want to bring up my pyramid again.
+
+I'm gonna look up who who the author of this quote was so that I'm properly attributing can you put the browser back or do you need it yeah we'll pop the browser back on and it's Eric S. Raymond shout out Eric S. Raymond.
+
+Oh Eric S. Raymond wait he's legendary he's blowing up right now also for some other reasons but yes absolutely legendary legendary programmer quote attributed to him given enough eyes all bugs are shallow yeah oh wait why is it let me let me we're debugging oh you know why because it's the box is below isn't it.
+
+I can't see the box in here okay we'll just there we go there we go we have our super high tech our super high tech setup sharing setup yeah so this is the actual potato pyramid the v2 the updated one and the other thing the reason I wanted to bring it out was actually this part if you can see my cursor yes we can draw it's a little small but yeah there we go let me do that that's what I'm pointing at so yeah this is the part that people I think maybe forget right as you start thinking about building your own factory is.
+
+I think for most people their idea of the factory is I gotta build all these skills or I gotta run some evals and rules and whatnot but the thing that nobody tells you is that this is hella expensive alright because let me just describe how expensive it is to actually do this so first of all obviously if you have an agents.md that consumes tokens right because the way the harness works when you start a conversation the harness will actually inject some tokens on your behalf and so maybe it's your agents.md it will tell it to read the agents.md first or if you have a bunch of skills all of the descriptions of the skill get concatenated into a single big string and then gets that gets injected into the harness or the system prompt and so what that means is if you have a thousand skills that's maybe the harness will cut it off at some point but you know every conversation is now paying this token cost of reading everything all the descriptions go in so you start your conversation and you're why am I already at 10% context window use that's why because you have so many useless rules and skills that you don't even check that they're just wasting all your tokens that's something that nobody tells you about but it absolutely burns just a ton of tokens and not just for you but everyone working in your code base is just wasting tokens so the reason.
+
+I drew the pyramid again this way is because I want you to save money you see by moving things up that can be checked and enforced mechanically into your code base into static analysis that doesn't require tokens that's something that's done by your code base at CI time it's just automatically checked for you so for that reason alone moving more stuff out of this pros layer will already save you a bunch of tokens and what an example for me maybe I want to give something concrete here say there's an agent maybe it's.
+
+I'm having an agent design something and I find that right in order to get it to design consistently.
+
+I have to write a skill but then I find that I'm doing that really often maybe I move that into some sort of tool or some sort of script or some sort of code that can help me do that over and over again.
+
+I know that's not verification but it's moving things out of pros and into deterministic methods that agents can use to.
+
+I guess maybe in the verification sense prove that something works but in my sense.
+
+I'm talking about creating something consistently I mean the same applies if you have a script that allows that thing whatever it is to be built consistently a template a generator that saves you so much more tokens because that's something the agent does not have to run a bunch of tool calls and write a bunch of code to actually produce that artifact it'll just run the script that you've written already and the script will generate the template for you so this is actually another thing that people don't realize that's actually very helpful for general knowledge work as well where maybe you're produced you are.
+
+I don't know you're but you're preparing a slide deck and there's a particular template that you're supposed to use and it's supposed to be formatting in a certain way and maybe you're only you need to� check for specific language I those are things that you can actually write or you have your agents write scripts for as well to make that process more deterministic meaning it's consistent or it's repeatable rather than then you know maybe you make a skill but then over time you might actually find that as models change right because models you might change the model that you use or you know a new model comes out and you switch to that and you can actually find and also why this layer is so expensive is that you have to run something called an eval if you really want to know whether or not this rule is effective and if you don't know what an eval is you can kind of think of it a test for the rule or the skill or agents or agents.md and there's many ways to do that but one of the most popular ways is something called LLM as a judge where essentially you run the skill for example with an agent and then you have another agent to review the transcript or the output from the agent that is being evaluated and then you let the judge make a score based on some rubric and then from there then you can actually if you do that enough then you can actually tell okay is this skill actually helping or hurting the performance or does it actually do nothing at all if it does nothing then you're just wasting tokens because the skill is always injected into your system problem and so again you know why I say this is how expensive it is because if you want this to really be high quality rules and skills and agents at MD you should be running evals constantly based on the models that you use but also every time a new model comes out you should actually do the evals again right again if you want to be rigorous and you want to actually know it's doing something you should run the evals again and guess what that's going to cost you more tokens so there's a reason.
+
+I drew this this arrow here this cost thing it gets way more expensive at the bottom and then let's not forget that who else is also hella expensive while human review hella expensive just the salary of an engineer alright and let's say you just take their annual salary and divide it by the number of working hours in a year and then it takes you an hour to review a pool request thoroughly that's how much that review costs and chances are that's way higher than a bunch of tokens alright so these two things are actually hella expensive and that's really why you know you know something.
+
+I also get which is a lot of criticism because I you know we work at.
+
+SpaceX SI and we have unlimited tokens alright and so people often complain to me yeah but all of your advice that comes from you know someone actually called me a token princess or something which I thought was quite funny but you know and I totally get that we obviously are in a position of a lot of privilege but it's something I.
+
+I think about a lot and that's why I actually want to help people save money right by you know returning this power to them right demystifying a factory right and kind of teaching you how to move more of that into determinism which is you know doesn't cost tokens right and it's when you move more of this stuff as well right not only is it more enforceable right because the agent won't forget to read a book or a skill it will it's always going to apply right and you know even if another co-worker were to open a PR to my repo.
+
+I don't have to worry that they're not using the right skill the sera I just the CI will catch it yeah and I don't have to review.
+
+I was going to say I feel there is definitely skill fatigue or it just becomes so overwhelming you don't know what's in all of these skills if you're not relying on if you're not relying on some of these more formal methods of verification yeah well what is wrong with this we got it looks good it's still weird to keep starting from the middle.
+
+I don't know why TL draw hey you got a bug Steve we're using Steve we're using your software the craziest way what is going on with the arrows anyway honestly it's probably something we're doing yeah it's a skill issue it probably is a skill issue yeah yeah so that's my take on software factories.
+
+I think it's you know it's if you're joining us for the first time did you delete the other frame oh you didn't maybe bring out this one again you want to bring that up there yeah you just got to click and drag it boom oh no it's behind that's okay there you go this is so low tech yeah if you're joining us what a heck are we talking about yeah we're talking about software factories and really it's really just an automated trigger right and that kicks off some kind of loop and if you don't have a good loop you should fix that right before you start automating it so that's it that's really a factory it's just it's just a trigger a factory is a trigger a trigger and a loop you heard it here first and if you want to build the trigger and a loop the fastest way possible you can use groc build with automations and hook hooks you can use groc bot with routines with these triggers and these jobs to the thing about how we feed that loop right if my app crashes then.
+
+I want you to run a coding agent you have to set this this factory up your garden you have to maintain it run a coding agent in this well-maintained environment to change something one that I'm.
+
+I won't say what project I'm doing this on but I feel I was proud of myself because I felt slightly clever for doing this.
+
+I had I set up some rules some cloud flare rules to watch sensitive paths on the app and then if there's weird stuff happening for example bots hitting you know certain end points it triggers a cloud agent to investigate the observability logs interesting make sure that it has coverage.
+
+I want to tell you what project I'm using that on because I feel that's inviting some sort of misfortune on myself right stuff that yeah but I mean.
+
+I think you just had a really good case as well of the having observability in your system yes right is really important.
+
+I actually also wrote about this in I have a tweet article called automate anything with crockpot maybe I can just take a screenshot.
+
+I put it on the I'll drop this actually I can't post links in the chat but we'll get it in there yeah this is our low tech boom honestly I it is it big enough yeah yeah I talk about this in this post as well that doesn't look good it looks great okay what was I saying.
+
+I talk about this a little bit observability yeah observability because you know observability just sounds a fancy word but it's just really a monitor right or an alert so think of it this way in the engineering context you know you have sentry or data dog or any of these services that you use to watch something and when some value maybe goes above a certain limit or under a certain limit you maybe actually want to you know raise some kind of issue right as an example maybe you have an elevated amount of crashes you just launched your product and you're noticing oh actually 10% of our users are crashing their app is crashing yeah so that's actually a way of sort of a trigger right and that when you you can use GROCKBOT actually to do that where your GROCKBOT can monitor something that for you and then if it finds an an issue that it can go off and kick off some agents to yeah go and actually investigate you know if your loop is good then actually go off and reproduce the issue and fix it and you know someone the on call can go and review the pull request but I think there's also actually really useful for general general use cases right so not so much of the alerting part but just more a mindset so if I was a business owner right you know and and there's a reason why people say data is the new oil or something.
+
+I don't know if you've heard that term before and it's it's so true because you know if I was operating a business and I didn't have insight into all of the different business metrics then you know I am.
+
+I have I don't have observability right of what's working and what's not working well and therefore when I'm trying to make a decision.
+
+I'm not informed by data you know so if if you for example run.
+
+I don't know a car repair shop or something and you have maybe one example is that you run the car repair shop and you know one thing you can actually think about is maybe you should start measuring how long it takes for someone to move through the process right so you know if you really want to be very data driven you can do something the customer walked in the door and then maybe there's a sensor that you build that tracks the time of entry and then the time it takes them to actually speak to a representative on at the counter right how long does it actually take and then how long does it take for them to explain their problem for the the problem to be diagnosed for the problem to be fixed if you have you have observability yep you understand which parts are slow which parts are not performing well and if that is you know computerized as well which I talk about in my article then that gives your growth almost superpowers imagine maybe you built an app for your service reps to you know every time they have customer interaction they will use app to some time information then wow your bot now can actually debug in real time can build you a dashboard right you can alert you every day you get a dashboard of okay actually today.
+
+I don't know what happened because all the customers actually spent you know an extra 10 minutes waiting for a service rep to be available and now you can go and debug that right it's so powerful when you have that level of observability observability which goes back to feedback loops and this ties into something I want to talk about that I'm very passionate about here.
+
+I've been talking a lot you should talk now which is developer experience everything is developer experience it's my hot take of the evening which you know if you read some dorky articles on software development about developer experience they might say hey it's flow state feedback loops and cognitive load this is written in a pre-agent world right what does that mean well.
+
+I want to be able to be actually doing meaningful work for a long time if you are engaged in a flow state you're going to make more progress then if you're getting taken out of right your work you want to enable that for your agents how do you do that for an agent you give it access to the same tools you have and that might be if I want my agent to make progress without asking for my help principle and potato and P stack never block the human right we want to enable agents to do stuff for us.
+
+I give it my cloud for their logs I give it my planets shout out planets scale team.
+
+I give it access to all the tools that it needs so that it can do the work.
+
+I want to shorten the feedback loops I give it formal verifiable ways of running ways of iterating quicker cognitive load is more you know.
+
+I think that's still probably a but there's more humans I don't want to switch tabs grog bot's actually a good way to eliminate cognitive load because you can just stay in grog bot and be hey move this stuff around on my calendar answer the slack message.
+
+I don't have to think about that but you can actually think about optimizing any process right the example you were using you pick a metric to focus on you pick what you want to get better at and then you tighten the loop as much as possible.
+
+I'm going to shout out Brian Joseph and former intern now full-time employee at space.
+
+I shut up Brian I don't think he's on he might be on the call send him a clip later.
+
+I'm gonna shout out Brian here because I mogged the heck out of Brian and I feel a little bit bad about it but basically we were in a cappuccino making competition when he first started and I wouldn't say.
+
+I cheated but I got a Breville barista express and then.
+
+I shortened the feedback loop such that I could make cappuccinos every day and get the cycle time down well then you can get really good at something right it's all about the little motorcycles you get so developer experience experiences everything you know I think.
+
+I actually really love that feedback loop idea as well because it's not just for you know doing work but when if you think about it right when how do people learn it's through feedback loops right you know going back to you know the maybe the the best example of this is learning to ride a bicycle right your feedback loop is it's real time because you get on the bike you try to pedal and you either fall down or you you wobble around right your body is reacting in real time right you're you're getting an instant feedback right and so for a lot of people who are you know athletically inclined and not athletically challenged learning to ride a bicycle is not that hard right you can probably learn it in a couple of days because the feedback loop is so fast but you compare it to something you know learning a subject in university or college right the feedback loop is actually much slower because you learn something and then you maybe take an exam two three months later and then only then you realize actually you know what I know nothing about this topic because I got a D unless you do the practice problem right exactly so you know in a way when you can shorten that feedback loop that's really when you learn stuff the fastest and I think yeah so I love.
+
+I love that example it applies to everything in life yes 100 so I'm a very.
+
+I'm a big proponent of beginner's mind I love learning I love trying new things and what you realize is that if you can tighten the feedback loop understand what the metrics are that you should be moving towards understand what good looks and then sort of analyze the inputs and the outputs this is how you get good at anything one of the saddest things to me is when I see someone that's been doing something for 20 years and they're just terrible at it and I'm just kind of yeah okay well if two decades ago you had thought from first principles about how you shorten these feedback loops and get better at something you could have made a lot more progress right exactly but I think you know we talked a lot about what it means to get good at something and it is cycle time and feedback loops and again well I'm sorry to feel well everything we're talking about is so connected because you know Chris in our chat said earlier tastes make no mistakes and I corrected him.
+
+To say what beauty looks in order to fail and say.
+
+I do not meet that standard and now I have to change to meet that standard right so sorry to talk more about taste but there's bringing back so many memories and life experiences there was another time where so if anyone's ever done art before whether it's drawing or painting or music or you know making videos or you just had to throw that one.
+
+I gotta I gotta keep this throw this guy well there's this really really great quote maybe you can look it up for me it's from someone called.
+
+I think it's Ira Glass IRA Glass and it was a quote about.
+
+I think it's about it was maybe about taste the gap the gap yeah if you can bring that up on the browser that'd be cool where he he talked about this idea of basically the gap is his quote it's quite long what the heck is this it's very long but maybe maybe you put it on the screen.
+
+I'll read I'll read the relevant part okay we're gonna get a browser up here for the gap yeah.
+
+Yeah help me out and resize this Laura what am I gonna do and everything that works that works let me read it.
+
+I know which part is actually good okay okay so Ira says nobody tells us to people for beginners and I wish someone told me all of us who do creative work we get into it because we have good taste right you consume a lot of content and you have a preference for what you and you don't but there is a gap right for the first couple of years where you make stuff it's just really not that good right you know it's trying to be good it has potential but it's not good at all but your taste right the thing that got you into the game is still killer and your taste is why your work disappoints you so a lot of people never get past this phase they quit but most people that I know who do interesting and creative work went through years of this we know that our work doesn't have this special thing that we want it to have so we all grow through this and if you're just starting out or you're still in this phase you gotta know that it's normal and the most important thing you can do is a lot of work and that's the part that I and again it's all just feedback loops right because you know whether it's you know automating work or producing videos or learning software engineering or anything.
+
+I think this is increasingly a very useful thing to be aware of is how do you use that taste to guide you to learn the stuff that you're interested in whether it's video production music and yeah it's so interesting it's just everything is just.
+
+I love that I love that quote thank you for sharing and I love the idea of being bad at things essentially as that might sound.
+
+I think one of the the biggest things that changed for me I used to be very self-conscious maybe it doesn't seem that way because I'm on camera all the time but it was only when I started really not caring what people thought and gave myself permission to be bad at things right embrace cringe if you want to go up and do public speaking if you want to make videos of yourself and put them on the internet you kind of have to be yeah embrace the cringe.
+
+I don't care it's okay and only once you allow yourself to accept that will you start to get better at those things exactly the same as you know.
+
+I use fitness analogies a lot because it's a big hobby of mine but it's if you feel self-conscious or bad about showing up to do things you have to recognize everybody starts somewhere and you know you will not be perfect when you start out and one of my favorite books.
+
+I think this is kind of related honestly this was given to me I think last year for my birthday is the artist's way which feels a little you know also I'll say whoa just hit my mic it's a little crazy it's getting wild in here folks on a Wednesday night.
+
+I was very stem focused almost my entire life it's recent that I started making video and doing more what I would call creative things and I always was oh art that's not it's not science you know it's a little you know it's a little out there right but it wasn't art good art is rigorous in the way that you just described it's about practicing and I think especially more with agents.
+
+I think good software engineers are artists you are good builders are artists you are creating something right and what it takes to create is intentional work it takes reflection and it takes.
+
+I think there are a lot of similar characteristics and what it takes to get good at something what it takes to have high taste and what it makes to make art.
+
+I mean I think I think a lot of this as well you know it's so general generalize that.
+
+I think it really just applies to everything in your personal and professional life as well whether you want to get good at your job or a particular skill you know this feedback loop is so important and that's why you know I think taste is really about making lots of mistakes right and building up that over time you know not being afraid to make mistakes and even you know when you think about a factory same thing right you you observe the mistakes that your factory is making your agents are making and you learn from that right the more you the more mistakes you encounter the better of a factory you can build.
+
+I that and also right it doesn't have to be perfect right you can start with something that does not work and you can make it work and that is valuable that's how things start exactly.
+
+I mean also shout out John in the chat he's a friend of mine he sent a text he said I'm tuning into your podcast to your live stream and I was yeah let's go also I and I want to call this.
+
+I want to make this very practical in the chat Evan says Matt do you have any tips on your videos.
+
+I'm looking to make similar ones for my company about new features we're rolling out yes what I did three years ago was I opened up my MacBook and I used the MacBook camera and the MacBook audio and the most basic screen recording application.
+
+I started talking to my laptop and then I put that out once a week and then I asked the question how do I make my videos slightly better and I did that every week for three years and now my videos are slightly better your videos are awesome.
+
+I love them so yeah the first video I made were on my MacBook with my just a crummy audio and anything we're talking about with a quote we just read you just start and it's maybe not where you want it to be but you can also take prior art with AI reverse engineer anything you can start at a very good point if you have good references and that's all.
+
+I'll say on that I love the chat because I'm getting so excited about there's so many ideas coming to my head about you know this as you mentioned starting with with your production just with the most basic of equipment your MacBook and the webcam and microphone and I feel this is such a great analogy because it even is related to the factory thing right it's what I call there's a term there's actually this kind of almost an intel for people this but have you ever had this friend right they just they're just learning a new sport right tennis for example and then they show up with the most expensive tennis racket yeah $5,000 tennis racket full tennis gear you know every tennis ball is $50 they kind of geek out on the equipment and stuff right they geek out on the factory yeah and they don't actually think about the true art or the true skills you need to be a good tennis player right.
+
+I think yeah you know and so there's almost this beginner trap right and I think the people who want factories are the same you know in a way people who are maybe not great at engineering who want factories are the same is the same beginner trap as that friend who's trying to you know buy buy their way into tennis you haven't shipped anything and you want a software factory yeah exactly what does your factory produce nothing nothing valuable yeah you know I see this with a lot of people ask me and you know.
+
+I get it hey what gear are you using what should I buy to get into this right content is is one of the best it's actually one of the best judges of this because the only way you get good is by doing it every single week even if oh my god we got the audio synced up left and right.
+
+I the comments coming through maybe we just do mono audio next time no stereo shout out to the hit phone users in the chat but yes.
+
+I think content is an excellent judge of this because it's really you just have to find a way to do it every single week it's flossing this is my analogy for any of these things whether it's getting good at tennis or these things it's you don't you don't skip flossing for two years and then just make up for that in one day you have to do it every day you know buy-hards is the oh my god.
+
+I love that.
+
+Bullseye yeah buy-hards you don't want to be a buy-hard alright thanks shout out to Chris again for the term and there's.
+
+I honestly there's no bigger flex than mogging people with just the the most basic yeah exactly right you know a tennis world champion could beat you with a $10 racket if you show up in the gym squad you know squad 400 pounds you got vans on and it and it's in your skateboarding shoes that's so you know it's a there's definitely a mid-wit mid-wit curve right exactly you have nothing you think the gear is the solution the gear is not the solution and I think this also applies to the same thing with building with agents right or doing work with with them you can get too caught up in the workflow the setup that you actually forget there is an outcome that you're trying to produce honestly agents are the worse for this because you know it used to be that.
+
+I did this with productivity tools I would switch between obsidian and notion every year or something.
+
+I mean I need to have a different notes tool also showed a notion really great product and obsidian also excellent.
+
+I know Kebano is around so both excellent pieces of software but the focus should be on writing not on the tool so the focus should be on building things that people use not on the software factory the software factory is a byproduct for improving the thing that you're creating right but it's not the product it's not the product unless you work at a factory unless you start up unless you work at a company that's building an agenda coding tool right but I this a lot because it's.
+
+I the framing of you know what do people get what am I creating for the world what am I giving to people and if the answer is.
+
+I'm building something useful well then I need tools and it means to end to get there but if I'm thinking kind of more about myself.
+
+I just really love the the idea of how do I create things for people and then the rest kind of follows naturally from that yeah I think you know you gotta whenever you build something you gotta do it for the love of the game right you gotta and I think you'll know this intuitively when you're working on something that brings you joy you know you just can't stop thinking about it for me you know whether it's.
+
+I actually have I kind of have this very obsessive personality so do I where you know I'll just get into something whether it's a show that I'm watching.
+
+I just binge the whole thing and non-stop 12 hours a day I'm kind of crazy that or whether it's agentic coding or you know learning how to draw.
+
+I get into an obsession that you've been watched recently a show that I binge well this is kind of embarrassing this dating show on Netflix okay it's this Korean dating show for people who are in Korea they call them what's the term.
+
+I'm blanking on the term I'm not Korean Eternal solo is what they call them in English which means so that that is a term for an adult who has never dated in their life so they've been eternally single since they were born essentially in Korean and there's a show about that.
+
+I'm forgetting the name of this show but it's really good and I binge watch both seasons and yeah so shout out to Netflix for producing binge worthy stuff and where was I going with this.
+
+I don't even know sorry you're talking about your obsessive personality obsessive personality yeah I just get oh sorry.
+
+I was getting back to the whole thing about how you can tell if you're working on something you find fun for me it's really about when it becomes an obsession and.
+
+I think that's the same thing with some people who get too caught up in the factory thing it becomes their obsession yeah and then you sort of spend all of your tokens just trying to build oh I gotta build this thing that automates the thing that I'm trying to build and then you never actually make progress on the thing you were trying to build in the first place before you got sidetracked by your factory and it's the same problem with writing or video production you get caught up once you start learning a little bit more you get too caught up with the technical details yes oh I'm gonna maybe I'll research a bunch of microphones right and now.
+
+I'm gonna spend a week it's fake work yeah exactly you spend a bunch of money and time researching microphones and then when you actually start recording if you even get to that point right if you're not endlessly biharding you know then you realize actually the microphone did not make a difference yes at all to the quality of the content right.
+
+I said that as I'm looking at new microphones yeah I think there are two things here which is the speed at which you share the work that you do one of the things I really forced myself to do early on in my career was.
+
+I didn't share everything that I created and I think you're really great about this you know you share a lot of ideas on X there are a lot of things you know I've write that I don't share but I really tried to get in the mindset of when it's 85% done that is when it's good enough for me to put in front of the world and the content anything that I create needs to be something that I can share with people and in that way.
+
+I'm not spending time building tools to do the thing right I'm trying to make sure that I have outputs that I can ship that I can get in front of people and that was actually.
+
+I remember when that was hard for me and it's easier now but the focus on what am I making that.
+
+I can put in front of people and if it's 85% done to me that is good enough so that's one thing and then the other thing you touched on that I think is huge is extrinsic versus intrinsic motivation which is also big in content if I'm making if I'm making stuff for likes right basic if I'm starting out and I want likes you're not going to get any likes just news flash nobody knows who you are nobody cares you have to make stuff that's interesting for people and often the way that you do that is by just loving the process right same thing with software.
+
+You're going to spend a lot of time you're going to get good at it and then eventually you get the extrinsic motivation you have to start with intrinsic to get the extrinsic stuff right yep no I 100% agree with that and I think you know if you're using grog bot for example to build a startup right it's the same thing that people tell you as a startup founder there's this term if you're if you're not embarrassed by your first launch you've waited too long right and there's also another very famous quote.
+
+I think it was Paul Graham who mentioned it do things that don't scale yep right and.
+
+I think that applies you know if you're thinking about a factory do I need a factory should I build a factory and you know you don't even have a product yet maybe maybe build that first right do the thing that doesn't scale right and because someone asks how do you actually get started well I'm in the chat.
+
+I would say yeah do the things that don't that doesn't scale you know who cares if your agent to workflow is not entirely automated focus on building the best product you can first and then right when you actually have something that right and you're starting to get you know bug reports from actual users then you start thinking about a factory right when you're actually inundated with feedback right but if you don't even have that then you're well what does the factory for what does the factory serve.
+
+I've talked to several friends startups and they're building really great software and then you know it's who are the users right how many users do you have who are you helping you know and those are the bigger questions it's kind of a tree falls in the woods there's no one there to hear it type situation you know I'm saying totally agree if you keep waiting this if you keep waiting for the things to be perfect you'll never get anything out the door the people are listening they understand shout out to Lily great quote.
+
+I also there's a good question here someone asked can you talk to someone about the balance balancing the factory and product how do both improve together.
+
+I think if the factory is a evolves as an organic part of building the product it's very natural for them both to get better together what's an example okay say you know I am building a product and people are sending the emails with feedback right and what I'm doing is I'm taking that feedback and then I'm going to my coding agent and then I'm trying to prompt my agent and get it to build a feature or fix a bug from feedback and then ship it to production really great factory use case because you can automate that okay when you get feedback whether that's an email or a web hook then send it to grok build then open a PR now you just ship that right and by the process of you automating that loop you will notice over time hey this thing could be a little bit more efficient.
+
+I could improve this thing a little bit better and this is kind of what we talk about right which is rather than building the factory rather than building that feedback loop before you actually have the product get the product out the door and then build the feedback loop and then improve the feedback loop right so yeah that's how.
+
+I think about the balance it starts with actually building the thing and then it's optimizing the little details over time yeah I agree I think yeah so if you're still trying to build your product.
+
+I would say don't even think about the factory at all the factory is a distraction you should not think or even build a factory you should really just focus on the product right and the extent in which you can maybe invest in automating parts should be optimizing your feedback loop right because the same thing with learning how to ride a bicycle when you're building a product it's you're learning something about your potential customer what is it that they'll they're willing to use and pay you money for and the best way to do that is by having a short feedback loop right you launch early there's something you're maybe embarrassed about but you get feedback right even if it's very critical in fact the most critical feedback is usually the best right it's a gift from your potential customer because they're telling you.
+
+I don't this the worst thing is no feedback yeah exactly when you get that feedback that's a signal for you to go back and fix your thing right and so if you have that well in a way you can think of yourself.
+
+I'm the factory because now I'm manually going out to my customer and asking them for feedback and then when they give me feedback.
+
+I go back to my computer and then I talk to my agent and my agent goes and fix it right so it's not a real automated factory yet but.
+
+I mean it's kind of a factory right you have a product factory right now it's very manual but you know it is a factory right so I would say yeah focus on that first right and if you want to tighten that loop it's release more right release more often post about it on X get feedback really fast iterate and then make your product better and only when it's you've gotten to really good groove you're starting to get a bit of product market fit a bit of traction then start figuring out the automation part right when you actually started to get into a groove and you're finding yourself maybe bottlenecked by velocity then maybe you should start okay now I've gotten to the point where maybe I should optimize my setup but I wouldn't yeah I would say you know mute the word factory right if you're building your product just mute that word software factory in fact just mute it yeah and ignore it entirely and just focus on your customer yeah and you know.
+
+I think the takeaway we kind of were getting at was that factory software factory loaded term not a very you know non-descript means a lot of things but at least there's a kind of shared context and so we can talk about it that way yeah but I mean yeah factories are cool but you know it's you know someone else in the chat said factories are something that engineers built because they get bored it's very fun and they're fun to build.
+
+I want to build you know every app I make on a platform board that has my feedback that I can you know kick off cloud agents and do the whole thing.
+
+I want to build all the web hooks you know it's yeah it's very fun so hopefully this this stream today is a good reminder for anyone who is you know factory psychosis to you know wake up from your sober up from the from your drunk factory stuff and you know actually focus on the thing you're actually trying to build yeah 100% which ideally is helping people are helping yourself in some way yeah I feel that's a good place maybe to maybe to wrap it up.
+
+I feel we've been going for 90 minutes or something at this point sure I mean we could also do maybe.
+
+I don't know if you want to we can do a bit more Q&A we can do some Q&A I got an hour and a half on the stream but we can do maybe 15 minutes so if you know anyone in the chat just feel free to just ask us anything you know whether it's about factories or Gropot or whatever yeah factories Gropot we'll stick around we'll answer it we'll do a little bit of.
+
+Q&A.
+
+You know a little Wednesday night stream top three books okay while we got some more oh that's a hard one.
+
+I've been reading okay almost exclusively sci-fi so.
+
+I'm reading Hyperion right now favorite probably one of my favorite series yes actually crazy.
+
+AI implications you want to talk about if you read Hyperion remind me what it's about.
+
+I may have read it and I forgot the title I want to spoil it's about it starts with it's an intergalactic species it opens with it's kind of who done it of eight people on a ship and they're going to this planet.
+
+Hyperion I don't think I there's this mysterious creature called the Shrike yeah I don't think I recommend it.
+
+I think I own it in my Kindle library but I haven't actually bought it highly recommend it because I was on a sci-fi kick for a while after reading the three body problem.
+
+I bought a bunch of books and I never actually finished reading them probably for me.
+
+Hyperion Red Rising Three Body Problem is probably my top three sci-fi right now actually on the topic of sci-fi actually one very old short story that I is.
+
+Isaac Asimov the last question have you have to check that out that's a super cool short story.
+
+I won't spoil it for you it's really good but it's also kind of AI related actually.
+
+I'll have you send me that I'll read that yes and then.
+
+I feel this question maybe was you know what maybe there's some more useful books no I'm just having fun.
+
+I don't know I can't after top of my head say what's a book that changed my life books that changed my life.
+
+Artist Way was a big one recently I feel jog my memory what books have I read.
+
+I don't even remember I don't know how to read yeah reading there's some good writing books.
+
+I'll have to dig for for that yeah.
+
+I do think I've read a bunch of random books when I was in college.
+
+I studied finance I didn't study computer science so when I was there again because of my obsessive personality.
+
+I read a lot of finance books and one of them I think was quite interesting which was a book about behavioral economics love behavioral economics actually.
+
+I also studied economics oh nice oh cool and physics very cool but yeah.
+
+I think there's something about learning that that sort of changed my life in some way because it started to make me think more about human psychology how we make decisions.
+
+There's so many interesting concepts in there of loss aversion it's one example where if you ask someone.
+
+I can't remember the setup actually but it's something would you rather gain a certain amount of money or lose ten dollars and when you know when they did a bunch of surveys and experiments they found that the sort of pain the agony of losing ten dollars outweighed you know the gain of twenty dollars for example even though it was a bigger amount for some reason people just don't losing stuff and so.
+
+I felt that changed the way I think about building software and products as well some of that kind of comes through you know and just thinking about psychology that's an fascinating topic that's interesting no behavioral economics one of my favorite courses in college as well yeah so actually some good questions.
+
+I'm seeing come through here I from Dalton here is everything going through cloud agents how heavy load is on your bots computer.
+
+I think I'm not entirely sure about the second part of this question but what I do want to say is as much as possible.
+
+I'm trying to run everything in the cloud and the reason is it's pretty magical when you establish these good patterns.
+
+Lauren's talking about and you can have an agent that works overnight and you wake up and you have a meaningful output and it's just free progress in many ways and then also hey if I have to close my laptop to go to lunch or.
+
+I have to take my laptop with me it just keeps working and so what are you doing you're getting more cycles because you're able to do more work and the agents can run swarms you're not limited by your battery you're not limited by any of these external things so I think the more you can set those feedback loops up in the cloud first thing I do with every project go and grok build configure my environment configure the secrets that I need so that my agents have all the tools that I would have but they can run in the cloud and then it's you set up you lay the foundation set up your environment lay down the skills and then you just iterate really quickly that's how I think about it yeah I think so too and in fact you know grok bots also run on the cloud right and that's really the sort of beauty of it where it has its own computer it can it has its own browser it can go off and click around and use websites just you do but it also means that we can have these you know ever present always online bots right whether you're at your computer or on your phone you can just talk to your bot right anywhere anywhere on the go and the bot can keep working throughout the night you can it's watching your email no matter where you are and you know the funny story actually is for a very long time when I was working here.
+
+I actually use local agents mostly in my first couple of months working at cursor.
+
+I don't know why I just preferred those are something about I don't know.
+
+I just had this weird fear of cloud agents for some reason.
+
+I thought they wouldn't be good I mean I did too at one point so and then I was okay I need to trust this thing right so I got to let it run on my computer it's got all the stuff that I want to use and it wasn't till you know in the past couple of months that I actually became a real cloud agent convert and you know ever since then.
+
+I've been all in I have zero local agents because of everything you just said it let me manage all of them in the cloud.
+
+I don't have to worry about my computer overheating or running out of hard disk space because of work trees so it's it's the best and then I get what happens is that all.
+
+I'll be oh well I'll just run this one thing locally for whatever reason and then I get cloud.
+
+FOMO where it's on my local machine and then I don't have access to it or I can't keep running it and makes me sad so don't be sad run everything in the cloud.
+
+Well this question that I kind of want to answer quickly from must must key a most key.
+
+I don't know how to pronounce your name sorry how do you come across new thought processes for AI architecture example wanting to create a new language that's better for agents that humans can read.
+
+I think that goes back to kind of the taste thing that Chris mentioned which was basically.
+
+I have made a lot of mistakes with coding in my life and and using agents and every time.
+
+I see them I sort of learn a little bit more and you know for example creating a new language.
+
+I've just been thinking a lot about how a programming language is kind of agent harness if you kind of think about it because the language sort of shapes what the agent is able to do right you know for example in Rust if the the language forces the agent to write memory save code and in that same vein.
+
+I could write a language I mean theoretically right I could write a as an example maybe I'm making software that produces music.
+
+I could make a custom programming language to produce music that lets it produce good music or something that because I have a high degree of control over what the nouns what the verbs are in this language so.
+
+I'm actually also very interested in human languages I think they're really fascinating because I have this other theory that you're the primary language that you speak and you think in actually it really shapes you as a person right and you see this a lot with people who are bilingual or you know people who are.
+
+Asian-American for example where they are maybe not not born here but first generation they came they came here and they still think in their native language right and then they translate their thoughts into.
+
+English and you know their personality is also somehow shaped by the language they speak you know I've actually seen this before where someone will tell me yeah when I speak.
+
+Korean you know I'm more reserved and then but when I speak.
+
+English I'm so much more outgoing right and there's just something about human language and programming language that I just find so fascinating so shout out to languages.
+
+I can I can barely speak English what does that say about me.
+
+I don't know actually yes shout out shout out to languages very interesting.
+
+I feel we're late we're late on questions any other good questions maybe let's just do one last one and then we can oh you have about this one oh I should talk to you about it that one's not that.
+
+I don't think that one's good.
+
+The culture also good shout out to the culture we're still talking about sci-fi books but.
+
+I'm waiting for Lauren while Lauren's finding another good question I will riff off of trivial trivialities here.
+
+Yeah why don't you tell us some dad jokes or something tell us some dad jokes okay so.
+
+Lauren oh yeah I gotta think about this one for a second okay so a couple sequel tables walk into a.
+
+I messed it up it's okay it's okay couple yeah.
+
+I'm trying a couple sequel databases walk into a no sequel bar okay and the bartender says sorry there are no tables here the tables are dropped that's off the dome nice we're gonna have to set round of applause also what's the surfer's favorite kind of hummus surfer's favorite kind of hummus yeah.
+
+I don't know sa-bra oh my god alright that might that might actually be the signal to log off actually.
+
+I'm getting delirious here and we gotta end on that that terrible joke alright guys thank you so much for sticking around we talked a little about software factories we actually talked quite a lot about mindset got a little meta got a little deep.
+
+I love that actually because I think there's just it's just a lot about how you build stuff is it's all about mindset really fully agreed well I think we can call it there yep thanks everyone thanks chat for hanging out with us on a Wednesday night hope you have a great rest of your week and we'll catch you on X and have a good one see you soon peace bye.

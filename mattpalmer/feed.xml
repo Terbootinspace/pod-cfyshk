@@ -19,6 +19,60 @@
       <link>https://terbootinspace.github.io/pod-cfyshk/mattpalmer</link>
     </image>
     <item>
+      <title>Software factories, the future of engineering, and mindset with Lauren Tan</title>
+      <link>https://www.youtube.com/watch?v=7_kbBlaCQ9k</link>
+      <pubDate>Fri, 11 Dec 2026 04:44:19 +0000</pubDate>
+      <guid isPermaLink="false">yt:7_kbBlaCQ9k</guid>
+      <description>Okay, we are live. Hello, chat. How's it going?
+
+Chapters:
+0:00 Intro: "Software factory" as a weasel word
+2:54 How software engineering is shifting down the stack
+10:42 Zero-latency learning, taste and vocabulary
+18:53 What is a software factory? (Don't automate a bad loop)
+27:29 A factory is just an automation
+32:24 Verification at scale: fuzzing and property-based UI tests
+39:25 The poteto pyramid v2: why skills and prose burn tokens
+47:39 Factory TL;DR and observability with Grok Bot
+53:54 Everything is developer experience
+58:38 Taste, Ira Glass's "The Gap" and embracing the cringe
+1:05:56 The "buy-hard" trap: stop obsessing over gear and factories
+1:13:03 Ship at 85% and mute the word "software factory"
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/7_kbBlaCQ9k.txt
+
+Original video: "Software factories, the future of engineering, and mindset with Lauren Tan" by Matt Palmer.
+https://www.youtube.com/watch?v=7_kbBlaCQ9k
+</description>
+      <itunes:summary>Okay, we are live. Hello, chat. How's it going?
+
+Chapters:
+0:00 Intro: "Software factory" as a weasel word
+2:54 How software engineering is shifting down the stack
+10:42 Zero-latency learning, taste and vocabulary
+18:53 What is a software factory? (Don't automate a bad loop)
+27:29 A factory is just an automation
+32:24 Verification at scale: fuzzing and property-based UI tests
+39:25 The poteto pyramid v2: why skills and prose burn tokens
+47:39 Factory TL;DR and observability with Grok Bot
+53:54 Everything is developer experience
+58:38 Taste, Ira Glass's "The Gap" and embracing the cringe
+1:05:56 The "buy-hard" trap: stop obsessing over gear and factories
+1:13:03 Ship at 85% and mute the word "software factory"
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/7_kbBlaCQ9k.txt
+
+Original video: "Software factories, the future of engineering, and mindset with Lauren Tan" by Matt Palmer.
+https://www.youtube.com/watch?v=7_kbBlaCQ9k
+</itunes:summary>
+      <itunes:author>Matt Palmer</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>1:32:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/episodes/7_kbBlaCQ9k.mp3" length="44597725" type="audio/mpeg" />
+      <podcast:transcript url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/7_kbBlaCQ9k.txt" type="text/plain" />
+    </item>
+    <item>
       <title>What's new in Grok Bot - Dec 7, 2026</title>
       <link>https://www.youtube.com/watch?v=ANgAdOO_Vj4</link>
       <pubDate>Tue, 08 Dec 2026 04:48:42 +0000</pubDate>
