@@ -1,0 +1,327 @@
+Every day on this channel I cover everything Elon Musk says on X over the last 24 hours. And here's everything he said, as always I'll cover one category completely before moving on to the next one. And starting with Tesla, Elon calls out this story for fake news, to which the poster promptly deleted it.
+
+The post basically claimed Elon was demanding specific valuation multiples, and that's the reason why Tesla and SpaceX ended. In reality Musk wasn't actually negotiating because he is the CEO of both companies so that's why Elon called it out.
+
+When we saw two days ago, cybercaps launched in Miami. They're getting positive press, Elon shares this story.
+
+And this account says Wow, version 15 has definitely improved the speed limit map data issue, and it will roll past a stop sign and stop at the correct place for visibility now a human would, instead of stopping, creeping and stopping again.
+
+Elon quotes that saying Tesla reality view is so beautiful, and he also says it only gets better from here. And Bravael Lepogue ensures what fascinates me watching this is the story of Lidar. For years, Elon was almost alone, defending a crazy idea.
+
+You can build a self-driving car with cameras only. The whole industry laughed at him. What he understood very early is scaling laws. Lidar is just one more modality to train your model on.
+
+Cameras give you images, so video. Lidar gives you a 3D representation of the scene. That's two modalities. A lot of average engineers looked at that and thought more information is easier.
+
+With 3D, the car knows more. And Bravael says that's just wrong. Two modalities make the model much harder to train. You have to fuse them, align them, and decide which one to trust when they disagree.
+
+Every extra sensor also makes each car more expensive. That means fewer cars on the road and less data. Cameras are cheap. Put them on millions of cars and you get the one thing scaling laws reward.
+
+Massive amounts of data. Then there's the simplest argument of all. Most humans drive fine without sonar. We're not bats, we don't echolocate.
+
+Two eyes and a brain are enough. Elon kept repeating this against the entire industry. And meanwhile, Shocker, Lidar cars ended up being extremely ugly, extremely expensive extremely dumb because they cost far more to train and scale.
+
+Once again, Elon was right. And this is sharing this from Tesla assisted driving from Tesla Europe. They say, look at what Tesla's doing as it's awaiting regulatory approval. It's doing some pretty insane stuff, such as in this clip where it literally stopped for a child stepping into the road.
+
+Here's another one where it slows for an oncoming bus that's too wide. You can see the car squeezes by. Steven quotes this saying, as I've posted here before Elon was absolutely right on Lidar and sensor fusion.
+
+And I was absolutely wrong. He's a smart guy. Elon gives him a heart. And Jared says, I believe we need a passenger rail line between Charlotte Wilmington.
+
+Stop's include Monroe, Wade's borough, Rockingham Laurenburg, Pembroke and Mori shares it with this chart right here. Will Chamberlain says, no, we don't. Self-driving is here.
+
+You're going to be able to take an unsupervised cyber cab to your destination well before the first railroad tie will be laid. Elon says 100. And remember to pick up your Elon said 100 t-shirts link in the pinned comment.
+
+And it helps support the channel. And Tesla supervised full self-driving is coming to South America. The rollout will begin soon in Chile, Colombia, Uruguay and Argentina. They share some clips of it in these cities.
+
+Elon reposts that. And an eight-year-old mom just moved and doesn't know the road. So she bought a Tesla Model Y and only uses full self-driving. She said, I don't want to drive it simpler than I thought.
+
+And I'm really amazed. Rostavi says, this is what accessible autonomy looks We want this in Europe too. Trish dropped off her GMC Yukon at a local junk garden has never been happier.
+
+Nosey Ford says full self-driving baddie certified. Yep, she's in. Welcome to club Tesla. Enjoy the ride.
+
+I had an SUV for the last 10 years. And I finally dumped it because I was so sick of the cost of gas and everything. And got a Tesla. And I will never have another car ever again.
+
+Look at it. It's self-driving. I don't have to do anything. I can just sit here and enjoy my morning and drink my watered down Starbucks that I'll sip on all day long and just enjoy the day.
+
+Look at how beautiful this is. I don't know why everyone else does not have a Tesla. It's the best thing in the world. You don't have to pay for gas.
+
+You don't have to worry about your engine. You don't have to worry about oil. You don't worry about anything. And look at what Elon just reposted.
+
+There's 53 new Tesla semi-trucks that were just spotted in Nevada. And to those people who say full self-driving will never work in Norway well here's Tesla's own testing. Snow, narrow roads, buses, cyclists and fog.
+
+The EU vote is on December 15th. Looks it'll be approved. And watch this clip right here as it yields for this biker. Pretty advanced system.
+
+And moving on to SpaceX. Did you guys know the SpaceX bull case requires an 80% annual growth rate for six years straight? To go from about $100 billion in revenue in 2027 to 3.5 trillion in 2033 SpaceX needs to compound at roughly 80% a year.
+
+No company at this scale has ever done that. Not Amazon, not Apple, not Google. Elon says if SpaceX only achieved 80% growth, that would be a disappointment. And the SpaceX Super Heavy Booster 23 just had a static fire.
+
+Take a look at that insane view. Elon reposts that. And this is pretty funny. Just in time for Christmas, Sawyer Merritt shares that his SpaceX Raptor version 3 bell just arrived.
+
+It's really nice, he says. It was created to celebrate the lift off of SpaceX's historic IPO on June 12th. The Raptor bell commemorates SpaceX achievements as the company building the infrastructure of the future across space, connectivity and AI to extend the light of consciousness to the stars and make life multi-planetary.
+
+And this is the bell in question. Let's hear it ding. Oh, there we go. Elon reposts that.
+
+Whoa, and take a look at this. This is one more shot of the static fire. This one's even closer. And here's SpaceX's starbase from the sky.
+
+Pretty insane as they're building and moving starship. In ARPA, H is taking drug discovery into space. This is the advanced research agency posting this. And they've selected SpaceX for Cosmos.
+
+Two private space missions will use autonomous labs to test whether human tissues age faster in orbit. Potentially speeding regenerative drug development. This is quoted by a SpaceX engineer, Stephanie.
+
+She says Starfall is enabling incredible science. Thrilled to be supporting this agency on this initiative to accelerate drug discovery and reduce treatment costs. Research in space benefiting life on Earth, launching on starship.
+
+Elon reposts that. And Tom Brown says My wife, Michelle and I are honored to announce a gift of our personal anthropic shares to nearly 20 million American children around the country.
+
+He says my grandfather was a car salesman and my dad was the youngest of five kids in a family that had little money for savings, but saved what they could. This would have meant a lot to his family. We believe all Americans should benefit from this technology which has the potential to grow the economy, cure diseases and open new doors for the next generation of builders.
+
+These accounts give every child a real financial stake in America's future from the day that they're born. Thank you to everyone who made this program possible. And to Michael Del Guin, Shotwell, Elon Musk, and others who went first.
+
+This is just the start of our giving and we hope more leaders will join in. And remember, Elon gave SpaceX shares personally. James Evans quotes this saying Trump accounts and the forthcoming culture of direct giving is going to reshape society more than any other policy from the last decade may be more.
+
+A stunning execution of a simple idea. Bravo to everyone involved. And Michelle quotes this saying Superbabies, Elon says, Bravo.
+
+And Tori says, I told you all, universal basic income is here and it's not orchestrated through taxation everyone predicted it would be. Trump rug pulled the left on this. Next levers will get pulled within the next few years as people become used to receiving money directly from the mega corporations.
+
+Brad Gershner says no, this is the opposite of universal basic income. That creates dependency. These Trump accounts are universal capital accounts and they create ownership and independence from government.
+
+Less dependency, not more aligned with capitalism. Not pitted against it. Elon reposts that. And Vlad from Robinhood, thanks Tom Brown as well as Michelle Valentine we saw earlier for pledging to give nearly 20 million kids a stake in Anthropic through Trump accounts your generosity is helping raise a generation of owners.
+
+Elon reposts that. And did you guys know that Musk's greatest fear is that one day SpaceX will become Boeing slow and lacking in drive but the vice president now in charge of all SpaceX launches is an intern Boeing once looked down on.
+
+His name is Kiko Donchev he studied aerospace engineering for both his undergraduate and graduate degrees then landed the internship he had dreamed of at Boeing. One day he went to visit a friend at SpaceX and saw a group of young engineers in oversized t-shirts tattoos showing, working furiously to overcome a tough challenge.
+
+He felt he belonged with them. Back at work, Donchev found a Boeing vice president suggested the company could learn from SpaceX's work culture. If it didn't change, he warned it would lose all its top talent.
+
+To a surprise, the vice president replied coldly that Boeing didn't need people trying to shake things up or rather than top talent, what they wanted were employees who could work steadily in state for the long haul.
+
+Disappointed, Donchev immediately handed in his resignation. After quitting, he applied to SpaceX. At the time, Musk personally interviewed every engineer candidate. The interview was scheduled for 3 p.m. but Musk had something come up so Donchev was told to come back another day but Donchev didn't leave.
+
+He sat at Tide Musk's cubicle for 5 hours finally meeting him at 8 p.m. He told Musk about his background and how Boeing had poured cold water on his ideas.
+
+Musk had always valued attitude over resumes. He wanted exactly this kind of person someone willing to fight tooth and nail to get things done. So he decided on the spot to hire the young man and that was in 2010.
+
+Time proved Musk's right. Musk's greatest fear of SpaceX slowing down and Donchev's work over the last years has been to make launches faster and faster.
+
+He started working on batteries and oversaw ground operations for the Dragon spacecraft. In 2020, he took charge of all SpaceX launches and recoveries and in 2022, he became the vice president of launch.
+
+Theory took over SpaceX launch 26 times. Last year, Falcon 9 launched 165 times roughly once every two days accounting for more than half of all rockets launched worldwide.
+
+And in contrast, Boeing spacecraft stranded two astronauts on the space station in 2024. In the end, it was SpaceX's Dragon spacecraft that brought them home.
+
+Last Saturday, he said on X that the Starship launch pad in Florida was complete and ready to launch at any time. The moral of the story is the intern Boeing once looked down on is now preparing to send the world's largest rocket into space from Florida.
+
+Elon praises Kiko, saying Kiko is great. Moving on to Starlink Elon shares how to find out which airlines have Starlink as Flow built a Google flights clone that only shows Starlink flights.
+
+You can see that right here. Looks the link is starlinkfinder.flowcrivello.com. And while this looks absolutely unreal this is real.
+
+This is from United. This is one of their advertisements. This says, waiting for Starlink over here and these are flights with Starlink.
+
+Just go to the right. Elon says Starlink is awesome. And speaking of Starlink being awesome with tougher materials or redesigned enclosure and IP67 rating.
+
+Starlink Mini 2 is built to keep you connected with or without a power outlet. Pre-orders are now shipping. Elon says Starlink Mini 2 gives you incredible internet anywhere powered by its built-in battery.
+
+And Tim Poole recently interviewed Elon says I'm stoked to see my flight has Starlink so I can play World of Warcraft for the next three hours. Elon reposts that.
+
+And guys, the boring company is working hard in Vegas. They say Proof Rock 1 has broken through in Vegas completing its eighth tunnel. When open, this tunnel will add two additional stations to the Vegas loop.
+
+Elon quotes this saying boring company adds two more stations in Vegas. Moving on to X, look at this from Business Insider. They say X is looking remarkably alive for a dead website.
+
+Monique from X says remarkably alive is putting it lightly worth thriving. I get why an AI writer sees AI first and it's a huge conversation on X but nearly 40% more time spent isn't coming from just one corner of the platform.
+
+About one in five US accounts posting about topics on X post mainly about sports, more than any other topic. Adult Gen Z on X are 65% more likely than Gen Z elsewhere to use X to follow the biggest sports moments.
+
+And one in three adult Gen Z on X come here first to see what's trending. Culture, sports, AI, it all happens here first. Elon reposts that.
+
+And moving on to GROC, specifically GROC Build. Cursor is now GROC Build. The Cursor app just became the GROC Build desktop app with a companion terminal app.
+
+Your cloud agents, ID and model choice stay. Security, data and pricing don't change. Elon reposts that. And it was just announced that AMD used XAI's GROC Build to develop GPU diagnostic tools in just one week.
+
+The task would normally take one engineer about a month. The GROC Build agent analyzed logs and wrote most of the code within two to three days. The tool created a background dashboard to monitor GPU performance reduce waste and speed up troubleshooting.
+
+And this is according to Andy he's AMD principal technical staff and he said the tool allows one person to accomplish much more independently.
+
+The project shows how AI coding agents can accelerate complex engineering work and boost individual productivity. And it's GROC BOT time, ladies and gentlemen.
+
+Take a look at the statistics. GROC BOT has 27,000 reviews 5 million downloads and a 3.9 star. They got 100,000 downloads in just 11 days 1 million downloads in 33 days and 5 million downloads in 100 days.
+
+GROC BOT is growing incredibly fast. Elon reposts that. Looking at GROC, GROC Voice 3 now sits third on the artificial analysis speech to speech index.
+
+This is from their October 14th model. Joe then quotes this saying GROC Voice 3 handles millions of conversations a day in Tesla vehicles per XAI.
+
+And Starlink call centers use GROC Voice for 20,000 customer calls a day roughly 70% solved without a human. Joe says I expect all that real use to keep making it better.
+
+And guys, Elon wasn't joking when he said they could reach 20 gigawatts by the end of next year. Colossus 3 is at 6 gigawatts.
+
+Colossus 1 and 2 is about 3.1. Starbase is 5.8. King Ranch is up to 3.5. And they have the terror fab coming.
+
+Elon says an extremely lucky scenario would be an incremental 20 gigawatt at the power generation level but that allows high probability of at least 10 gigawatts.
+
+And moving on to artificial intelligence Peter Diamandis says I think 2027 could be one of the most consequential inflection using human history.
+
+What's extraordinary is that you don't need to be running a trillion dollar company to participate in the discoveries and businesses emerging from it.
+
+Elon says, true. And did you guys know that agents just surpassed humans as AI's biggest users in February and now burn close to 10 times more token?
+
+And look at that right here. It's reflected in this graph with this exponential growth curve for agent abuse. Elon says agents will use 1,000 times more tokens than humans within two to three years.
+
+And today Mid Journey is releasing their version nine image models. They say they're nuanced, detailed, thoughtful. Version nine comes with live image previews as you type 4k upscaler, a new edit model and a thinking mode for longer, more complex prompts than you've ever seen from Mid Journey.
+
+And this is what it's creating right here. It looks art. Elon says, beautiful. At about two months ago.
+
+Elon was talking about reinforcement learning and how it's torturing AI. So he says, some of the traces read a person undergoing torture that is driving them mad.
+
+We're going to be a lot more careful with our reinforcement learning in the future. Casey says, this is essentially the primary school experience of a lot of my friends.
+
+Elon says, yeah. A new anthropic research says there's greater than a 50% chance of artificial superintelligence by the end of 2028.
+
+Elon says the probability is about 100%. And Brett Whitten says for all the talk of open weight models and regulation I suspect it's not regulation, but economics that will cause them to become decreasingly important.
+
+To stay within six months of the frontier an open weight model provider would need to spend about 70 billion dollars in research and development in 2027 which is extremely difficult to do if you don't have an attached business model.
+
+Elon says, true. And Wheel shares a remarkably good visual analogy for AI progress. You can see there's 60 triangles 600, 6000 and 60,000.
+
+Elon says, yeah. And Pedro says with loop transformers chain of thought is a country no longer need. And in case you guys didn't know loop transformers reuse the same layers multiple times so the model can think more deeply inside itself without needing extra parameters.
+
+This means it no longer has to ride out step-by-step reasoning which is chain of thought reasoning to get good answers. It handles the thinking internally.
+
+Elon says, still some value to it, but much less. Anyone also reposts this. It says 2027 is going to be wild probably the most unhinged year that any of us have seen.
+
+And David says, asking what humans do in the future feels a misunderstanding of joy and pain. Model joy and pain as equal. Pain that leads to good beats pain that doesn't.
+
+Your favorite song is better than candy. So what will we do? We will seek the greatest joys and the most meaningful pain. And this is mind-blowing.
+
+Anthropic and stand for researchers just modeled 12 trajectories of recursive self-improvement. Even in the only scenario where we avoided a singularity.
+
+AI capability progress eventually stabilizes at 225 times the 2025 rate. That's an entire year's worth of 2025-level AI progress. Every 39 hours, WTF says the poster.
+
+The other 11 scenarios end in a mathematical singularity 4 in 2027 as early as July and 7 in 2028. The projections are based on Anthropic's actual frontier capability data including its internal models.
+
+And this is the chart of the singularity right here. And this was quoted by Sino-cosmicGraphy who says positive feedback at sufficient scale and intensities indistinguishable from eschatology.
+
+And in case you didn't know eschatology is the branch of theology about the last things death, judgment, and the afterlife. Kind of the book of Revelation.
+
+Elon says I read that as scatology at first. That still works. And moving on to politics DEI was intentionally designed to take good jobs away from white men.
+
+When white men cannot find solid employment their value as a potential husband declines leading to delayed family formation and ultimately having fewer children.
+
+And you can see that's as white men lost about a million jobs since February 2020. Elon reposts that. And he also says, true.
+
+And moving on to the media here's who Bill Gates paid in the media. BBC got 64 million. NPR got 26.
+
+The Guardian got 17. And CNN got 4.6 million. Elon says Gate pays them off for positive press.
+
+And Bill Gates is truly evil. When Microsoft co-founder Paul Allen was fighting cancer and going through radiation therapy he walked past Gates office one night and overheard Gates and Steve Ballman plotting to dilute his shares down to almost zero.
+
+When Allen caught them Bill Gates couldn't even face him. He sent Ballmer to apologize instead. Elon says, yeah.
+
+Agreeing that Bill Gates is evil. And this is Bill Gates face as he tried to answer one simple question about why he funded the media. He's scratching his head and he's even more angry giving a side-eye.
+
+Elon says, Paola. And we talked about BBC earlier. They just admitted editing out anti-migration hecklers from their question time broadcast.
+
+John Cleese says the BBC carefully selects what it wants us to know. Elon says, yes. Jason talking about Bill Gates says you can claim it comes with no strings attached but anyone looking at this understands you're reasonably going to pick publications you're aligned with and the folks at the publications will not cover you hard for a few of losing those dollars aka their actual jobs.
+
+It's just a bad idea to fund these media organizations and you should not do it. Buying ads makes slightly more sense because the writers and workers don't know who's advertising, generally speaking.
+
+Elon reposts that. And in the CNBC exclusive we've been looking at Bill Gates says AI has made it possible to break into Bitcoin's cryptographic algorithms.
+
+This was quoted by Tyler who says confirmed liar Bill Gates tells another lie. Elon reposts that. And looking more at the media.
+
+James Cameron says it's not easy to get as many things wrong in one article as they wrapped it in today's piece called How Disney Lost James Cameron.
+
+In this fact-free screed the most egregious error is the statement that I've clashed with Steve Asbell and somehow that was a driving factor behind me partnering with Skydance for my non-Avatar projects.
+
+Steve and I are pals from the old Fox days and we've had an excellent working relationship which includes not only the Avatar films but also our most recent creative collaboration on Painter, a new Fox film for Hulu directed by my longtime second unit director Garrett Warren.
+
+Steve and I steered a major rewrite of the script on that film and worked together closely to guarantee a successful shoot for my friend Garrett. No one spoke with me for Taylor's article or would have debunked any rumors that I have anything but the most respectful and collaborative relationship with Disney on the Avatar sequels and that includes the continuation of that saga when the time is right.
+
+My enthusiasm for the new deal with Skydance is accurately expressed in yesterday's press release and I'd to make clear that it's not necessary to have bad blood at one studio to pursue new opportunities with another.
+
+Elon says how are you feeling about AI and super intelligence these days? And he shares I'll be back at Skydance.
+
+And he also says there are some great Chinese movies. And I bet you guys thought we were done with the Bill Gates stuff. Well, we're not.
+
+Here's Elon comparing Bill Gates to the devil. That's also George Soros I believe Reed Hoffman and Anthony Fauci. Although I'm not sure if this is Reed Hoffman.
+
+Let me know in the comment section below. The caption is evil when I was a child and evil now that I'm an adult. And Bill Gates claims there's no feud with Elon Musk but Ray says my takeaway is that he's still the same hypocrite he's always been dating back to his $500 million short position against Tesla in 2021.
+
+He wants his bullseye. And the telegraph took $8.3 million from the Gates Foundation across three grants 2017 through 2025 including $2.45 million in March 2025.
+
+Carlin ran USAID's economics until he resigned in February 2025. His paper is not peer reviewed. It said there are 625 recorded desks 1800 estimated per the authors based on a 2018 Zambian study that found about three unrecorded desks for everyone recorded.
+
+A State Department answers with a working paper and $1.52 billion for Zambia. The funding trial starts before the buy line. Follow the money before you read the headline.
+
+Anyone reposted that? And we saw yesterday Elon say Gates is such an evil liar's foundation as offices throughout Africa and he has enough money to fund the alleged.
+
+USAID donations to Africa for over 20 years. X-Free's quotes this saying the biggest scam in billionaire philanthropy exposed in two sentences.
+
+Elon reposts that. And Bill Gates argues that cutting US foreign aid will lead to more child deaths in Africa. Elon responded that Gates' personal wealth alone could cover the aid for more than 20 years.
+
+Elon says it's true. And again, for all you guys living in the United States here's a reminder on the USAID cuts. Only the fraudulent parts were cut.
+
+Anything found even slightly useful was transferred to the State Department not deleted. Don't trust the narrative the media is pushing.
+
+Elon says yes. And Ted Cruz says the left loves to demonize Elon Musk but in one year alone he paid $11 billion in taxes. That's more in federal taxes than 15 states collect in total taxation.
+
+Elon says true. And this is Ninthia Rahman's administration. She's very proud of it. Christopher Rufo quotes this saying if you want a picture of the future imagine the HR department stamping on a human face forever.
+
+Elon calls that picture grim. And the mayor-elect Ninthia Rahman just says it just so happens that all of my staff members are women and they'll be on the job with me from day one.
+
+This is what she said as she unveils her first set of senior staff hires. And Wokeness quotes this saying representation matters.
+
+Zero men on the team pointing out the inconsistency. Elon reposts that. And sarcastically Christopher Rufo says the great feminization is a myth.
+
+Elon reposts that. And moving on to crime but your discretion is advised. But here's a cremue study on full encampment removals and their effect on crime.
+
+They say what happens when you rip up homeless encampments and kick the bums out? Crime goes down and it doesn't go anywhere else.
+
+It's a clear win so cities should just do it. Elon reposts that. And Kaizen says every American city should be a place women can walk alone safely at night and a place where there are many children.
+
+Dubai achieved one and two with a 90% immigrant population. Tokyo achieved one with a 6% immigrant population because they have sensible laws and enforce them strictly.
+
+And this is pretty horrific. An African rape gang was just charged with assaulting girls as young as 12 in Vermont. These are the suspects in question.
+
+And another man in New York City was indicted in Queens County for the November 6 brutal murder and violent sexual abuse of a Chinese massage parlor woman named Shaolin Huang.
+
+And you can read the description of what happened to her. It's pretty disgusting. He was charged with murder in the first degree four counts of murder in the second sexual abuse in the first robbery in the first, burglary in the second and criminal possession of a weapon in the fourth degree.
+
+And this is the man right here. Elon reposts that. And this guy's saying guys don't make this about race. And this 1000% has to do with race.
+
+Elon reposts that. And looking at Elon this is the man who they are afraid of. Very scary in his Wario outfit.
+
+And Eva calls Elon America's warrior. Elon gives her a heart and American flag. She also says we stand with you Elon. Elon gives her a heart.
+
+Captain Eli says he's a good man. I love him. Anyone who speaks badly of him is pure evil. This is Elon Musk throughout his life with little X, May Musk speaking on the Trump stage and back in the day.
+
+Elon gives him a heart. And one more look at the Wario costume. Elon laughs at it. And Elon was speaking to Ron Barron.
+
+He said the test of friendship is who supports you when the chips are down and the times are tough and everyone's against you. That's a real friend and that's you Ron Barron.
+
+Elon reposts that. And in 1995 at Rockefeller Center in New York 23-year-old Elon Musk read the draft of his mother's first book and told her this is boring.
+
+Elon, then a student at the University of Pennsylvania asked why 25 patients a day came to see her and said right about that. So she did.
+
+It was encapsulated in the book Feel Fantastic May Musk's Good Health Clinic. She first wanted to call it struggles and survival but her children didn't that title because it wasn't positive enough.
+
+The book came out in December 2019. Her children also shaped her next book. It was called A Woman Makes a Plan. They all said if you're writing a book you have to talk about your struggles.
+
+They also suggested a name change for the book. The moral of the story is that her children are a part of May's stories. From Tosca selling the family home in Johannesburg at 15 so they can move to Canada to 20 years of media attacks on Elon.
+
+This is Elon with his mom as she writes. May quotes this saying thank you for a nice summary of my books and children. And Elon reposts that.
+
+And finally Path of Exile says log in. The Path of Exile 2 full release is now live and officially free to play. Discover the conclusion of the campaign master new classes conquer castles across the atlas and embark on your next adventure in array class.
+
+Elon reposts that. And that my friends is everything Elon said today. We got to hear about Kiko Donchev the Boeing intern who left the company because he was told they don't need disruptors and he now runs every SpaceX launch.
+
+We also saw Elon put the odds of super intelligence by 2028 about 100%. We saw Tesla full self driving is heading to Chile, Colombia, Uruguay and Argentina.
+
+And finally we saw the boring company just finished its eighth Vegas loop tunnel with two additional coming. But anyway that's everything I have for you guys.
+
+If you guys would early access to these videos consider joining the channel as a member. Check out the Elon said 100 t-shirt that helps support the channel.
+
+And if you're interested in SpaceX and Tesla stock I am try Interactive Brokers. And here's why I recommend them.
+
+First cost you pay zero commission on US listed stocks. Second is margin. If you borrow, this is where they shine.
+
+Their pro margin rates currently start around 4.13% and drop as your balance grows. Third is selection. You get a massive range of tradable securities including foreign stocks plus options, futures forex and even prediction markets all from one account.
+
+And your idle cash actually works for you. Interactive Brokers pays high interest on uninvested cash and getting started is easy. There's a zero dollar minimum balance and no general maintenance fee.
+
+If you're interested in learning more consider using the link pinned in the top comment. It truly is the best. But anyway I will see you guys tomorrow.
