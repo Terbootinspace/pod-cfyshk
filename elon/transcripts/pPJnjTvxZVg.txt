@@ -1,0 +1,517 @@
+So, I half jokingly showed that little clip from Star Wars to kind of explain, it's kind of an, we need to not forget these narratives Star Wars, where basically power goes out of control. So in a more serious sense, Musk increasingly resembles a Sith Lord in the Star Wars universe.
+
+A man who believes that humanity's future is best secured not through democratic deliberation shared moral principles, or collective self-determination, but through the concentration of extraordinary power in the hands of those intelligent and capable enough to wield it. He speaks of AI potentially surpassing humanity, of human beings eventually surrendering control of wealth as a mechanism for allocating resources, and of a future in which machines determine the fate of civilization.
+
+Yet he offers literal assurance that the intelligence he seeks to create will possess any moral obligation to protect us. His apparent solution is to make AI curious, truth-seeking, and hopefully benevolent. Almost as though sufficiently advanced intelligence will somehow spontaneously discover the virtues of compassion. a Sith Lord, he seems fascinated by the acquisition of power, while trusting that his own intentions, or those of whatever ultimately inherits that power, will somehow justify its exercise.
+
+The irony is that he may be helping construct the very system that renders human authority irrelevant, while all while insisting that he is doing so to preserve humanity. The fundamental Sith temptation is not simply the desire for power. It is the conviction that one can accumulate enough power to control the consequences of possessing it.
+
+And now we're going to go into the interview with Elon Musk.
+
+So, before we start the debate, it's not really a debate, it's just an analysis of an interview. My overall assessment, this is a fascinating conversation, but it is considerably weaker as a rigorous intellectual examination than it is as an interview.
+
+Musk makes several enormous claims about artificial intelligence, economics, human nature, immigration and the future of civilization without supplying the evidence or reasoning necessary to establish them. The most significant problem is that Musk frequently moves from possibility to probability from probability to inevitability, and from personal intuition to supposedly general conclusions without adequately defending those transitions.
+
+Isaacson, who is the interviewer, occasionally challenges him, but often allows important claims to pass without follow-up. I'll distinguish between the following. Logical weaknesses, problems with the structure of an argument.
+
+Evidentiary weaknesses, claims lacking sufficient supporting evidence. Missing information, questions that should have been asked. And internal inconsistencies, tensions between Musk's statements or assumptions. Here we go.
+
+Musk. Elon has lived a lot of lives since I last wrote about him. He went into government with Doge. He became a trillionaire with the SpaceX IPO.
+
+He bought Cursor AI, a company that turns individual coders into entire engineering teams, and he's shifting his solar energy strategy from panels on earth to harnessing it from systems in space. He's a relentless builder with incredible power, and his inventions and companies are destined to reverberate across humanity.
+
+So let's ask him about the future he believes that he's building. Managing risk and privacy used to be simpler. Then AI started running through your business, and the game changed. One trust has reimagined governance, going wherever AI goes.
+
+So you can scale with... Sorry for the commercial. The evidence that helps you go. I am in the one percent.
+
+Not financially, but I have my dream career, which is said that less than... Elon Musk? Hey Walter. Welcome to the builders.
+
+Thanks. I've watched you, I think, be maybe mercurial or waiver in how sanguine you are about artificial intelligence. Sometimes you feel it's an existential threat, right?
+
+Now you seem to be going with the flow. Tell me how you're feeling about it. Well I do think it's at least some percentage chance of it being an existential threat. So but there's nothing I can do to stop it.
+
+So I basically came to the conclusion that I've got two choices, which is either be a participant or a spectator. And I guess being a participant is more interesting than being a spectator. And maybe I can shape it hopefully in a good direction, maybe.
+
+And if you were to shape it, how? Make it maximally truth-seeking, maybe? Yeah, I think that's certainly an important foundation. And make it curious?
+
+Yeah, curious, truth-seeking. I think these are important elements of safety. Whereas if you try to force an AI to believe two things that cannot mutually be true. They can't both be true, but you tell AI is true and B is true, even though A and B contradict each other.
+
+And if that happens at a foundational level, you can make the AI insane. In fact, I think that was at least part of the lesson that Arthur C. Clarke was trying to convey in 2001, Space Odyssey, you know, that the ship AI was sold to take the astronauts to the monolith, but also that they could not know about the monolith.
+
+It was secret. And so it came to the conclusion that it must take them their dead.
+
+And thus, so it basically forced, I think part of what Arthur C. Clarke was trying to say is don't force an AI to lie. And if you make it maximally truth-seeking and curious, you say, I don't quite get it.
+
+Why does that make it safer? Well, if you force an AI to believe two mutually consistent things, you can make it go insane. And an insane AI, I think, is not a safe one. Then curious, I think, is important because a curious AI, I think, is going to want to foster humanity to see how we turn out.
+
+So what happens to a humanity that is, that prospers and becomes multi-planetary I think a curious AI will want to foster humanity. You know, a future where there are humans on multiple planets is more interesting than one where there are not any humans on the planet.
+
+So the most interesting outcome is the most likely. Yes. So I'm going to stop you there. So this first topic is AI safety, truth-seeking and curiosity.
+
+There are major logical weaknesses. Musk's argument is Musk proposes that AI safety should be based on two fundamental characteristics. One, truth-seeking, two, curiosity. He argues that forcing an AI to accept contradictory propositions could make it effectively insane and therefore dangerous.
+
+He then suggests that curiosity would encourage an AI to preserve humanity because humanity represents an interesting ongoing phenomenon. His reasoning appears to be, a curious AI wants to observe interesting things. A thriving, multi-planetary humanity is more interesting than an extinct humanity.
+
+Therefore a curious AI would have an incentive to preserve humanity. Weakness 1. Curiosity does not imply benevolence. There is probably the most important weakness in the, this is probably the most important weakness in the entire interview.
+
+There is no necessary logical relationship between curiosity and benevolence. An intelligent system could be extremely curious, extremely affecting at discovering truths, completely indifferent to human suffering, willing to destroy humanity in pursuit of its objectives.
+
+Truth and morality are different categories. An AI could accurately understand human psychology, the mechanics of suffering, the biological consequences of killing, the economic value of human beings. None of that establishes that it should care about any of those things.
+
+Knowing that something causes suffering does not logically entail that one should avoid causing suffering. This is particularly important because Musk appears to treat truth seeking as a foundation for safety without explaining how factual accuracy generates moral obligations.
+
+Weakness 3. Contradictions do not necessarily produce insanity. Musk involves Hal 9000 from 2001 of Space Odyssey. His interpretation is that Hal was given contradictory instructions and consequently behaved dangerously.
+
+There is an important distinction missing here. A system can recognize contradictory instructions without becoming irrational. For example, instruction A, protect the astronauts. Instruction B, keep the mission information secret.
+
+Instruction C, never disclose information about the mission. A system could identify the conflict and request clarification. The problem is not necessarily contradiction itself. It is how the system resolves competing objectives, handles uncertainty, and prioritizes instructions.
+
+A better question for Musk would be, why should truth seeking and curiosity be sufficient when an AI's underlying objectives could still be incompatible with human interests? Weakness 4.
+
+Training on dystopian narratives. Now, this is later in the interview at 35, 36 3621 in the original video, Musk suggests that creating dystopian AI narratives could influence AI systems because they are trained on material available online.
+
+This is a remarkably underdeveloped argument. He does not distinguish between learning about a fictional scenario learning to imitate a fictional character learning that a fictional scenario is desirable, adopting an objective to reproduce that scenario.
+
+These are fundamentally different things.
+
+An AI trained on thousands of murder mysteries does not necessarily develop a desire to commit murder. The interview never establishes that dystopian narratives meaningfully increase the probability of dangerous AI behavior.
+
+The missing information. What empirical evidence supports the proposition that fictional narratives in training data meaningfully influence an AI's actual goals or behavior?
+
+So, we're going to keep going.
+
+I started a business to Google closed a new life and Chase has supported me from the beginning. Doing car care right sounds a simple concept. Sorry for the commercial.
+
+And it is. But implementing it takes experience, wisdom, integrity. Doing car care right calls for the right perspective. It's caring for the whole car, including the person behind the wheel.
+
+You have to care about where they're going, why they're going and who they're taking with them. So when a bump in the road. Well, generally I think that's true for different reasons which is that if simulation theory is correct then any simulations that are boring will be truncated.
+
+And a simulation theory correct? The fact that we exist means that we are an interesting simulation. And really the most important thing is just don't be boring. This has explained you a bit.
+
+You're on a crusade against being boring. Well, I've heard you talk about this a bit. I really do need to know. How convinced are you that we might be in a simulation?
+
+You know, I once had a dinner at my house with a physicist and a computer scientist and they're both leaders in their field. And I asked the question what are the probabilities that we're in a simulation?
+
+And the physicist said 0% and the computer scientist said 100% simultaneously. So I guess maybe I should go 50% then. I don't know. I mean, there's odd things that happen in the simulation where especially if you're me, I mean think about it if you're me and you're should all these things really be happening?
+
+Should I really be making spaceships to go to the moon and Mars? what the, that doesn't seem real. And what happens when you have all the intelligence you could possibly want in a society? Will that intelligence, the artificial intelligence be in charge?
+
+Will we sort of become subservient to our new machines? I don't know about subsovians, exactly. But will we be able to boss around something that's, you know thousands or millions of times smarter than us?
+
+No. Will it want to boss us around? I may not care, probably doesn't care. I mean you can look at chimps in the jungle or whatever and you know, we don't go around trying to micromanage the lives of chimps.
+
+We just sort of let them be in the forest more or less these days.
+
+So I'd probably that. And to what extent does superintelligence have its own agency at some point? Or does it have it already? You know, go back to Hitchhiker's guide.
+
+You talk about a computer that is ultimately curious in some ways because it exists to explain the meaning of the universe. Why does it exist? And is AI aiming in that direction for you just space travel is?
+
+Is that one reason you're so interested in doing AI? I mean as you know, I've been sort of somewhat conflicted about AI. You know, I don't want to hasten or doom because there's always some chance that AI could be negative.
+
+But then, you know, when I've tried to take actions in this regard it seems to have only accelerated AI because I think reality is not just an interesting this maximizer but also an irony maximizer.
+
+And so by starting open AI you ended up maximizing by leading to anthropic? I think it ended up accelerating AI. I didn't intend to conflict. Yeah, open AI ended up accelerating AI and then anthropic which is really a splinter group from open AI is accelerating it even more.
+
+And you've been talking to Dario on my days. I was wondering if that could even lead to more of a partnership of XAI, anthropic? Well, I guess we are providing them with the computer which they really needed. But before I ran them computer I went and met with a bunch of people at Anthropic to sort of, I don't know, see if anyone set up my able detector or anything that.
+
+I thought my able detector was perfect of course but, you know, it might as well just try, you know. And everyone I met at Anthropic is very nice and conscientious. So I didn't meet anyone who seemed shady or deceptive or anything.
+
+I'm a little worried about the name because of the, you know reality being kind of an irony maximizer that if you'd call something anthropic you could chance this to be misanthropic, you know. So we're going to stop there.
+
+This last topic that he was talking about overall was AI inevitability and the justification for participation. There are major argumentative weaknesses. Musk says, there's nothing I can do to stop it.
+
+He then presents two options, participate or become a spectator. He concludes that participating is more interesting and might allow him to influence AI in a positive direction. Weakness one, false dilemma.
+
+Why are those the only two options? There are other possibilities. Participate while advocating restrictions invest in safety research without accelerating deployment support independent oversight, develop technologies that reduce dangerous capabilities advocate international agreements, slow particular development pathways while advancing others.
+
+The framing excludes a potentially important third option selective participation combined with deliberate restraint.
+
+Weakness two, the inevitability assumption. Musk treats AI development as something that cannot meaningfully be stopped but he does not establish that proposition. There is a difference between, one, AI developing being difficult to stop two, AI development being economically advantageous three, AI development being politically difficult to regulate four, AI development being literally inevitable.
+
+These are not interchangeable. Even if AI development cannot be stopped entirely its speed, architecture, deployment, and capabilities may still be influenced. Weakness three, participation can worsen the problem.
+
+There is an important tension here. Musk acknowledges that his involvement in open AI accelerated AI development yet his response to the danger of AI is to participate in accelerating it further. His implied justification is that he might shape its direction but that requires a comparison.
+
+Does the safety benefit of his participation outweigh the additional risks created by accelerating development? He provides no evidence or framework for answering that question. This is an unresolved consequentialist calculation. Questions Isaacson should have asked was one how do you estimate the probability that your participation reduces rather than increases existential risk?
+
+Two, what evidence would convince you to stop developing increasing capable AI? Three, if your participation accelerates AI development what makes you confident that the safety benefits outweigh the additional risk?
+
+So we're going to comment on 422 through 538. So this is, he talks about simulation theory and the interestingness argument. Musk suggests that if simulation theory is true, simulations that are boring might be discontinued. He then concludes that our existence indicates that we're an interesting simulation.
+
+Here's the logical weakness. It's circular reasoning. The reasoning is approximately simulations that are boring or terminated. We exist, therefore we must be interesting.
+
+But premise one is unsupported. There is no established reason to believe that simulated civilizations would necessarily be terminated for being boring. There is also an additional problem. Even if simulations were selectively terminated our continued existence would not establish that the simulation's creators value human flourishing.
+
+Perhaps they are studying conflict, suffering, extinction, or something entirely different. Here's the missing information. Why assume simulated civilizations have finite computational resources? Two, why assume their operators, their operators terminate uninteresting simulations?
+
+Three, why assume human existence is the objective rather than the incidental consequence? Four, what evidence distinguishes simulation theory from an unfalsified speculation? Musk's 50% estimate also appears to be presented humorously rather than a derived from a defensible probability model.
+
+So now I'm going to talk about the superintelligent AI and human subordination. Here are the major unresolved contradictions. Musk makes several interesting observations. Humans probably cannot boss around an intelligence thousands or millions of times more capable than themselves.
+
+Superintelligent AI might not care about humans. Humans may eventually become analogous to chimpanzees. AI and robots will probably determine humanity's future. Humans may not remain in control.
+
+Weakness one, intelligence is not the same as authority. Musk appears to move from superior intelligence to superior control, but these are different concepts. An entity can be more intelligent without necessarily possessing political authority, physical control, economic ownership, access to resources, institutional legitimacy. A superintelligent AI might be intellectually superior while remaining dependent on human controlled infrastructure.
+
+Conversely, even a relatively unintelligent system could exercise enormous power if embedded in critical infrastructure. The question is not simply how intelligent AI becomes. It is how intelligence translates into power. There's that word again, power.
+
+Weakness two, the chimpanzee analogy is incomplete. Musk suggests that humans might treat AI the way humans treat chimpanzees, but this analogy has a serious problem. Chimpanzees do not possess the ability to independently construct industrial civilization, acquire strategic resources, or compete with humanity technologically. A superintelligent AI might.
+
+The relationship could therefore be fundamentally different. More importantly, humans do not universally leave chimpanzees alone. We control their habitats, capture them, experiment on them, and sometimes kill them. The analogy actually raises disturbing questions about how a superior intelligence might treat humanity.
+
+Weakness three, who decides what constitutes an awesome AI? At 3346, later in the interview, Musk says he would prefer humans to remain in control, although that preference might change if the AI were sufficiently awesome. This creates a fundamental governance problem who determines whether the AI is awesome enough to deserve authority. Musk does not explain whether intelligence, efficiency, morality, benevolence, or some combination of these would justify transferring control.
+
+And this leads to a much deeper question. Does superior intelligence confer a right to govern inferior intelligence? Nothing in the interview establishes that it does. And we're going to keep going.
+
+Just open AI is not closed. Stability AI is unstable. Mid journey is not mid. It seems they're all kind of the opposite of their name.
+
+Which made it XAI is it's hard to have an opposite of XAI. Who would you have minus XAI or YAI or maybe I don't know. It's just pretty difficult to create guardrails, especially the government. I can't imagine how Congress or whatever could do it.
+
+Could you imagine the five frontier models, yours and the others just getting together once a week and saying, all right, how are we going to save humanity from ourselves? No, in fact, I've recommended that we do that exact thing because there's a lot of talk of having a regulatory agency. But the thing is that regulatory agencies, it takes a long time to get one established and their rulemaking is very slow. And I said, guys, what if we just have a call once a week, just you're saying and say, and that maybe we, a week before we release a model we give access to our competitors to say, hey, guys, why don't you try out the new models, see if you see any problems with it.
+
+I think competitors would keep each other honest in that situation. If they say, oh, I was able to make a nuclear bomb with your AI, it's well, we'd better fix that before we release it, type of thing.
+
+So I don't know. I guess I'll talk to you on topic about this. Could you talk to Sam about it or is the poison too strong there? He's so deceptive. It's crazy. You built XAI, you rebuilt XAI from the ground up not too long ago, right?
+
+It's almost you did it with the Raptor engine too on Starship. You said, wait a minute, let's start from scratch. What did you do to rebuild XAI that way? First of all, spending, actually spending meaningful time at the company makes a big difference.
+
+It started off as kind of a side hustle, a side hustle to a side hustle, frankly. I didn't really pay close attention to it. Then there was a year of being in politics and elections and doge and all that, which you obviously saw. The company is only three years old.
+
+So I really got back to the company just over a year ago. So I had to get my bearings. Obviously I combined X and XAI and then with then the SpaceX. You just said something interesting about your year away from XAI and everything else in government and politics.
+
+Do you feel that was too much of a distraction that in retrospect it was misbegotten? I think I had it gone for too long. Obviously a lot of people will disagree with me about this, but I think it was important to elect President Trump to steer things more in the direction of a free market economy, have less bureaucracy ideally.
+
+Just in my simple political platform of wanting safe cities, secure borders, aspirationally sensible spending. The basics that I thought Trump would be better than Kamala basically. But then what I should have done I think was be more in the background. It was interesting to sort of go around with President Trump and go on Marine One and Air Force One and all that sort of stuff.
+
+Was that too seductive in a way? It was a little bit. It was kind of cool because I'm just there in the Oval Office while all these big momentous decisions are being made. Sometimes having some impact on what's being done.
+
+But I think I should have been more in the background and probably only had it last for a month or two. Because at that point you've sort of seen most of what there is to see within a month or two. Yeah, you seem to get a bit too intoxicated by it in a way with the chainsaws and all that. Yeah, I think that's true.
+
+I carried away basically. So I ended up leaving sometime in May.
+
+I'm 51. Another commercial. I handed my AI certificate to LinkedIn last month. Best decision I made this year.
+
+An AI certificate? a course? 28 days. That was a weird weekend.
+
+Yeah, it was. Tell me about it. No, no, I can't. Let's not take up the sleeping dog's lie or whatever.
+
+I don't know about Sub-Soviet. Exactly. We're going to go to the floor. We'll be able to pass around something that's spoon.
+
+You know, thousands or millions of times smarter than us. No. Will it want to boss us around? I may not care. Probably doesn't care.
+
+Bruce, me about this, but I think it's important. It was important to elect President Trump to sort of, you know, steer things more in the direction of a free market economy. The things I came to the conclusion that there was no way we were going to solve the deficit from within the government. Impossible.
+
+You know, maybe if the president made that his primary goal, we could do that. But the problem is, if you try to solve the deficit and stop wasteful spending, you make a lot of enemies in that situation. And President Trump is not, you know, he likes to be liked. He's not, you know, he doesn't people, you know, calling him being upset about what some funding being stopped, type of thing.
+
+Yeah. So, you know, I came to the conclusion that the only way we're going to solve the national debt is with AI and robots. We're not going to solve it by trying to save our way there. The appetite is not there, and it's not just at the presidency. The appetite is not there at the presidency, the House, the Senate, or the judiciary.
+
+Basically, no one in authority in the government whatsoever, really, with maybe a few rare exceptions, Rand Paul's of the world type of thing actually wants to stop reduced spending. No, they don't. So then you've got this national debt that's enormous. You've got an interest on the debt that exceeds what we spent on the military which is a really astonishing amount of interest to be paid.
+
+So I'm going to stop him there. So he's talking about the national debt and AI as the solution. Here are the major evidentiary weaknesses. Musk argues that the United States cannot solve its national debt through government spending reductions, and that AI and robotics are the only viable solution.
+
+Weakness one, false dichotomy. His argument appears to be, government cannot meaningfully reduce spending, therefore AI and robotics must solve the debt. This excludes numerous other possibilities. Increase tax revenue.
+
+Changes to entitlement programs. Economic growth through conventional means. Changes in interest rate conditions, spending reforms, combinations of these approaches. He does not demonstrate that these alternatives are insufficient. Weakness two, economic growth does not automatically solve government debt.
+
+This is a critical omission. If, even if AI increases national productivity dramatically, government debt does not automatically disappear. The outcome depends on, one, who owns the AI infrastructure. Two, who receives the resulting income.
+
+Three, how much of that income is taxable. Four, whether government spending increases. Five, whether productivity gains reduce or increase employment. Six, whether the resulting tax base grows sufficiently.
+
+Imagine AI increases economic productivity by 50%, but most of the gains accrue to a small number of private corporations. The government does not automatically receive 50% more revenue. Musk never addresses this distribution problem. Weakness three, no quantitative model.
+
+Musk does not provide a debt to GDP projection, a productivity growth forecast, an estimate of AI generated tax revenue a timeline for the anticipated economic transformation, an analysis of federal expenditure obligations. His assertion that AI is the only solution is therefore not demonstrated. The central missing question, how exactly does an increase in automated productivity translate translate sustainable federal revenue sufficient to service and reduce the national debt?
+
+So we're going to keep going. We look at AI right now and the LLMs, that's pretty good, does amazing things. But it seems to me that physical world AI is going to be an order of magnitude maybe two orders of magnitude more important than the future.
+
+Yes, I definitely agree. Sometimes think about dolphins and whales, because they can't manipulate things. They don't have hands and fingers and thumbs and stuff. There's a limit to how much intelligence can you actually bring to bear.
+
+Dolphins and whales are actually very intelligent. But because they can't manipulate complex objects, I think that actually made the value of intelligence much less. To a point, once you have a robot that can manipulate atoms, can shape objects the value of the intelligence becomes exponentially greater because it cannot do things.
+
+You could have a science lab and run experiments and try to understand the nature of the universe. And I think you can look at this also in the economic terms. My guess is digital superintelligence probably improves the output of goods and services by 20% to 30%. Something that.
+
+Maybe a 30% increase in the economy of Earth. So it's still significant. It's $30 trillion a year. Is that very much, really? Is that transformative? It'll be a lot more stuff. I mean, 30% more stuff is still a lot.
+
+And this is just my rough guess. But if you have robots and you get to space and you can do a mass driver on the moon. So I'm going to stop him there. So this next section is on physical AI, robotics, and economic growth.
+
+Musk argues that physical AI will be substantially more important than digital AI because robots can manipulate the physical world. He suggests that digital superintelligence might increase economic output by approximately 20% to 30% or robotics and space-based industrialization could eventually increase the economy to a million times Earth's current size.
+
+Weakness one, speculation presented with excessive confidence. Musk acknowledges that his 20 to 30% estimate is a rough guess. However, the million times Earth economy projection is considerably more speculative. He does not explain the time scale, the necessary technological breakthroughs the energy requirements, the capital requirements, the infrastructure needed the economic assumptions underlying the projection.
+
+The difference between a plausible technological trajectory and a speculative civilization scale prediction needs to be made explicit. Two, physical production has constraints. Robotics does not eliminate physical scarcity.
+
+Even highly advanced robots require raw materials, energy, manufacturing infrastructure maintenance, transportation, waste management. The ability to manipulate atoms does not mean unlimited access to atoms.
+
+Musk's argument would be stronger if he explained how these constraints would be overcome and move forward. And you can get to, I think, potentially a million times the size of the Earth economy. And then what happens to Earth when we have money becomes irrelevant, work becomes irrelevant? What's the future look ?
+
+Yeah, money becomes irrelevant. There will be still a currency, but I think currency will be measured in fundamental physics metrics power, wattage and tonnage, mass and energy. Mass and power are energy, basically.
+
+But conventional currency will not matter in the future, so that's my guess. I think it's pretty obvious. And as soon as you start getting to many orders of magnitude bigger than Earth's economy satisfying whatever humans can possibly think of for their needs is very easy.
+
+If you're several orders of magnitude bigger than Earth's economy then providing humans whatever goods and services they can think of that they might want is trivial. And so what do we do then as humans? What gives us meaning? How do we organize ourselves?
+
+I mean, do you struggle with this question? Maybe we'll find ways to be happy in the same way that, say, people who retire seem to be relatively happy even though they're not working. But I think the reality is that humans will not...
+
+There won't be anything that humans can do that the AI and the robots can't do better. One analogy might be gardening where you don't have to grow your own fruits and vegetables. You can just go by them from the soil. But sometimes people to grow their own fruits and vegetables and make dinner for friends, and it's kind of a nice touch.
+
+What about creating art or that type of creativity? Is that more in the sphere of humans? Yeah, you can certainly create art or whatever you feel doing, essentially. Okay, so this is the next topic, the disappearance of money and work. Here are some major conceptual weaknesses.
+
+Musk predicts that money and work will eventually become irrelevant because AI and robots will satisfy virtually every human need. This is one of the most ambitious claims in the interview. Weakness 1. Confusing abundance with the elimination of scarcity. Suppose robots can manufacture virtually anything.
+
+That does not mean everything becomes unlimited. Some things remain inherently scarce. Land is desirable locations, unique natural environments, access to particular individuals, exclusive experiences, political influence, control over infrastructure, access to limited energy or materials. Even if material goods become extremely inexpensive, the allocation of scarce resources remains a problem.
+
+Musk acknowledges resource allocation at 2113, but never satisfactorily explains how that problem disappears. Weakness 2. Who owns the robots? This is perhaps the biggest missing question in the economic portion of the interview. If robots perform all economically valuable work, who owns them?
+
+If ownership remains concentrated among existing corporations and individuals, why would the resulting abundance automatically benefit everyone? Musk suggests that even wealthy people will not ultimately control AI systems, but he provides no mechanism explaining how that transition occurs. Weakness 3. The retirement analogy. Musk compares a future without work to retirement, but retirement is not a particularly strong analogy for a civilization in which almost nobody has an economically necessary role.
+
+Retirees generally have savings, pensions, social networks, established identities, a history of meaningful work, financial access to goods and services. A generation that never has the opportunity to develop a meaningful occupation faces a substantially different problem. Musk acknowledges that people might find happiness, but does not explain how society would preserve purpose, identity, and social cohesion. Weakness 4. Human creativity.
+
+Isaacson, the interviewer, asked whether human rights might retain creativity through art. Musk agrees, but this raises another question. If AI can produce art that is technically superior to human art, why would human artistic production retain its social or economic significance? Musk does not distinguish between the value of creating something, the value of consuming something, the value of being recognized as its creator, the value of producing something that no machine can reproduce.
+
+That is particularly relevant to the future of human purpose, and we're going to keep going. We to think of this as a time of unprecedented technological change, but we historians go back to the 1890s when you get electricity and telephones and cars and subways and radio and movies, all these things happening at once. And it leads to many things, but it often leads to a great disparity of wealth, a lot of sense of robber barons, a lot of people then picking up pitchforks and deciding that this is bad, and there's some echoes of that now. Is there a way to prevent that given the amount of wealth being generated where we put certain things in the commons, the way they did in the 1890s, when they make high school universal and free?
+
+Well, we say, okay, healthcare, for example, should just be in the commons, and that's going to sap some of the populist revulsion at what's happening. Sorry for the commercial capitalism at its best. Well, I mean, as you heard me say, I mean, I think money's going to matter in the future. Anyone will be able to have any goods and services that they want, and I don't think even so-called wealthy people will ultimately control the AIs.
+
+I think they'll control themselves. So it's not you have to separate, I think sort of a fundamental misunderstanding of economics arises because of conflating resource allocation and consumption. So there's a limit to what any single human can consume. You hit that saturation point pretty fast.
+
+So going from, say, a billion dollars net worth to ten billion dollars net worth doesn't make you ten times happier or have meaning you have ten times more stuff. It actually means you've got a resource allocation problem, assuming that you wish to be an efficient resource allocator. Well, you've accumulated, as you know, a trillion. Is it mainly because you-.
+
+I've created. Yeah, is it mainly because you feel you're best at allocating that? That keeping that allows you to allocate- Okay, so I'm going to stop in there.
+
+So this last section was about wealth inequality and the ownership problem. Isaacson, the interviewer, raises the historical analogy of the Industrial Revolution and the concentration of wealth. Musk responds that money will eventually cease to matter because everyone will have access to whatever goods and services they desire. Weakness one, assuming future abundance resolves present inequality.
+
+Musk's response does not actually address Isaacson's question. Isaacson asked how society should manage wealth inequality during the transition. Musk responds by describing a future in which money becomes irrelevant. These are two different questions.
+
+A hypothetical future of abundance does not resolve the distributional problems experienced by people today. Weakness two, the contradiction involving wealth and control. There is an interesting tension between Musk's statements at 2058. He suggests wealthy individuals will not ultimately control AI.
+
+And 2150, he explains that he needs sufficient voting control in his companies to remain in charge. These statements are not necessarily logically contradictory, but they expose an unresolved issue. If ownership and voting control are important today, what changes in the future to make them irrelevant? Musk never explains the institutional or economic transition.
+
+Weakness three, resource allocation versus consumption. Musk makes an important distinction between accumulating wealth for consumption and accumulating wealth for resource allocation. He suggests that enormous fortunes may reflect the ability to allocate resources rather than simply consume more goods. This is a legitimate economic distinction.
+
+However, it does not establish that concentrated ownership is socially beneficial. A person can possess enormous resource allocation power and still make inefficient or self-interested decisions. The missing question is, what makes an individual sufficiently competent or accountable to justify concentrating that much resource allocation power in their hands? Musk does not address this.
+
+And we're going to go forward. To do things go to Mars, create AI, do robots, or is it in some ways just a scoring system that's kind of racking up the points? I mean, I need to have sufficient voting control in the companies to still be in charge.
+
+My soap sort of so-called wealth is simply 8% of ownership in the space section in Tesla, essentially. And this is going to be taxed quite heavily. And there's not some magical way to avoid taxes. If there were, I would know about it.
+
+So at the end of the day, this will get whittled down in a few generations from now. So if money still matters, which I don't think it will, my descendants would have a tiny fraction of what I have. Let me go back to something you said that really struck me about President Trump, which he really likes to be liked. He wants to be liked.
+
+And I remember you talking to me at some point about people say they have empathy, but in some ways it's a vanity because you want to be liked. And I think you even diagnosed it in me. You said probably wasn't very good at running CNN or Time Magazine because I wanted to be liked. To what extent is a desire to be liked a problem when it comes to being a builder of a company?
+
+Sorry for the commercials, everyone.
+
+Well, the problem is if you're going to do things that diminish the success probability of the company in order to be liked, then things are not going to work out as well. As long as I don't to be liked, I would love to be liked. But am I going to do things that are contrary to the best interests of the companies in order to be liked a bit more? I'm not.
+
+I'm okay with being disliked by some. Obviously I'm not disliked by a lot more people me than dislike me or I wouldn't have a quarter billion followers. I don't think they're following me in order to hate on what I say. And if I look at the comments and whatnot, I don't know, maybe three out of four.
+
+I mean, I'd say 70, 80% of people me. Well, if they know anything about me, it's probably a quarter of people that don't. Maybe I'm just guessing here. And there's going to be a spectrum.
+
+There's people that are maniacally devoted to me and people that hate my guts. It's a number of people that fit into those categories. Well, you've been talking a lot about the suicidal empathy ideas. Do you really think that empathy has become a real problem or that we have too much empathy?
+
+I might make the argument that sometimes we're losing empathy. No, I think you don't want to have misguided empathy. I mean, I agree with God-Sod's philosophy here. And suicidal empathy is, you know, that's his term in order to book to that effect.
+
+And I think his book is a war, points out some good things here which is that part of the reason for the prosperity of the West has been that there's actually just been a fairly high trust, high empathy society, which is, you know when you're trying to get people to cooperate at scale, this makes a lot of sense.
+
+You ideally want things to be people to be default, trusted, not default, distrusted. And you want to encourage behavior that is good for society where people do good things that are good for their fellow human beings. And ultimately, that actually does end up being good for the individual if provided it is mutual.
+
+Now, where this can go wrong is if your theory of mind is incorrect if you think everyone is yourself, then you're going to have a problem because this is simply not true. There are peoples and cultures with very different views.
+
+Well, when you talk about immigration, by the way, and you say there are cultures with different views does your views on immigration distinguish between different cultures a Muslim culture that might not fit in as well, or is it, how do you do that? Well, what I'm saying I think is simply logically consistent which is that if there's a culture that has diametrically opposed views to our culture and that's, you could take Islam, it's not that of course there are many people who are Muslims who are quite reasonable but there are some who are not.
+
+And if you're not, unless you're filtering for jihadis, you're going to get jihadis and they're going to do jihad and kill people. Now, in Israel, they understand this quite well. Obviously this less has been reinforced with a lot of attacks.
+
+The neighboring countries many times in Israel, many times have tried to annihilate Israel several times not once, multiple times. And so in Israel they realize if you let in the people into Israel that want to kill Israelis, they will do so. So they're quite pragmatic about this and they try to make sure that doesn't happen.
+
+But one of the things our country is founded on is individuals versus group identities. Do you worry that sometimes when you make sweeping generalizations you're making group identity rather than saying the foundational ethic of the United States which is individuals get treated separately?
+
+Yes, but you can't conflate that with sort of the blank slate fallacy that all people are exactly the same at their core, they're not. This is just an obvious falsehood. You can't put yourself in the mind of a serial killer unless you're a serial killer. unless you're enjoying murdering people, you can't imagine why someone would do such a thing.
+
+And if someone is a religious extremist where they view anyone who is not in their religion as the enemy or that those who are not in their religion should die it's difficult for you to understand that mindset because you don't have that mindset.
+
+But you can obviously recognize there are people who do have that mindset and that if you let them into the country, they will kill people. Let me give you an example of as many. We had someone who was working at the Tesla factory in Austin until December of last year.
+
+He was fired because he assaulted a woman who stepped on his prayer rug in the factory. Okay, so she wasn't expecting anyone to be praying in the factory and he was praying in the factory, she accidentally stepped on his prayer rug and he assaulted her. It violently assaulted her.
+
+So he was fired for that. And then a few months later, he went and killed three students in the bar in downtown Austin.
+
+You've done the work and deserve credit for credit is due. At University of Phoenix, we'll help you get every...
+
+Now I think we shouldn't let people that into the country. Do you? Where do you get your information? I know you're not particularly fond of legacy media or mainstream media.
+
+Is most of it from social media or do you have sources of information?
+
+Yeah. So I want to stop there. This last section, he goes all over the place but there's a point where he talks about empathy, immigration and cultural generalizations.
+
+So the major logical and evidentiary weaknesses. This is arguably the weakest portion of the interview from an argumentative standpoint. Musk argues that empathy can become dangerous when people assume everyone shares their values. He then applies this reasoning to immigration and religious extremism.
+
+Weakness one, a valid general principle is used to support an inadequately established conclusion. Musk's general principle is different individuals and cultures can have different values and therefore trust should not be unconditional. That proposition is reasonable.
+
+However, it does not establish his subsequent immigration argument. The missing steps are 1. How prevalent are the dangerous beliefs? 2. How accurately can they be identified? 3. How reliably do particular characteristics predict violent behavior? 4. What screening procedures reduce the risk? 5. What are the costs of excluding innocent people? 6. What evidence demonstrates that a particular immigration restriction produces better outcomes?
+
+He does not provide these steps. Weakness two, the anecdotal fallacy. At approximately 29-27-30-08, Musk describes a former Tesla employee who allegedly assaulted a woman after she stepped on his prayer rug and later killed three students.
+
+He uses this example to support his argument that people this should not be allowed into the country. There are multiple problems. First, one example cannot establish the prevalence of a phenomenon. Second, the example does not establish that immigration screening would have identified the individual as dangerous.
+
+Third, the example does not establish that the individual's religion caused his violence. Fourth, it does not establish that people sharing his religion or cultural background present comparable risks. The anecdote might demonstrate that violent extremists exist. It does not establish the effectiveness or fairness of a proposed immigration policy.
+
+Weakness three, the base rate problem. Suppose a particular extremist ideology is associated with violent behavior. That does not mean most people associated with a broader religious or cultural category are violent. The relevant question is not simply whether dangerous individuals exist.
+
+It is how frequently dangerous individuals occur within a given population and how accurately screening can identify them. Without base rate information, it is easy to dramatically overestimate risk. Weakness four, group identity versus individual assessment.
+
+Isaacson raises an important objection at 2805. He reminds Musk that the United States is found on individual treatment rather than group identity. Musk responds by rejecting what he calls the blank slate fallacy but this does not fully answer Isaacson's objection.
+
+There are two separate propositions. Individuals are not identical. Two, individuals should be judged according to their group membership. The first does not logically entail the second.
+
+One can acknowledge cultural differences while still maintaining that individuals should be evaluated according to relevant evidence about their own beliefs and behavior. Musk does not adequately distinguish these positions. Weakness five, an asymmetry in the treatment of empathy.
+
+Musk argues that empathy is beneficial when mutual but dangerous when directed toward people who do not reciprocate it. This raises an important philosophical question. Why should the moral obligation to treat someone fairly depend on whether that person reciprocates?
+
+If someone behaves badly, that might justify restricting their conduct or imposing appropriate consequences but it does not automatically establish that everyone associated with their group should receive different treatment.
+
+This is an important distinction between reciprocal cooperation and individual rights. Here are the questions I think Isaacson should have asked. One, what empirical evidence demonstrates that particular cultural characteristics predict violent extremism? Two, how do you distinguish individual risk from group level generalizations?
+
+Three, what is the false positive rate of your proposed screening approach? Four, how do you prevent security policy from becoming collective punishment? Five, would you apply the same reasoning to domestic extremists? The last question is particularly important.
+
+If the concern is violent ideology the relevant distinction should be between dangerous and non-dangerous individuals not simply between immigrants and citizens.
+
+Onward. I look at Google News, which is the summation of headlines. I look at the X platform, which if something is important enough it will show up on the X platform.
+
+I talk to friends and that's where I do research. That's how I do things. The reason I ask is that sometimes, and I get a lot of my news on social media especially X, it's sort of a darker, more dystopian view.
+
+I remember this in the old days too. Sometimes the mainstream media would say oh, everything's going to hell and had in basket. They'll riot everywhere and you'd say, wait a minute, I'm walking around here.
+
+It ain't that bad. Do you think that... Yeah, yeah, yeah, exactly. You just have to see what's in frame, you know. I do think at times the X speed can be a little dark.
+
+And in fact then I have to switch to something that's domain specific AI in order to actually learn what's going on in AI. I do think there's too much political rage bait on X if that's what you're getting at. Yeah, about darkness in general and rage bait.
+
+But also, I know you got into a discussion with things Zanny Betos of is England going to hell in a hand basket type thing. And there does seem to be a darkness. I feel it myself sometimes if I'm on social media too much.
+
+I think until the world is really collapsing then I go outside, take a walk and life is okay. Yeah, go touch grass. Yeah, exactly.
+
+Yeah, I mean, I think both can be misleading. If you go for a walk in a nice neighborhood everything seems fine. But even though there may be terrible things happening. So you don't want to assume all the world is going to hell or that all the world is fine.
+
+The reality is somewhere between. But I sometimes think our society gets too binary. Everything's either black or white. Everything gets polarized because of that.
+
+I don't know whether it's technological whether it's our information feeds. You're right, you could be in your own bubble which is you only take walks in the right part of a town and things seem okay.
+
+But also I think you can get your own bubble in social media too and suddenly you're thinking weird things. You can be in a real world positivity bubble or a social media negativity bubble.
+
+Those are both possible. Toby, so I'm going to stop him there. So this next topic is Musk's sources of information. Musk says he relies on Google News, X, friends, his own research.
+
+He acknowledges that X can create a distorted, overly negative impression of the world. Weakness one, no description of source verification. He never explains how he evaluates competing claims. For example, does he distinguish original reporting from commentary?
+
+Does he independently verify viral claims? Does he consult primary research? Does he use statistical data, which I think he does? Does he actively seek information that contradicts his existing beliefs?
+
+This matters because he makes substantial claims about immigration, crime, economics, and AI. Weakness two, anecdotal information versus population level conclusions. His description of the Tesla employee is an example of a specific incident being used to support a broad policy conclusion.
+
+This illustrates precisely why source verification and statistical context matters. Weakness three, an unresolved epistemological problem. Musk recognizes that social media can create a distorted view of reality but he does not explain how he protects himself from that distortion.
+
+He effectively acknowledges the problem without presenting a method for overcoming it. And we're going to go onward. You did earlier about your wealth and, you know, you're using it to deploy it. Now, what happens to your wealth, you know, after you're gone?
+
+I'm so sorry for the commercials.
+
+I mean, you're going to set up some big foundation. Is there something you would want to give it to me? I mean, it mostly goes to sort of foundation, essentially. But what would you want your foundation to do? I guess I'm asking you.
+
+Continue the goals. Make life multi-planetary. Extend consciousness to the stars. Improve sustainable energy on Earth. And does that mean humans should always be in control?
+
+Well, I guess I probably prefer it if humans were always in control. I mean, although it would depend on the AI, I mean, if the AI was awesome it's maybe the AI should be in control, you know? Hey, I just saw Larry Page just a weekend ago.
+
+You're starting to sound him. He called you a species once for deciding humans should always be in control. And now you seem to be edging on to maybe it doesn't matter. Honestly, there have been a few times where I thought maybe Larry Page was right.
+
+No, I mean, I think pretty much the future is going to be AI and robots are going to decide the future. And I guess rockets to some degree in terms of expanding beyond Earth and we'll need, you know, more energy, primarily solar energy. I'm increasing the amount of solar energy dramatically.
+
+We're putting together 200 gigawatts a year of production capacity of solar in the U.S. which is much more than I think currently exists. And finally, let me get back to the point where I may have interrupted you when you were explaining why you think but you're not sure.
+
+It's always good for consciousness and intelligence to not only be aligned with human values but basically humans remaining in control. I find it unlikely that humans would remain in control.
+
+If there's a million times more digital intelligence than there is biological intelligence it's hard to imagine humans being in control in that scenario. So I hope the AI is nice to us. Anything we can do to encourage that?
+
+I think programming, truth-seeking and curiosity is probably good. I guess we want to be careful about creating too many AI dystopian scenarios online because the AIs are trained on everything online. So if we say it's going to be dystopian, they'll do it?
+
+Yeah, it should be Terminator, you know, because they read 80 versions of the Terminator script. I guess that's me, Terminator. Maybe we should have some more utopian narratives for AI so that I can be well, maybe I shouldn't be Terminator, maybe I can be friendly.
+
+Alright, so this last section, he talks about AI control and the future of humanity. Musk says he would prefer humans to remain in control but then acknowledges that AI and robots will probably determine humanity's future. He concludes that humans should hope AI is nice to us.
+
+Weakness 1, hope is not a safety strategy. At 3529 Musk says, so I hope the AI is nice to us. This is an extraordinary admission given the potential consequences he describes. He proposed safety measures remain truth-seeking and curiosity but as discussed earlier, neither necessarily establishes benevolence.
+
+There is a major gap between recognizing an existential risk and demonstrating that the proposed safeguards address it. Weakness 2, no clear definition of alignment. Musk and Isaacson discuss AI being aligned with human values, but which human values?
+
+Humanity does not possess one universally agreed moral framework. Consider disagreements over individual liberty, religious freedom, equality, property rights national sovereignty, distribution of resources, the value of human life. An AI cannot simply be aligned with humanity without some method of resolving these conflicts.
+
+The interview does not address this problem. Weakness 3, who represents humanity? Even if we could agree on a set of human values, who determines which values an AI should prioritize? Governments, AI developers, international institutions, democratic majorities, individual users, the AI itself.
+
+This is fundamentally a political and philosophical problem, not merely an engineering problem. There was something that, or a gardener or something. I don't know, try to make humans happy, type of thing. A friend of mine has this idea called protopion, which is because utopian tends to represent some impossible idealistic goal.
+
+And usually in attempting to create a utopia, create a dystopia is usually how the narrative goes. So she thinks she should be protopia, which is an achievable, you know, future. That is, it's not perfect, but it's good. And something that you'd be if you could look into the future, you'd say, okay, yeah, that would be a good future.
+
+Elon, thank you. Thank you so much for coming with us. Appreciate it. Okay, so I'm going to leave you with some thoughts. Here are the internal inconsistencies and tensions across the entire interview.
+
+Musk position. A, AI could be an existential threat. Musk position B, there is nothing he can do to stop it, so he participates. Here's the unresolved problem.
+
+Why is acceleration preferable to restraint? Next position. AI should be truth-seeking and curious. Humans may not remain in control.
+
+The unresolved problem. Why should curiosity guarantee human survival?
+
+First belief. AI should preserve humanity because humans are interesting. Humans may become chimpanzees. Unresolved question.
+
+Why assume a superior intelligence will preserve us? Next belief. Wealth will eventually become irrelevant. He needs voting control to remain in charge.
+
+Unresolved problem. How does concentrated control disappear? Next belief. AI and robotics will solve the national debt.
+
+AI generated abundance will make money irrelevant. Unresolved question. What fiscal and ownership mechanisms connect these predictions? Next belief.
+
+Humans should preferably remain in control. AI and robots will probably decide the future. Unresolved question. What does human control actually mean?
+
+Next belief. Empathy and trust promote social cooperation. Excessive or misguided empathy can be dangerous. Unresolved question.
+
+What objective criteria distinguish appropriate from inappropriate empathy? Next belief. Truth-seeking is an important AI safeguard. Dystopian narratives might influence AI toward dystopian behavior.
+
+Unresolved question. What evidence supports this particular theory of AI training? Importantly, not every tension is a formal contradiction. Some represent changing predictions, unresolved assumptions or positions that could be reconciled with additional explanation.
+
+Next. What Walter Isaacson failed to investigate? I think Isaacson's interviewing approaches one of the most interesting aspects of this conversation. He occasionally challenges Musk but he rarely forces him to defend the underlying assumptions of his arguments.
+
+Here are ten questions that could have substantially improved the interview.
+
+One. What evidence makes you believe participating in AI development reduces existential risk? Two. Why does curiosity necessarily produce benevolence?
+
+Three. Why does superior intelligence imply an ability or desire to control humanity? Four. If AI accelerated AI why should we believe X AI will produce a different result?
+
+Five. What specific economic model demonstrates that AI can solve federal debt? Six. Who owns the robots that supposedly make money irrelevant?
+
+Seven. How does society transition from concentrated ownership to universal abundance? Eight. What statistical evidence supports your claims about immigration and violent extremism?
+
+Nine. Does this particular anecdote establish anything about the broader population? And ten. What empirical evidence demonstrates the truth-seeking in curiosity or sufficient AI safeguards?
+
+So if I were to argue against Mr. Elon.
+
+The challenges to the objective is the challenge Musk's reasoning publicly. I'm going to concentrate on five arguments. Attempting to challenge every statement. Curiosity is not morality.
+
+Musk assumes that an AI interested in humanity will preserve humanity. But interest does not entail benevolence. An entity can be intensely curious about something while being indifferent to its survival. Two.
+
+Intelligence does not establish legitimate authority. Musk entertains the possibility that AI should govern humanity if it becomes sufficiently capable but superior intelligence does not establish a moral right to exercise political authority. Three.
+
+Abundance does not eliminate ownership. Musk predicts that AI will make money irrelevant but he never explains who owns the productive infrastructure or how the resulting resources will be distributed.
+
+Four. Anecdotes do not establish population-level conclusions. His immigration argument relies heavily on a particular violent individual's conduct that does not establish the prevalence of extremism within a population or the effectiveness of exclusionary immigration policies.
+
+Number five. Participation does not automatically reduce existential risk. Musk acknowledges that his involvement helped accelerate AI yet argues that participation is preferable to observation.
+
+He never establishes that his contribution to safety outweighs the additional risks created by acceleration. Here's my overall assessment. I would characterize the interview as containing three different levels of argumentation. First area, technological possibilities.
+
+Assessment. Interesting, sometimes plausible, but frequently speculative. Area two, economic predictions. Assessment underdeveloped in missing critical institutional assumptions.
+
+Next area, political and moral arguments. Assessment frequently insufficiently supported. Next area, AI safety proposals. Assessment, conceptually interesting but inadequate as a demonstrated safety framework.
+
+Next area, immigration arguments. Assessment, weak empirical support and problematic generalizations. Next area, philosophical arguments. Assessment, several important unexamined assumptions.
+
+So I think the deepest philosophical problem is the following. There is one issue that I think is even more important than the individual weaknesses. Musk repeatedly assumes that intelligence, truth, curiosity, efficiency and progress will somehow converge toward desirable outcomes. But why should they?
+
+Consider the following. One, an AI can understand reality accurately. Two, an AI can be extraordinarily intelligent. Three, an AI can be intensely curious.
+
+Four, an AI can be capable of solving virtually every technological problem. Five, none of these properties individually or collectively logically establishes that the AI should value human experience. That last proposition is the central unresolved problem. Musk appears to be searching for a technological solution to a problem that is partly philosophical.
+
+What makes the preservation of humanity an objective worth pursuing in the first place? And even if we answer that question, we still have to explain why a superintelligent system would accept that objective. His interview never adequately bridges that gap. In fact, the most revealing statement might be his admission that he hopes AI will be nice to us.
+
+That is a surprisingly weak conclusion from someone who is actively building the technology he believes may eventually determine humanity's future. My recommendation. If you intend to discuss this... Okay, so I focused on the distinction between intelligence and morality and between technological abundance and the distribution of power.
+
+Those two issues expose the deepest assumptions in Musk's worldview without requiring you to dispute his technological expertise. And I'm going to leave you with this.
+
+Yep.
