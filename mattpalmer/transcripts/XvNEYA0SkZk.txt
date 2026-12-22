@@ -1,0 +1,39 @@
+Hey, it's Matt. We're talking what's new in Grockbot from the Palm Desert in California. I've got a lot for you this week.
+
+We have code mode. Now your Grockbot routines are basically more efficient. The way we're making these routines more efficient is we're having Grockbot write little scripts actually maybe the same way a human would write little scripts to automate those routines.
+
+So we're gonna take a complex routine something that Grockbot would have performed itself via chat, and it's gonna write a script to execute that routine.
+
+It makes it a little bit more efficient and a little bit faster. About 30% faster in fact. So code mode in Grockbot this should roll out automatically to your routines but if you're not seeing that just yet you can ask Grockbot to upgrade your routines using code mode.
+
+We have apps in Grockbot. Now you can build and deploy apps using Grockbot. Those apps can have a database. So you can store data.
+
+You could have users that log into your app. They can have a front end. Obviously they could have a server or something that processes data.
+
+And we're starting to see the intersection of what I to call personal software and personal agents. So you can have applications that you build with Grockbot that serve a purpose.
+
+They're actually even connected to Grockbot through things web hooks which I've talked about quite a bit. One way I'm doing this.
+
+I'll throw this up on the screen as I have my nutrition, my fitness my health connected to an app that I built. Now I can chat with Grockbot to update those and see information.
+
+It's pretty cool. We have events and tickets in Grockbot. There's some exciting events coming up. There's exciting movies coming out.
+
+You can now buy tickets to those movies and events using Grockbot. I won't say which movies or events because copyright stuff but check it out.
+
+Events and tickets in Grockbot and we've made improvements to Outlook's Teams and OneNote in Grockbot. Your Outlook email routines are gonna trigger faster.
+
+You can connect OneNote notebooks and pull in attachments from Outlook emails now. So we haven't forgot about you, OneNote and Teams users. Now I'm gonna teach you some rapid fire mode.
+
+Voice screen sharing means that you can be on a call and use point and click which I talked about last week in Grockbot. Nice addition, a shared meeting bot tile.
+
+So now if you have multiple bots in a Zoom Teams meeting they're gonna get collapsed into OneTile. We're not trying to spam your meetings. We don't want more bots than humans in the meetings or maybe we do, but they can be in OneTile.
+
+We've made pages even better. Last week I talked about pages 2.0. Now you can have interactive maps inside your pages and pages get a version history which is pretty cool.
+
+So your bot can roll back to older versions of pages and you're never gonna lose your work. And this is a big, big one. We got Apple CarPlay in Grockbot.
+
+Didn't wanna skip out on that. I know we got a lot of iPhone users here. Check it out. You can use bot wherever you are in the car on your watch, on your phone.
+
+Don't drive, just be sure to drive safe, right? Promise me that. But I'm Matt Palmer out in Palm Springs for another episode of What's New in Grockbot.
+
+Till next time, peace.
