@@ -19,6 +19,54 @@
       <link>https://terbootinspace.github.io/pod-cfyshk/mattpalmer</link>
     </image>
     <item>
+      <title>From Assistant to Software Factory - 3 levels</title>
+      <link>https://www.youtube.com/watch?v=nxi9M5jVTs0</link>
+      <pubDate>Wed, 23 Dec 2026 08:00:39 +0000</pubDate>
+      <guid isPermaLink="false">yt:nxi9M5jVTs0</guid>
+      <description>I want to spend a little bit of time today talking about GrockBot and GrockBuild. Specifically, when I use BOT and when I use BUILD, how we use these tools at SpaceX SI and how we think about the different tools. Because they are just that, they're different tools, and they can be complementary they can be used in different cases, they can be used to get as well.
+
+Chapters:
+0:00 Intro
+0:31 What is Grok Bot?
+3:06 Using Grok Bot and Grok Build Together
+3:54 Grok Bot vs. Grok Build
+4:55 The Three Levels
+6:06 Level 1: An Assistant
+8:48 Level 2: A Bot With a Job
+14:42 Level 3: A Team of Bots
+16:36 Recap
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/nxi9M5jVTs0.txt
+
+Original video: "From Assistant to Software Factory - 3 levels" by Matt Palmer.
+https://www.youtube.com/watch?v=nxi9M5jVTs0
+</description>
+      <itunes:summary>I want to spend a little bit of time today talking about GrockBot and GrockBuild. Specifically, when I use BOT and when I use BUILD, how we use these tools at SpaceX SI and how we think about the different tools. Because they are just that, they're different tools, and they can be complementary they can be used in different cases, they can be used to get as well.
+
+Chapters:
+0:00 Intro
+0:31 What is Grok Bot?
+3:06 Using Grok Bot and Grok Build Together
+3:54 Grok Bot vs. Grok Build
+4:55 The Three Levels
+6:06 Level 1: An Assistant
+8:48 Level 2: A Bot With a Job
+14:42 Level 3: A Team of Bots
+16:36 Recap
+
+Transcript: https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/nxi9M5jVTs0.txt
+
+Original video: "From Assistant to Software Factory - 3 levels" by Matt Palmer.
+https://www.youtube.com/watch?v=nxi9M5jVTs0
+</itunes:summary>
+      <itunes:author>Matt Palmer</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>17:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/episodes/nxi9M5jVTs0.mp3" length="8687982" type="audio/mpeg" />
+      <podcast:transcript url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/nxi9M5jVTs0.txt" type="text/plain" />
+    </item>
+    <item>
       <title>What's new in Grok Bot - Dec 21, 2026</title>
       <link>https://www.youtube.com/watch?v=XvNEYA0SkZk</link>
       <pubDate>Mon, 21 Dec 2026 17:55:59 +0000</pubDate>
@@ -335,46 +383,6 @@ https://www.youtube.com/watch?v=IZRoZ8nfu50
       <itunes:episodeType>full</itunes:episodeType>
       <enclosure url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/episodes/IZRoZ8nfu50.mp3" length="28311184" type="audio/mpeg" />
       <podcast:transcript url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/IZRoZ8nfu50.txt" type="text/plain" />
-    </item>
-    <item>
-      <title>What's new in Grok Bot - Nov 23, 2026</title>
-      <link>https://www.youtube.com/watch?v=TNPIQ7lCLBY</link>
-      <pubDate>Mon, 23 Nov 2026 08:00:34 +0000</pubDate>
-      <guid isPermaLink="false">yt:TNPIQ7lCLBY</guid>
-      <description>Hey, it's Matt, and I'm on Lombard Street in Russian Hill, San Francisco. It's been a crazy week. Honestly, it's been raining cats and dogs in San Francisco but the sun is out.
-
-Chapters:
-0:00 Introduction
-0:19 Hotel and flight bookings
-1:02 Tailscale: MCP servers on your tailnet
-2:30 Connector tool permissions
-2:55 Image markup
-
-Transcript: https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/TNPIQ7lCLBY.txt
-
-Original video: "What's new in Grok Bot - Nov 23, 2026" by Matt Palmer.
-https://www.youtube.com/watch?v=TNPIQ7lCLBY
-</description>
-      <itunes:summary>Hey, it's Matt, and I'm on Lombard Street in Russian Hill, San Francisco. It's been a crazy week. Honestly, it's been raining cats and dogs in San Francisco but the sun is out.
-
-Chapters:
-0:00 Introduction
-0:19 Hotel and flight bookings
-1:02 Tailscale: MCP servers on your tailnet
-2:30 Connector tool permissions
-2:55 Image markup
-
-Transcript: https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/TNPIQ7lCLBY.txt
-
-Original video: "What's new in Grok Bot - Nov 23, 2026" by Matt Palmer.
-https://www.youtube.com/watch?v=TNPIQ7lCLBY
-</itunes:summary>
-      <itunes:author>Matt Palmer</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>3:30</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <enclosure url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/episodes/TNPIQ7lCLBY.mp3" length="1714370" type="audio/mpeg" />
-      <podcast:transcript url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/TNPIQ7lCLBY.txt" type="text/plain" />
     </item>
   </channel>
 </rss>
