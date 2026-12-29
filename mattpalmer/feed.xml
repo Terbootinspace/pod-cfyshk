@@ -384,59 +384,5 @@ https://www.youtube.com/watch?v=hoqa8OJEVsM
       <enclosure url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/episodes/hoqa8OJEVsM.mp3" length="2883407" type="audio/mpeg" />
       <podcast:transcript url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/hoqa8OJEVsM.txt" type="text/plain" />
     </item>
-    <item>
-      <title>Grok Bot Q&amp;A with Eric Zakariasson: Travel, phone calls and meetings</title>
-      <link>https://www.youtube.com/watch?v=IZRoZ8nfu50</link>
-      <pubDate>Sat, 28 Nov 2026 20:39:37 +0000</pubDate>
-      <guid isPermaLink="false">yt:IZRoZ8nfu50</guid>
-      <description>Hello. Hello everybody. All righty.
-
-Chapters:
-0:00 Intro
-1:00 How the stream is built
-3:37 Booking flights, hotels and shopping
-7:01 Phone calls
-10:29 Meetings in Grok Bot 1.0
-11:58 Phone calls in Illinois and Washington
-12:26 Local MCP servers and webhooks
-14:53 Tool permissions and auto review
-18:46 Cursor projects
-21:34 Viewer setups: music libraries, satellite texting and demos
-28:31 A bot to watch the chat, and the Grok Bot Directory
-31:02 Personal trainer, baby book and booking bots
-
-Transcript: https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/IZRoZ8nfu50.txt
-
-Original video: "Grok Bot Q&amp;A with Eric Zakariasson: Travel, phone calls and meetings" by Matt Palmer.
-https://www.youtube.com/watch?v=IZRoZ8nfu50
-</description>
-      <itunes:summary>Hello. Hello everybody. All righty.
-
-Chapters:
-0:00 Intro
-1:00 How the stream is built
-3:37 Booking flights, hotels and shopping
-7:01 Phone calls
-10:29 Meetings in Grok Bot 1.0
-11:58 Phone calls in Illinois and Washington
-12:26 Local MCP servers and webhooks
-14:53 Tool permissions and auto review
-18:46 Cursor projects
-21:34 Viewer setups: music libraries, satellite texting and demos
-28:31 A bot to watch the chat, and the Grok Bot Directory
-31:02 Personal trainer, baby book and booking bots
-
-Transcript: https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/IZRoZ8nfu50.txt
-
-Original video: "Grok Bot Q&amp;A with Eric Zakariasson: Travel, phone calls and meetings" by Matt Palmer.
-https://www.youtube.com/watch?v=IZRoZ8nfu50
-</itunes:summary>
-      <itunes:author>Matt Palmer</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>58:49</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <enclosure url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/episodes/IZRoZ8nfu50.mp3" length="28311184" type="audio/mpeg" />
-      <podcast:transcript url="https://terbootinspace.github.io/pod-cfyshk/mattpalmer/transcripts/IZRoZ8nfu50.txt" type="text/plain" />
-    </item>
   </channel>
 </rss>
