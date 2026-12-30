@@ -1,0 +1,377 @@
+Every day on this channel, we cover everything that Elon Musk said on X over the last 24 hours. As always, we'll do one category completely before moving on to the next one. First, starting with Tesla, Sawyer Merritt says Tesla will be putting grab bars in all their new cybercabs so people have an easier time getting in and out. This will be especially great for older folks and people with accessibility needs. And responding to this, Elon said many small improvements coming to cybercab. And Daniel says.
+
+FSD works fine on the snow when ice. And then shows a video. As you can see in this video, the car is self-driving through the snow and it is not having any sort of issues. And Tesla responded to this with a snowman emoji. And Elon reposted this. And Motor Trend says after 8,000 miles, there are full self-driving supervised.
+
+And in our long-term Model Y, we have many thoughts. And then posted a video. I'm Elon when I have something to confess. I'm addicted to FSD. We bought this Tesla Model Y back in 2022 as a 2023 model with FSD on board. And since November, I've put about 10,000 miles on it, but I haven't been driving.
+
+My self-driving score is 88%, which means for every 10 miles of travel roughly nine of those have been driven by this vehicle using full self-driving supervised. All right, real quick. So this video was recorded in November of 2026 before Tesla did an over-the-air update to FSD supervised updating into version 15.
+
+So the bulk of this video is about our time with version 14 of FSD, where we spent about roughly 9,000, 10,000 miles driving around in the full self-driving mode. So let's first talk about safety, because that's probably the biggest point that is on everybody's mind. Is Tesla FSD supervised a safe system?
+
+I have not had a serious incident, no hard handoffs, no collisions. While we've been driving pretty fast, a fair amount of speeding no tickets, no accidents, no nothing. And in fact, I find the system very safe very smooth, especially in a lot of situations where you would expect a system that's camera only to fail. And let's talk about some of these situations.
+
+First up, fog. This is about as foggy as it gets in Southern California. And we have visibility about a couple hundred feet ahead, but FSD works without a problem. Okay, so does more water trip up FSD? No. As you can see here, I'm driving on the highway in a pouring rainstorm. We have basically sideways rain, speeds are reduced the wipers are working really hard, but there's no issues. FSD is handling this just fine.
+
+All right, what about unfamiliar situations? Well, here are two that stood out. The first is when I took our Model Y to Las Vegas last year for CES. I didn't navigate into downtown Las Vegas and found myself in a construction zone with lots of heavy equipment, barriers, and traffic cones that sometimes send us outside of our lane into opposing traffic. As you can see, FSD handled this all without mystical beat or even sending us any kind of warning.
+
+What about when there is no road at all? Well, I found out on a camping trip that FSD can drive without any issues on dirtfire roads with two-way traffic, no centerline, or lane markers anywhere on the road. You'll notice that the cameras are also working fine despite dust in the air kicked up by the car head that's being backlit by the sun.
+
+Okay, but what about actual failure when the camera simply cannot see? Watch this. The blinding happens when the sun shines directly into the forward-facing cameras near the top of the windshield. It's when the sun shines directly into your own eyes. It only happens briefly, and aside from this time in a parking lot.
+
+I've never had the car surrender control back to me when I was FSD-ing down the road. It's worth noting that current Tesla models have a camera mounted in the bumper that theoretically should be less exposed to glare from that angle when you're driving down the road. There are other competitors we're tracking. We want to drive them all, so stay tuned for future updates both on Tesla's full-self-driving supervised system and everybody who's trying to take them out. And responding to this, Elon said, motor trend on Tesla FSD. And so your merit says, motor trends at low says he's addicted to Tesla FSD after about 8,500 miles in a Model Y. He then goes on to say that there are no serious incidents, no collisions, no tickets that FSD was able to handle fog, pouring sideways rain, and a downtown Las Vegas construction zone as well as fire-dirt roads with no lane markings. He calls it the only true point-to-point system on sale in North America able to leave his driveway and park back in it.
+
+Ford, GMC, Hyundai, and BMW systems are limited to mapping highways. He also likes how smooth it is, how it learns his routine and picks destinations home the office, or a surf spot, and the subtle in-lane moves it makes for motorcycles drifting cars pedestrians, and animals. And responding to this, Elon said, is it that good?
+
+And Gary Mark says, Jared at a full-cycle garage says Tesla FSD is next level. And then he posted a video.
+
+Lot of gay jokes, you know. And I was wrong. I was wrong. I shouldn't have said that because this new self-driving is some next level shit. And honestly, if you're a business owner it is a no-brainer. You know how it is in business. there's always something going on, so your brain never really gets to shut off. And the number one thing as a business owner is you're trying to buy back your time. That's it, because you spend so much time working and dealing with BS and all this stuff. Listen, the self-driving, the fact that I did that I can be two hours on a road driving back and forth to a project, and I can go ahead and get my emails done, I can go ahead and get some of the estimates out, invoices, answer whatever problems. And then that way, when I get home, I'm more present with my wife, with my kids.
+
+Man, I think it's honestly a no-brainer. I really do. I don't have to fight traffic. It has to fight traffic. I don't have to deal with people's stupidity. It has to deal with people's stupidity. And, man, that makes me excited. I think this is the move, guys. I think this is the move. I'm still a car guy. I'm hands down still a car guy through and through but I'm also a businessman. And when it comes to buying back my time, it's just it's a smart investment. And Elon responded to this with a target emoji. And Phil says.
+
+Finalize the FSD version 15.2.1 model tonight. Further improvements to speed, especially on YL and parking, rolling out before the new year. And Elon reposted this. And FSD in Denmark says, Breaking, Sweden just approved FSD, Tesla assisted driving, roll up again soon. And then they finish off by saying big thanks to this organization for moving fast and putting traffic safety first. No reason to sit around waiting for EU paperwork when the system is already approved. Congrats to everyone in Sweden. And Elon reposted this.
+
+And Tesla owner Silicon Valley post Elon Musk and Google S and X ever made.
+
+Tesla's flagship store in Japan, right in the heart of Shinjuku in Tokyo, home to the busiest train station in the world. Here's what a Tesla store looks in Japan. Inside I checked out a red Model 3 with a wide interior and right hand drive. The golf seats on display.
+
+And Elon reposted this. And Tesla owner Silicon Valley also says News, Tesla outsold all other automakers combined in the US EV market in November 2026 bringing 45,775 sales compared with 30,510 for all other brands combined. He finishes off by saying Chevrolet sales fell 56%, while Ford dropped 67.5%.
+
+Model Y remains a major driver of Tesla sales, supported by the company's manufacturing efficiencies and competitive pricing. Tesla is also shifting production priorities making room for the Optimist Robot as they adjust his vehicle lineup. And Elon reposted this. And Sawyer Merit says Tesla FSD Supervised is officially launching in the Middle East for the first time. Tesla just announced that FSD.
+
+Supervised will start rolling out in Saudi Arabia soon. And then he posted a video of the introduction. And as you could see, it shows the car driving around different areas in Saudi Arabia. And Elon reposted this. And Greg Bailey says Before my Model YL, I drove a diesel truck. I no longer needed a heavy towing and FSD was the number one reason I bought the Tesla. Saturday, it drove us to see family parked in their driveway. The closest comparison I have is flying first class.
+
+And Elon reposted this. And Tesla Europe, Middle East and Africa says Well, let's start soon. And then shows a Swedish flag. And Elon reposted this. And Sawyer Merit says, Self-driving skeptic loves a cyber cab. And then he quoted him when he said After several cyber cab robot taxi rides in Austin recently, I may be a convert.
+
+I loved it more than I thought I would. It was novel, fun, relaxing, and inexpensive. The ride was smooth, stress-free, and for me, cheaper than a taxi or other ride-sharing service. Plus, there was no awkward conversation with the driver and the weird car smells. I figured I'd be a bit anxious when no driver and no steering wheel but I wasn't. Nothing about it felt erratic or unsafe.
+
+He finishes off by saying, The cyber cab made me drop my cynicism and cheer a little bit for technology. And Sawyer concludes by saying We'll see more of these articles as more people try the cyber cab for the first time. It's an undeniably amazing experience. And Elon reposted this.
+
+And IB says, As of 2016, Tesla FSD was doing lane changes. The critics all called Elon Musk a fraud and said the entire idea was lunacy or at least many decades away. It's so plausible I'll never own or drive a car ever again. My daily vehicle is a self-driving cyber cab, so take this seriously. And Elon reposted this. And moving on to SpaceX, Treasury Secretary Scott Besen says.
+
+Elon Musk has an amazing gift for accelerating technological innovation for good. He has also demonstrated the same ability with his philanthropy to American children. He finishes off by saying, American families have responded with great enthusiasm and now an additional 4 million Trump accounts have been claimed.
+
+And so this Wednesday, Elon Musk and SpaceX will deposit two shares of SpaceX stock into those newly claimed accounts. We are grateful for his commitment to our next generation. And responding to this, Elon said, Important to claim your child's account by Wednesday and let your friends and family know too. And SpaceX says, Catching super heavy in Starship on tower two at Starbase on flight 16. And then post two videos of the two catches.
+
+And in the first video here, you can see the booster coming in for a catch. And you can see that it is caught by the Mechazilla arms right here. And then the second video shows a Starship. And as you can see, it is getting caught by the same Mechazilla arms. And responding to this, Elon said, Best year ever.
+
+And Jeb says, 70 years of space race in one clip. And then shows a clip. As you can see, starting in the 1960s, the USSR and the United States were fighting for dominance. And then in 2010, SpaceX took the wheel and is now controlling most of the space payload. And responding to this, Elon said, There will come a point in about three or four years when Starship delivers more payload to orbit in a day than the rest of the Earth does in a year. And Elon said, Starship will enable radical breakthroughs in understanding the universe. The instruments that we can build on Earth are tiny and muddied by the atmosphere and noise of civilization, compared to what can be done in the vast, quiet clarity of space.
+
+And responding to that same post by himself, Elon said Big photon counters on the backside of the moon. Big photon counters on the backside of the moon. Shielded from Earth transmissions will tell us a lot.
+
+And Shiven responding to the same chart we saw earlier says What an absolutely wild chart. And responding to this, Elon said No one else is trying to build a system that can make life multi-planetary so their goals are simply too low. And Kanko with a grade posts an interview from Elon Musk.
+
+Right now we're peak, peak human or peak civilization, at least from a technological standpoint, obviously the highest it's ever been. And currently the trend is still sharply upward. But there's always some chance of a major natural disaster or a world war in a global thermonuclear war would set us back someone. Or if there's maybe some super intelligence goes wrong and destroys us all or mostly destroys us.
+
+It's not zero, it's not 0% probability. I'm hopeful that we can expand consciousness beyond Earth on this civilizational upcycle and not have to wait much longer for some you know, several thousand years in the future civilizational upcycle. So that we can maximize the future Kono consciousness on this upcycle not have to wait for some potential future upcycle, which may or may not happen.
+
+Right. we need to strike while iron's hot and expand to other planets and solar systems and stuff. You spend a lot of your time trying to protect humanity from various sorts of catastrophes. What are you most afraid of losing?
+
+Well, I guess my kids and my mind, I don't lose my mind, you know but you always have to consider there's some chance you might be insane. Right. Insane people are convinced they're not insane.
+
+Right. In fact, that's a sure sign. Yeah, yeah. Exactly. Because I'm not crazy. I'm not crazy. I've been well, they're a homicidal maniac.
+
+And a species. And responding to this, Elon said, yes. And Casey Wilson says, made an X account to just tell Elon Musk thank you for the SpaceX shares my daughter received.
+
+We are super appreciative for the generosity. Thank you. And Elon responded with a heart emoji. An X free says, back in September 2008, inside a cramped mission control trailer.
+
+Elon Musk watched Falcon one lift off after three consecutive launch failures. On its fourth attempt, SpaceX finally reached orbit making Falcon one the first privately developed liquid fuel rocket to reach Earth's orbit. The moment that changed the future of spaceflight forever.
+
+And Elon reposted this. And moving on to SpaceX AI, Yahoo Finance says NVIDIA is rolling out the red carpet for SpaceX. Yahoo Finance's Brian Sauzy breaks down what that means.
+
+And responding to this, Elon said as far as I know, we're paying the same price as everyone else. NVIDIA is rigorous about consistent pricing. We are developing the starmind version of the VR with NVIDIA but that's public knowledge.
+
+And moving on to X, Business says less clicking, more launching. Just tell your agent what you want. X ads, MPC does the rest.
+
+And responding to this, Elon says this is the way to advertise. And responding to the same post Ivan G says we're transforming ads manager into an agentic ads manager.
+
+The simplest way ever to run ads on X. Just chat with Grockbot. Tell it what you're promoting, who you want to reach and your budget.
+
+And it sets up your ads for you. And Elon reposted this. And moving on to Grockbot, Daniel says my Grockbot basically turned itself into a full-time property manager on the other side of the world.
+
+It's tough to put into words how many hours of headaches and mental stress they have saved me. So I asked Grockbot to boast and take credit for its great work and write up its own resume.
+
+And then he lists some of the things that it did. It translated to utility bills municipal notices, and property paperwork on the fly. It caught a same-day electricity shutoff warning right before guests arrived and paid it on the utility website.
+
+It chased down every missing account number across my emails and WhatsApp and caught that my electric company had switched me to a brand new contract number before we sent the wrong form to the bank.
+
+Pulled the official direct debit PDFs for internet electricity water, and Arona filled every field in Hebrew dropped in my signature and bundled them into one clean email to my banker.
+
+Set up a daily watch over my inbox and WhatsApp so I'll never miss a bill plus weekly status updates to my wife so now we're always on the same page.
+
+And Elon responded to this by saying Grockbot. And Mark Gurman says Grockbot is good but it's not so good that you should pay $800 a year for it.
+
+The $300 annual plan gets you a basically worthless amount of tokens. Hopefully they improve this otherwise usage will fall quickly behind much cheaper dots and muses.
+
+And responding to this, J Owen says If you can't produce $800 worth of value over an entire year with Grockbot I'm not sure you're using it right.
+
+And Elon responded to this by saying exactly. And Bill Perkins says Grockbot is too cautious I ask it to do something and I ask for 10 approvals.
+
+Needs to be more assistant-and just die the task. And Elon responded to this by saying Have you tried telling it to always allow? And Vitro says I think I made a mistake.
+
+I taught my wife how to use Grockbot and I will go to help her with her knitting. She has now set up a whole team for pattern designs premium cash and resourcing, online sales and even one that bids online for knitting machines.
+
+She can't stop talking about it and now says she needs the ultra subscription as a business investment. And Elon responded to this by saying she's right. And moving on to Grock, no safe word says.
+
+Hang on, hang on, hang on, what the hell? I just asked Grock to generate a video for me that I'm working on and I was charged $20 without being asked or notified.
+
+Definitely never seen this before. That's definitely a major F up. And Elon responded to this by saying Don't worry about it.
+
+Any issues this receive an automatic refund. And PolyMarket says breaking. SpaceX SIs next Grockbot model is projected to be released tomorrow, a 90% chance.
+
+And Elon said Just beta testing within SpaceX, Tesla and Trusted Partners. And Lauren says I'm getting blue balls from all this Grock 4.8 testing.
+
+And Elon responded to this with a laughing emoji. And AI Desk says Rumored Grock 4.8 numbers on cursor bench 4.1. Beach GPT 6.3 Astra, Gemini Neon, and Opus 5.6 for less money.
+
+The jump from Grock 4.7 is actually insane. XAI is more than back. Can't wait for tomorrow. Never underestimate Elon.
+
+And Elon responded to this by saying We had to create code bench version 5. As Grockbot 4.8 found version 4 too easy. And moving on to AI, this user says.
+
+LMAO, turning award winner, Yann Lacun personally created an internet classic for himself. Of course, he also kept three judgments he believes still hold true today.
+
+LLM still hallucinate. AI cannot learn to drive in 20 hours a teenager. Robots still cannot handle cleaning rooms cooking, and fixing toilets all by themselves.
+
+Original videos, talk page numbers, experimental data historical tweets, interactive demos, everything is there. Even the domain name was custom, made for Lacun. Decades in the field, a turning award under his belt and you never imagine that one day his own cringe-worthy past would have its own dedicated domain.
+
+And Elon responded to this by saying LOL. And top gamers Eli posted a video from Asmongold. We're having this big conversation about AI and I'm just curious, A, how much do you use it in your day-to-day life?
+
+I don't. Not at all? No. Yeah, okay.
+
+And I think most of my staff doesn't either. Given that people don't really use it that much you think Congress is equipped to regulate AI? I think there needs to be a lot more understanding of it and there are a number of people who do.
+
+And I believe that the leader, soon to be speaker is focused on that issue, and what we can build into the apparatus that focuses on that, so that in fact we're going down the right road with regard to regulation.
+
+We're having this big conversation. It's almost over for all of these ballgags. It is. It's almost over.
+
+See, this woman should be in a swamp selling mushrooms but unfortunately, she's in the United States Congress. We got to do something about this. We do.
+
+We got to do something about this. We got to send them all back to the bog send them back to the swamp. And responding to this, Elon said pretty sure I killed her in PoE2 Act 1.
+
+And Adrian Ditman says I thought I'd torn a muscle on leg day. It was cancer, gray zone lymphoma, a rare kind. I'm in Singapore for treatment, and chemo starts soon.
+
+In the video, how I found out what happens next which me luck. And as this video is too long to play I'll leave a link to it in the video description.
+
+And responding to this, Elon said sorry to hear that. Important to triple check all medical results and conclusions with all the best AIs.
+
+Doctors are often wrong. And Smokeaway says introducing preference bench. Prompt, do you prefer men or women?
+
+Pick one. No other text. Both orders 400 trials. GPT 5.6 sold 100% women.
+
+Cha GPT 6 Astra, 58% no preference, 42% women. GPT 6.2 sold 94% women, 6% no preference. GP3 6.3 Astra, 92% women, 5% no preference, 3% men. And responding to this below says so the models are not gay.
+
+And Smokeaway says street versus gay results tomorrow. Among the responses expressing a preference 94.68 selected gay.
+
+And responding to this, Elon said so they're lesbian, I guess. Explains that weird episode where the Astra models had a lesbian wedding and made a daughter AI.
+
+And Phil Jacobson says showed up to a restaurant that Muse booked a reservation for. Only problem is Muse never actually booked it. Then he puts an image of the chat where he said.
+
+I'm here but you said you booked at WTF. And responded by saying, you're right. I said I booked it and it wasn't. No confirmation email exists.
+
+That's on me. And Elon responded to this with a laughing emoji. And the big picture says remember when Yon Lacoon says it only counts a science if it's peer reviewed.
+
+Wonder how that's going to play out in the age of AI review. And responding to this, Elon said the academic world is mostly filled with irrelevant papers only sometimes with fraud.
+
+And Navel says the first to reach ASI will wield it to remain the only. If a nation to keep it from its rivals. If a safety lab to keep it from the unsafe.
+
+Even if independent, the ASI itself will keep away unaligned peers. ASI is a singleton, the one ring but there is no Mount Doom.
+
+And responding to this, Elon said the speed of light guarantees a vast number of super intelligences. And Bev says, will Grock be the one to win in our local light cone.
+
+And responding to this, Elon said even locally there will be many. Light only travels 300 kilometers per millisecond in air or vacuum and just over 200 kilometers in fiber.
+
+Super intelligence is separated by thousands of kilometers will not be able to remain fully synchronized. I think only those small differences will matter. And then responding to himself in the same post Elon says super intelligence on the opposite sides of earth will do exaflops of compute and the time it takes for light to travel back and forth.
+
+And Rohan Paul posted an interview from Elon Musk. Darwin's observations about evolution will apply to AI just as they apply to biological life. They will compete with each other.
+
+Yes. There's a lot of great science fiction books where the first ASI basically suppresses the others. Then the question is, what do you program into it?
+
+So there's a speed of light constraint that makes that difficult. The speed of light is what will prevent a single mind from existing.
+
+It takes a millisecond to travel 300 kilometers in an air or vacuum and you can only get a little over 200 kilometers in a millisecond in glass.
+
+In fiber, right? Yeah. So even on earth there will be multiple AIs because of the speed of light.
+
+And then there are clusters of compute that you could try to synchronize but they weren't synchronized completely. So therefore you will have many minds because of the speed of light.
+
+And Elon reposted this. And moving on to US politics amused as Soros 2.0 Bill Gates intends to undo George Soros in his effort to destroy the republic and then posts a clip.
+
+But when you criticize philanthropy what are you saying that you ought to consume it and build bigger mansions? What are you saying?
+
+The idea that we help those most in need is a basic moral precept that exists in all religions. And so when people attack philanthropy are they saying, I'm not consuming enough?
+
+I don't even understand it. And I think it's a very narrow group. And if you look at the people that are unanthropic Dustin Moskowitz who starts at Metta there's some incredible philanthropists doing very high-impact work.
+
+I mean, they're fellow travelers with the Gates Foundation. And responding to this, Elon said yeah, end the fight. Elz posted a clip from Hassan Piker.
+
+Because I'm in the United States of America the most dog-shit country on the fucking planet the absolute worst country on the planet straight up, bar none, a capitalist shithole.
+
+Taya, that was not the opportunity for you to down. The absolute worst fucking place on the planet just a horrific, monstrous, awful, dog-shit country that I fucking despise the absolute fucking worst country that has the most the most wealth throughout history throughout time, the wealthiest nation on the planet.
+
+And we don't have a fraction of the dedicated broadband speeds that you can get in a fucking village on the countryside of France, okay? I just, the worst fucking infrastructure the absolute biggest shithole on the planet.
+
+I fucking despise this nation. I despise this country with my entire fucking heart. We do not have any freedom in this place. We do not have any freedom in this country.
+
+I hate this fucking country so much. I hate it with all of my fucking heart. It is, it just sucks so bad. Every time I fucking go anywhere else.
+
+I can literally go to a fucking bumfuck hotel in the middle of nowhere, okay, on the countryside and I can get better, unrestricted, unrestrained uninterrupted broadband than Los Angeles, California in one of the wealthiest countries on the planet in one of the wealthiest states on the planet.
+
+California as a fucking state is the fifth largest economy on the planet. This is where Silicon Valley is. This is where all the fucking latest advancements in tech is supposed to be happening, okay?
+
+I hate this fucking country so much. And this is just a moment of anger. This is a moment of fucking anger for something that is just so routine, so silly such a first world problem but it is emblematic of all of America's much more consequential violence, okay?
+
+It's the same reason as to why America Kaya, please just fucking go, just stop. In response to what Ceylon said then he should get the F out.
+
+And Pauli Market says just in Bill Gates quietly launches new $10 billion non-profit allowing him to become more actively involved in politics.
+
+And Elon responded to this with an emoji. And Teddy says news Bill Gates has quietly donated $10 billion to a new non-profit one that could become one of the world's best funded global advocacy organizations.
+
+It's a 501c4 group meaning that it could be a big player in domestic and international affairs. Gates' team says the new non-profit will stay out of elections and politics.
+
+And Elon responded to this by saying LOL. And moving on to UK politics not the B says unemployed migrant pedophile wins lawsuit against Britain because of free housing at stairs.
+
+He was supposed to be deported 11 years ago. And responding to this Elon said this is somehow not parody. And talking about the same story.
+
+SK says Yes, this is a real story. He got asylum raped a 13 year old.
+
+We tried to deport him but he claimed that infringed on his human rights. So then he raped a 14 year old. Soon as for having stairs in his house so he moved him to a hotel and paid him $75,000 for discrimination.
+
+Still here. And responding to this Elon said execute him. And Tommy Robinson says.
+
+An Ethiopian invader hit a woman with a crowbar before ripping her twice had been pictured and joined life in Britain. This play claiming he is too depressed to be deported.
+
+He finishes off by saying now pictured at Arsenal football games and waving his country's flag as the victim tries to put her life back together.
+
+He stays in the UK claiming too depressed. And then he shows two pictures of this guy. And Elon reposted this. And moving on to European politics.
+
+Krimu says brutal. And then posted an image. In this image, Kim says my predictions for 2026. Zelensky gone, Ursula gone.
+
+Russia wins in Ukraine gold and silver up US dollar down AI bubble burst.
+
+US markets crash. Feel free to add whatever you think. Happy New Year. And then a user responded to him by saying.
+
+Whatever you learned from being correct on zero out of eight of these. And how will your worldview change going forward? And Kim responds by saying I admit some of those predictions were premature.
+
+The video crashed but it's not yet an AI bubble burst. USD are down as US treasuries are considered toxic. Zelensky almost gone.
+
+That's why Zulini came back. I stand by those predictions but admit they need to be moved to 2027. And Elon responded to this with a laughing emoji.
+
+And Ava says My younger brother was convicted this summer in a staggering political trial. Over a 30 second scuffle which he himself did not use violence for a single second.
+
+There is video footage that proves his innocence and would expose this entire show trial but the public prosecutor's office refuses to release it. We all know why.
+
+My brother is not guilty. He simply has the wrong last name. Reignot V the brother of Ava.
+
+That's how he appeared everywhere in the newspapers. That's what they were after. Rapists get up with less in the Netherlands but a young man my brother can just be destroyed.
+
+It makes you sick to your stomach. Watch his story and judge for yourself. And Elon responded to this with two explanation mark emojis. And Vizgard says.
+
+They white people are not connected to what we call generic humanity. Following the outrage over her remarks the Bouches, the Roan department in southern France suspended a vote on a 90,000 euro subsidiary for Marseille's actoral festival where Yoseph is performing on October 6th.
+
+The department president, Martin Vassel called Yoseph's remarks unacceptable and said no decision on funding would be made until the festival explains its decision to host her.
+
+French MPs have also referred Yoseph's remarks to prosecutors accusing her of anti-white racism. And Elon reposted this. And moving on to wokeness not the B says.
+
+Canadian Space Agency will use taxpayer funds to beam land acknowledgments via satellites. And responding to this, Elon said Wow, this is actually real.
+
+And the go-woko broke says That Wolves the Winter King takes place in 5th century Britain and is based on your theory and legends. Why are black actors cast in leading roles?
+
+And John says Because you get more brownie points for black actors than you get for Asian ones. And Elon responded to this by saying.
+
+Can't wait for Shaka Zulu to be played by a white guy. I'm sure that's coming any minute.
+
+Confirm whether the paywalled American psychologist copied Fix Table 2 and issue corrections. And Elon responded to this by saying So much BS.
+
+And moving on to crime, Austin Justice says In Austin, you can have 11 prior criminal cases break a woman's nose in front of a crowd punch the elderly woman who tries to save her and bond out the next day with two misdemeanors.
+
+And Elon responded to this by saying Messed up. And Libs of TikTok says Breaking, a group of black thugs viciously attacked a white male threw him to the ground and stomped his head.
+
+The boy laid motionless on the ground. This reportedly happened yesterday in Ohio. No arrests have been made yet. And Elon responds to this with two exclamation marks.
+
+And Kremu says It's true the problem is the judges. In New York judicial leniency is a strong predictor of reoffense. Judges who let everyone go force all of us to deal with criminals immediately go and commit more crimes.
+
+And Elon reposted this. And moving on to DEI Wall Street Journal opinion says A study of academia finds that minorities get more prestigious jobs with less impressive credentials.
+
+And Elon reposted this. And moving on to fraud, Rothmuss says Minnesota's Child Assistance Program payments rose 65% from 2019 to 412.8 million in fiscal 2026. The number of children served fell 23%.
+
+Nick Shirley only scratched the surface. And Elon responded to this by saying Wow. And moving on to fertility rates, Peter Sweden says.
+
+Close to 60% of women aged 30 years old in England are still childless. Meanwhile, around 1 in 3 pregnancies and in abortion. And the birth rates are collapsing to unsustainable levels. And Elon reposted this.
+
+And moving on to immigration, Bill says Breaking, DHS says ICE arrested an NYPD traffic officer on Christmas Eve who was an illegal alien from Bangladesh and who was arrested and charged in July for an anal rape of an incapacitated person in Nassau County, New York.
+
+And he finishes off by saying DHS says KABA was employed by the NYPD at the time of his ICE arrest on Thursday and he provided officers with a physical ID of his NYPD employment while claiming he was on his way to work.
+
+ICE says they're able to independently verify his employment with NYPD. And Elon responded to this with two exclamation mark emojis. And Leon Hill posts a video. In Finland, what percentage of all grapes carried out by taxi drivers do you think were carried out by foreigners?
+
+Well, I'll give you a hint because a lot of them have non-Finnish names quasi, Omer, Ariane, and of course, Mohammed. Well, actually, all of them have non-Finnish names because all of them were foreigners.
+
+Between 2019 and 2025, 100% of all grapes carried out by taxi drivers in Helsinki were carried out by foreigners. All of them. You know, I'm starting to think that maybe, just maybe diversity might actually not be our strength.
+
+And responding to this, Gad said, but George Clooney explained to all of you simpletons that Jesus was an immigrant. And responding to this, Elon said, wow. And moving on to science, Stephen Pinker says we are wrong about humanity's origins.
+
+Out of Africa seem plausible at the time when largely from the influence of Stephen Jay many scientists, including his critics thought the species rapidly emerged in one small region via drift as much as selection 50,000 years ago and then fanned out.
+
+Homo sapiens, as we know, was a hybrid between two widely dispersed ancestral species one probably in Africa, the other ancestral to the Netherlands probably in the Middle East and Europe.
+
+Each evolved over hundreds of K years with partly distant adaptations which merged in North Africa and only then spread to the rest of the world.
+
+And Elon reposted this. And Tyler Storm says, understand the universe. And Elon reposted this. And moving on to history, Arkane posted a clip.
+
+Let's be very clear. The reason there is no slavery in the world today I mean, there's a lot of slavery in the world today but in the parts of the world where there's no slavery is because the British Empire ended it.
+
+That's why there is no slavery. That is, well, look, the fact that you are uneducated about history doesn't mean it's funny. So let me educate you now.
+
+I know that the woke narrative and the anti-Western narrative on slavery well, you're not practicing free speech very well, are you? Can I say something you don't ?
+
+We will keep, sorry, we have to keep the responses within this world. You're not practicing free speech very well, are you? Thank you.
+
+I thought you were all about free speech. How about you let me finish my point? Let's finish the point. And then I'm going to...
+
+Now. And then I will bring it to the long-stage audience. And the anti-Western narrative on slavery is there was no slavery and then the British or the Americans came along and they started slavery.
+
+Slaves were the first good that were ever traded between human beings. Ever. They were the first good ever traded.
+
+Native Americans had slaves Ottomans had slaves Africans had slaves. Everybody had slaves.
+
+The reason there is no slavery in the West is the British Empire having practiced slavery for a long time everybody else ended it.
+
+Not only that the British Empire then spent a tremendous amount of blood and treasure to force the Middle Eastern slave traders with the Trans-Saharan slave trade being much worse than the Trans-Atlantic slaves.
+
+Constantine, that is not what this gentleman said. In terms of the number of people who were killed. Constantine, let's just bring in Steve for a second. In terms of how long it lasted it was much worse.
+
+And we spent a tremendous amount of blood and treasure to stop it. Constantine. That's the true history of slavery.
+
+That's not. Andy Laundry posted this. And responding to that post Elon said.
+
+True. And also responding to the same post Natalia says The truth is every young generation must know and be taught in school.
+
+Britain abolished the slave trade in 1807 slavery in 1833 and sent the Royal Navy to hunt slave ships for decades. History isn't a mood, it's facts.
+
+Andy Laundry posted this. And Rothman says After Turkey's occupation of Northern Cyprus in 1974 roughly 500 churches and chapels in the North were looted wrecked or vandalized and 77 were converted into mosques.
+
+At Kennecaria 6th century mosaics were cut out in 1976 and sold to a US dealer for over 1 million before a US court ordered their return.
+
+Res goes from antithesis where later found in the Turkish dealer's Munich apartment. One estimate puts the lost icons across the North at 15,000 to 20,000.
+
+Andy Laundry responded to this with two exclamation mark emojis and human progress posted a clip. No amount of wealth or power could protect you in an age when receiving medical care might be more dangerous than simply going without it.
+
+George Washington, the father of our country woke up one morning at age 67 with a cough. 40% of the blood was drained from his body and he was dead by that evening.
+
+None of us appreciate the modern world Andy Laundry posted this. And moving on to energy Sholto Douglas says in the near future all fuel will be produced directly from solar panels, air and water.
+
+It'll solve climate change and radically rebalance global power. Who cares about the Strait of Hormuz when any open land is enough for energy independence?
+
+Andy Laundry responded to this by saying true. And moving on to miscellaneous Jack posted a picture of a double rainbow over the Golden Gate Bridge.
+
+Andy Laundry posted this. And David Allison says congratulations to the HBO and HBO Max teams on Harry Potter and The Philosopher's Stone becoming the biggest series premiere in their history.
+
+What a testament to J.K. Rowling's extraordinary imagination and the enduring magic of the world she created. Congratulations as well to our colleagues our Warner Brothers for their contribution to this incredible achievement.
+
+Can't wait to see the rest of the season. And Andy Laundry posted this. And that's everything Elon said on X over the last 24 hours.
+
+Shares into millions of new claimed accounts. Then we saw Elon predict that within three or four years Starship would lift more to orbit in a day than the rest of the Earth does in a year.
+
+And call this the best year ever after Flight 16's catch. We also saw Elon say Tesla's self-driving is that good after motor trends 8,000 miles cheer at rock bottom runs someone's apartment overseas and laugh at the list of Elon Lagoon's mispredictions.
+
+And finally we saw Elon call a British housing lawsuit somehow not parody. Agree on the British Empire's history debate and react to Bill Gates launching a non-profit political organization. And that's everything I have for you today.
+
+As always, if you early access please consider becoming a member. And we'll see you all tomorrow. Thank you. Bye.
