@@ -1,0 +1,293 @@
+Every day on this channel I cover everything Elon Musk says on X over the last 24 hours. And here's everything he said, as always I'll cover one category completely before moving on to the next one. And starting with Tesla we finally got the reveal of Optimus Gen 3. Elon says these are not canned demonstrations.
+
+Optimized do these tasks autonomously all day. And he's talking about this right here, look at Optimus play soccer. We are watching a test of Optimus playing soccer. When we first started we had never really had Optimus do plan our vision in the loop kinds of fast reactive dynamic motions.
+
+We actually started with indoor totally controlled environment really good for flat factory work. Then from there we actually went outside. There's a little slope, there's a little bumps, mud comes in sometimes. It's all towards the goal of we want these to be generally useful robots.
+
+And that's really the focus here. Soccer is a nice goal to showcase how human how fast the robot can run. I think every week we come out here they get faster, they get smarter. They're starting to have a little touch, they can dribble.
+
+He gets nutmegged every once in a while. On the other hand every other day we come out here and the defender also gets better. This is fun to watch. It's pretty distracting.
+
+Everything you see here is fully autonomous with no teleop. These bots are only using sensors on board primarily vision. And there are no external sensors or cameras used in this training. Point of this project is to kind of push the boundaries in a physical aspect.
+
+We have a lot of other projects pushing the boundaries in precision, fine-grained control or decision making. And to see them all come together piece by piece is really exciting. So what you're seeing here is one of Optimus's local manipulation policies. Here what we see is Optimus is readjusting, fails to grasp, readjusts and then picks up again.
+
+What we want to achieve with Optimus's policies is to get human style, human motion. So now we're going to switch to a different task which is about picking objects from shelves and putting into trays. This is a very common task for many businesses. Still some work to do but this is why we have an Optimus Academy to try many times.
+
+Learn from mistakes and improve over time. Elon reposts that video. And Bill Lee says I wonder if super intelligent Optimus football can be more entertaining than human football. I wonder how that affects protein valuations.
+
+The game will have to be tweaked for super intelligent talent. Elon says Optimus will probably be able to play at FIFA elite level within a year or so. This account says Optimus is coming for all the hand jobs. To which Chad asks Grock theoretically how many hand jobs could Optimus perform on a charge.
+
+Make some plausible assumptions if data is not available and explain. Grock says that it could do it for about 11.5 hours and Elon laughs. And Aswin Gould just said this. All of this by the way, everything, all of it.
+
+AI, robotics and all of this. It's all for the end goal of making sex robots. Elon is still laughing. In the original video was quoted by Sean McGuire.
+
+He says this is fully autonomous. Congratulations to the Tesla team. Elon says yes. No remote operation or can set of movements.
+
+And David Sacks calls the demonstration exciting vision of the future. He says glad these are coming from a company I trust. No risk of woke bots. Elon gives him a heart.
+
+And Phil Duane who works at Tesla says Optimus Gen 3 is incredible. 2027 is going to be wild. Join us in bringing amazing abundance to everyone. Elon says 100 and look at the progress in just three years.
+
+In 2023, Optimus could barely walk on the factory floor and now it is playing soccer a pro. And another Tesla engineer, Ryan quotes this video saying photons in controls out.
+
+Join us. He's basically saying you show Optimus videos and it learns. Elon reposts that. And Rick Vick, another Tesla engineer says join Tesla AI build the future.
+
+Elon reposts that. And head of Tesla AI, Ashok Galeswamy says Optimus 3 is a huge step up from every prior generation at Tesla. It has many more degrees of freedom in the torso and hands which makes it more agile and dexterous.
+
+That matters a lot for autonomy. It's also designed to be manufacturable at a massive scale. This is a huge deal. We're just getting started on autonomy.
+
+Our goal is an incredibly useful robot that begins with a dangerous labor intensive work people do every day. We'll start with heavy work in industries manufacturing construction and mining, then make our way into people's homes as models get better at coding.
+
+Software is now available on tap for everyone. The same will be true for hard physical labor. Want to shed in your backyard? No problem with a flick of the wrist.
+
+A team of Optimai will build it for you at a fraction of what it costs today. Elon reposts that. And another huge milestone, a robot taxi fleet has now driven over 20 million autonomous miles.
+
+Also according to the Consumer Reports owner satisfaction 86% of people said they would buy a Tesla again. That ranks it number one. And as it is the new year, Alex says.
+
+I'm begging you to try full self driving in 2027. I have five reasons why. I didn't touch the steering wheel for 467 miles. I didn't even think that could be possible.
+
+I'm probably the most safety conscious driver you'll ever meet and I actually felt more safe than if I had been driving. Hundreds of tiny decisions I make while driving were stressing me out way more than I realized.
+
+By extension, my wife in the passenger seat and he says full self driving version 15.2 feels a video game in parking lots. I literally just tapped where I wanted the car to park while driving.
+
+I asked Grock bought to email our hotel about overnight charging before we even arrived. They replied saying we could after a drive. I'm more patient, calmer and more enjoyable to be around.
+
+He looks very enjoyable right there. This was courted by the official Tesla account. They say try full self driving. Anyone repost that and they also have a laundry list of accomplishments in 2026.
+
+The highlights include unsupervised or robot taxi rides beginning in Austin in January. In February, the first production cyber cab rolled off the line at giga texas with no steering wheel, no pedals.
+
+Terror fab was announced in March. The model Y cross 4 million cumulative sales. The Netherlands approved full self driving on supervised robot taxi service expanded to Dallas and Houston.
+
+The first Tesla semi rolled off the new high volume production line at giga Nevada. We saw the end of the model S and X full self driving kept expanding in Europe.
+
+Then we saw unsupervised robot taxi launch in Miami and around the state of Florida. Mega pack three production began the first public cyber cab rides were offered in September and in.
+
+September alone, the robot taxi fleet reached almost 2 million cumulative miles. That's as it's at 20 today. Just a couple months later, the roadster was announced.
+
+Optimus production began. We saw the rollout of full self driving version 15 with reality view. We saw personal cyber cabs and full self driving one.
+
+EU approval and moving on to SpaceX. SpaceX says congratulations to the entire SpaceX team on 136 Falcon missions and five Starship flights in 2026.
+
+This year across 133 Falcon 9 in three Falcon heavy missions. Falcon delivered thousands of payloads to orbit including Starlink satellites providing connectivity around the world and star shield for critical national security missions.
+
+Dragon flu eight astronauts to the space station delivered science and research on two resupply missions for NASA and a Falcon 9 first stage became the first to launch and land 37 times Starship made tremendous strides starting with the debut of Starship and super heavy version three powered by Raptor three every Starship flight built on the last bringing the first Starship mission to orbit the first Starlink version three deployments and the first Starship catch on our final flight of the year.
+
+The tower caught both super heavy and Starship the first full recovery of an orbital launch system and a fundamental breakthrough needed to make life multi planetary and open humanity's pathway to the Stars at SpaceX super intelligence our super computer facilities became some of the world's most advanced super intelligent training clusters.
+
+Grock ship multiple major model updates with Grock five now competitive at the frontier and star mine received FCC approval to take super intelligence compute to orbit Elon and repost that and Tom Mueller from SpaceX just did a one hour documentary.
+
+I'll put it in the description if you guys want to check it out but Elon reposted it and ladies and gentlemen Grock five is now out before we get into it though.
+
+I'll say that you won't post a ton of examples of this model as it's really powerful. Some of these examples will be very brief as there's 80 posts on it but I'll try to cover the most important starting with this one and biology says Grock five has the lowest hallucination rate of any model even close to the frontier.
+
+It's the most honest AI by a mile and you can see that right here. It literally beats out Gemini for and every other model by a significant margin.
+
+Elon says the truth will set you free and he shares the official benchmarks of Grock five on intelligence it ranks about the same as GPT 6.3 Astra it destroys every other model on time per task and on cost per task and again it ranks number one with a hallucination rate of just 6% outperforming every other.
+
+AI model tested and Elon says importantly Grock five is not in there for helping you with your super intelligent work and scores number one in the world at doing so as with Tesla making all of its patents open source and SpaceX launching even directly competitive satellite constellations we believe in helping others in our fields and that's really important as.
+
+Grock five is strongest in cybersecurity it scores 59.3% on GDPX cybersecurity at $2.71 per task the highest score of any general-purpose model on our leader board the next best Muse wonderful scores 35.2% and this is important because Anthropics models have a limited cybersecurity work while Grock is not and again we saw Elon say the new grock model is now exceeding all publicly released frontier models on some real world tests this was quoted by Noe says this week I presented the Starship software evaluation results for grock five to Elon grock five completely saturated our tasks for identifying.
+
+Starship hardware in the loop test case failures none of the previous models came close as Elon said we're going to need a much harder evaluation.
+
+Elon quotes that saying we're going to need tougher evals and what's crazy is the grock five models actually smaller than the grock 4.7 it has less parameters but is way better and again SpaceX super intelligence as grock five exceeds all other frontier models on real-world SpaceX and Tesla engineering benchmarks with a score of 60 that makes it one of the strongest models on artificial analysis this was quoted by grock they say introducing grock five now available in beta and people keep saying grock five is distilled from Anthropic it very clearly isn't scores very different in different domains on GDPX vibes are also different using it you on says exactly and he says grock five will continue to improve rapidly almost every day there is now a clear path to the number one model and if you want to pause the video you can see it almost doubles grock 4.7 barely loses the Claude opus 5.6 and destroys Claude opus 5.5 that's a really powerful model and Elon says we trained in bf-16 running inference on.
+
+MX fp-8 the next bigger training run will mostly be an MX fp-8 and hopefully inferring mostly at MVF-P4 and all that just means that SpaceX is so efficient at training models efficient enough to publish a frontier model every month and on frontier SWE grock five ranks number one beating fable 5.2.
+
+Lauren says 2027 is off to an exciting start and it's only going to get better from here you may be unsurprised to note that I've always been the biggest user of Claude since last year and used it for pretty much everything that is until neon which was the first time.
+
+I ever switched my daily driver model away from Claude a few months ago I've also never used grock models as my daily driver although I would use them when fanning out large swarms grock five is the first time ever that.
+
+I'm actually switching my daily driver and my swarms to grock I don't want to overhype it but it is really quite good based on my own private evaluations on my projects and I'm super excited you'll be able to try it very soon and see for yourself it's created communicating and exceptional at coating and taking on my delusional prompts of making everything a hundred times faster and I really appreciate everyone's patience as the team works to make sure we can serve grock five reliably to everyone and grock five scored really high on transparency on artificial analysis.
+
+Elon calls this an important benchmark specifically it ranks in the 99th percentile for transparency that means it's very unlikely to lie to you anyone says grock five only started training on December 12th this highlights how efficient SpaceX.
+
+SI is getting and even at max grock five is significantly faster and cheaper than GPT 6.3 Astra Gemini for neon and Claude opus 5.6 and grock five is still in beta and also grock five has the top score on semi-analysis is leaderboard in recursive self-improvement at 39% in finance at 11 it even beats opus 5.6 on this you can see that in this chart right here.
+
+Elon says cool and also true and at low high and each model's top effort level grock five scores 20 to 26 points higher on the intelligence index at 52 to 89% lower costs per task than grock 4.7 grock five high and max both score 60 with high costing 57% less per task that means it's way better than grock 4.7 and cheaper look at the difference grock 4.7 is down here and grock five is right here and Travis says the pace of innovation at SpaceX SI is all that matters.
+
+Elon says 100 he's saying basically the trajectory is what matters because you can overtake the frontier and recliner says grock five should have a good training montage showing rocky Elon has a laugh.
+
+Ashley says a grock five is so much more than its benchmark scores it's the culmination of blood sweat tears and grit from incredible engineers both former and present across SpaceX superintelligence.
+
+Tesla and SpaceX the past four months were tumultuous filled with pressure and intense all credit goes to the absolute heroes who shipped this checkpoint and I'm so grateful to every one of them they know who they are.
+
+I witnessed 5 a.m. nights tough meetings and incredible determination knowing everything that went into this model.
+
+I cried reading the blog post Elon says 100 and again everybody is missing the actual headline on grock five it scored 60 on artificial analysis for six dollars and 97 cents a task beating Gemini for neon and grock five is built for hard problems in engineering math and science from chip design and vehicle simulation to open research questions it's designed to hold firm against serious harm without refusing legitimate work in cybersecurity and biomedical research an important distinction from anthropic and Noah.
+
+Gondotra says go try grock five it's amazing.
+
+Robert Scobal clarifying his dad founded Android at Google and was my boss when I was at Microsoft when a Gondotra talks.
+
+I listen Elon reposts anyone says grock five is all based on the 1.8 trillion loop foundation model which will improve significantly with continued supplemental training and reinforcement learning our 3.6 trillion looped model which beats the 1.8 trillion in every respect is now 35% complete in training total training aka pre training time for this model will be only 18 days this account says can we expect grock six being trained on Vera Rubin.
+
+Elon says yeah and these are very powerful.
+
+Nvidia chips Mark Hill who just joined SpaceX.
+
+S.I. says it's been amazing working with this team and now we're back on the podium.
+
+Elon reposts him and again grock five does not make up answers it barely lies grock five also sets a new cost performance frontier on Codebench 4.1 at every effort level can see it ranking right here and Sean McGuire says this model is barely even been reinforcement learned there's a ton of room for this base model to run also it seems this model is trained very quickly it shows how much.
+
+SpaceX has improved its training infrastructure.
+
+Elon says amazing way to usher in the new year our team is just getting started we continue to improve grock every day based on real-world feedback anyone also shares that the one million context grock five is cooking and will be released in a few days it'll be able to handle even more context and because grock five was made so quickly and didn't really get reinforcement learning.
+
+Elon says this foundation model has a lot of headroom.
+
+Gavin Baker says grock five feels underappreciated by the market first time.
+
+Elon has said that any version of grock is exceeding all publicly released frontier models if you guys remember he usually undersells grock's that means that SpaceX will likely allocate more compute internally so tighter supply and demand for compute overall this is the most competitive the frontier has ever been training spends should stay strong and perhaps even accelerate despite compute multipliers.
+
+Elon says bull's eye and you guys might remember the New York.
+
+Times article from yesterday prompted to Elon to call out the New York.
+
+Times for fake news but it was about grock five being distilled from anthropic.
+
+Aaron Burnett says the best I can tell from the distilled from.
+
+Claude implication was very peculiarly timed makes far more sense that someone wanted or assumed that narrative made sense and.
+
+Iran with that story in light of increasingly clear rumors that grock would rock instead of accepting the fact that the SpaceX team can execute the level investors have seen for far more than a decade.
+
+Elon reposts that alright guys and now it's time for gaming with grock five look at all the games and projects that grock five was able to develop.
+
+Also PHP says grock five is legitimately insane.
+
+I'm going to post some videos tomorrow it's the best model in the world by a wide margin eon reposts that and there's this new thing called the grock manhattan project it's a 3d game of all of manhattan it is made exclusively by grock five eon says check out the grock manhattan project and this was made by.
+
+Jason Ginsburg from SpaceX he says it shows how grock five is a truly powerful model capable of managing entire virtual engineering companies a game makes that easy to see but the same intelligence applies to all kinds of coding and professional work and.
+
+Lauren and XQC made this game with grock five and they also use grock bot for it.
+
+Lauren says one prompt man and eon reposts that and again just a reminder that SpaceX super intelligence rebuilt the training from the ground up using c plus plus grock five is the first of many here's another game for you guys this is a Manhattan shooter game looks it's taking place.
+
+This plane is flying through the ocean grock's version looks more detailed and has more elements and.
+
+Guillermo says grock five is great at math and physics simulations very fast it's a daily driver class model grock five also made this super futuristic.
+
+Mars city with cyber trucks on the road you can see that right here.
+
+Lauren also made some 3D scenes with grock five everything is rendered in a real time take a look at that right there you're under the sea with grock five now you're in a tropical rainforest and finally you're at the seashore.
+
+Elon calls that beautiful and once again.
+
+Manhattan is now a playable 3D game grock five made 45 thousand buildings it was all made with 29 thousand agents that ran in a single session with 4.5 million lines of code you can now explore the city on foot by car by air subway and just go to the.
+
+Manhattan project grock dot com.
+
+Elon reposts that and.
+
+Utah had grock five rebuilt an entire diablo- game simply by watching gameplay videos while simultaneously shipping full self-driving version 15 here's what it looks right here it literally looks.
+
+Diablo 4 and then he says play the game made by grock here at sanctuary fan rp g dot virtual dot app.
+
+Elon repost that and none of this was filmed right here it's all code made by grock five you can see that right here it can be played live in your browser.
+
+Elon repost that look at this 3D rendering right here.
+
+In one prompt with guess what a flying roadster.
+
+Elon says this has bang or game potential we'll keep working on it make it multiplayer and all the non-player characters will be talking to real people there also be a lot of humor in the style of Mike judges.
+
+Silicon Valley community feedback and additions are most welcome what's crazy as these models get better you can start to make games that you never could have before and once again.
+
+I'd to emphasize that Elon.
+
+Musk just revealed the 3. point 6 trillion parameter model with only 35% of its training completed.
+
+Elon says it's not yet better than the 1.8 trillion parameter but it's absolutely trending there and will end up significantly better once again.
+
+Elon repost that Diablo 4 inspired game made by grok 5 and gives it 2 fire emojis and we got 2 rocket ship emojis for the grok 5 rendering of Starship this is also made by grok 5 look at this dragon over the volcano right there all made in one text prompt and again this is all.
+
+Of San Francisco shared by a SpaceX engineer what if reality view one day looks this.
+
+Elon repost that and after 4 hours of running interrupted grok 5 presented a result claiming an 11.4 percent efficiency improvement specifically on the efficiency of George.
+
+Daniel's coaxial escapement which basically regulates the mechanism in high-end wristwatches this is grok's new version of it we also got a versatile.
+
+AI gateway token share over time visualization showing the progress of models over time with the end result being winning and here's another look at that.
+
+San Francisco game right here you can see the Tesla is just touring.
+
+San Francisco grok 5 is able to do so much and Said says the infrastructure for grok 5 is truly phenomenal the steps to get a big job run to finish the line is just start the job watch the.
+
+GPUs go and take the checkpoint literally no intervention is needed on grok 5 and we got another Starship model right here this one has the flight path and all sorts of other stuff all rendered with code this is not video and it's not.
+
+AI generated and again these images were built with grok 5 they were not.
+
+AI generated these are all made with code and they all look super realistic and grok 5 was able to rebuild this user's entire island where his great grandfather grew up you can see that right here just worked from aerial imagery and real photos to rebuild it in about nine hours and using 11 sub agents it also designed an entire rangefinder camera from scratch just using code and see that right here and here's another racing game made by grok 5 in one prompt with a bunch of agents you on repost that and take a deep breath everyone it's grok bot time ladies and gentlemen.
+
+David says this is effing insane hours after.
+
+Elon Musk officially named their new front tier model grok 5 across 3.58 million views as it beats every other public model on real.
+
+Tesla and SpaceX engineering benchmark.
+
+SpaceX super intelligence lead Lauren.
+
+Tan dropped her six role software factory organization chart landing 5386 commits on main in seven days with only three reverts and moving on.
+
+Prediction is Elon Musk will give up on building the most advanced.
+
+AI models and literally six hours later they dropped grok 5.
+
+Elon has a laugh and says fire.
+
+Matt Palmer from cursor simply says lol and Elon says laughing my ass off even.
+
+Gavin Baker says tough timing for this prediction.
+
+Elon says 100 and has laugh and Rothman says.
+
+I don't believe false predictions which can only be known in the future are worse than reporting false news which can be verifiable in the present but it does reveal the current state of media and experts who live in a constant fog of falsehood that makes accurate forecast nearly impossible they confidently predicted.
+
+Tesla would never turn a profit and would be banked up by 2019 they said.
+
+Twitter would die within a week of Musk buying it yet Tesla made billions in profit join the.
+
+S&P 500 and you're reading this on.
+
+X Elon reposts that and in Europe.
+
+Spanish judges have released a 23 year old.
+
+Moroccan illegal migrant who was just arrested for setting 22 cars on fire while shouting.
+
+F Spain Elon was alarmed by that and in the.
+
+United States breaking news George $28 billion family office to open society foundations.
+
+Alex Soros gets direct oversight of the money for the first time it's political action arm is expected to increase funding to.
+
+Democrats Elon is puzzled by that and moving on from politics.
+
+Elon says happy 2027 this year will be a banger and again we've already seen Optimus.
+
+Gen 3 and Grock 5 this year and Elon shares this quote that he once said the test of friendship is who supports you when the chips are down and the times are tough and everyone's against you that's a real friend and that's you.
+
+Ron Baron Harley you posted this says to close out 2026 we sat down with.
+
+Ron Baron two generations ago his family sold shoes from a push cart on the lower east side and I'll put this episode in the description if you guys are interested in checking it out and on video games asman gold says think you can make a better game than.
+
+Concord then do it join the asman gold initiative game jam from January 1st to the 28th we have over $100,000 in prizes all developers all team sizes all tools everyone is invited you want to repost that and that my friends is everything.
+
+Elon said today Elon showed off.
+
+Tesla's Optimus robots moving entirely on their own with no remote control also grok 5 now is a clear path to number one and it was not copied by.
+
+Anthropic and finally we saw Elon react to a handover at the.
+
+Soros family office and a Spanish court releasing an arson suspect but anyway that's everything.
+
+I have for you guys if you guys would early access to these videos consider joining the channel as a member check out the Elon said 100 t-shirt that helps support the channel and if you're interested in.
+
+SpaceX and Tesla stock I am try interactive brokers and here's here's why.
+
+I recommend them first cost you pay zero commission on us listed stocks second is margin if you borrow this is where they shine their pro margin rates currently start around 4.1 3% and drop as your balance grows third is selection you get a massive range of trade able securities including foreign stocks plus options futures forex and even prediction.
+
+Actually works for you interactive brokers pays high interest on uninvested cash and getting started is easy there's a $0 minimum balance and no general maintenance fee if you're interested in learning more consider using the link pinned in the top comment it truly is the best but anyway.
+
+I will see you guys tomorrow.
